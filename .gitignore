@@ -46,3 +46,12 @@ next-env.d.ts
 
 # allow the example env file
 !.env.example
+
+# python (legacy/tutor Streamlit prototype)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit secrets: never commit your API key
+.streamlit/secrets.toml
