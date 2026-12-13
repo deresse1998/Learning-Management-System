@@ -1,0 +1,240 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDSY 1210",
+    "title": "Industrial Motor Controls II",
+    "credits": 4,
+    "prerequisites": "IDSY 1110",
+    "description": "This course introduces the theory and practical applications for two-wire control circuits, advanced motor controls, and variable speed motor controls. Instructors place emphasis on circuit sequencing, switching, installation, maintenance, and troubleshooting techniques."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1210",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "IDSY1210-01",
+      "title": "Industrial Safety",
+      "outcomes": [
+        {
+          "id": "IDSY1210-01.1",
+          "text": "Wear approved PPE (shoes, eye wear, hard hats)."
+        },
+        {
+          "id": "IDSY1210-01.2",
+          "text": "Mount a lock-out tag for use with a padlock."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1210-02",
+      "title": "Two Wire Control Circuits",
+      "outcomes": [
+        {
+          "id": "IDSY1210-02.1",
+          "text": "Install a motor control limit switch to control magnetic starters."
+        },
+        {
+          "id": "IDSY1210-02.2",
+          "text": "Adjust a motor control limit switch for proper operation."
+        },
+        {
+          "id": "IDSY1210-02.3",
+          "text": "Install a motor control proximity switch in a control circuit to detect the presence of metal."
+        },
+        {
+          "id": "IDSY1210-02.4",
+          "text": "Install a motor control proximity switch for use as a motion detector."
+        },
+        {
+          "id": "IDSY1210-02.5",
+          "text": "Calibrate a motor controller proximity switch for sensitivity."
+        },
+        {
+          "id": "IDSY1210-02.6",
+          "text": "Install a pressure switch to control a magnetic starter of a motor controller."
+        },
+        {
+          "id": "IDSY1210-02.7",
+          "text": "Adjust the range and differential settings for given pressure limits of a motor controller."
+        },
+        {
+          "id": "IDSY1210-02.8",
+          "text": "Install a motor controller temperature switch to control a heating element."
+        },
+        {
+          "id": "IDSY1210-02.9",
+          "text": "Adjust a motor controller temperature switch for a given range of temperature."
+        },
+        {
+          "id": "IDSY1210-02.10",
+          "text": "Install a motor controller float switch to operate a pump."
+        },
+        {
+          "id": "IDSY1210-02.11",
+          "text": "Adjust a motor controller float switch for given operating levels."
+        },
+        {
+          "id": "IDSY1210-02.12",
+          "text": "Install a motor controller photo switch in a control circuit to detect the presence of light."
+        },
+        {
+          "id": "IDSY1210-02.13",
+          "text": "Install a motor controller photo switch for use as a light detector."
+        },
+        {
+          "id": "IDSY1210-02.14",
+          "text": "Calibrate a motor controller photo switch for sensitivity."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1210-03",
+      "title": "Advanced Motor Controls",
+      "outcomes": [
+        {
+          "id": "IDSY1210-03.1",
+          "text": "Identify the various types of timers used in motor control circuits."
+        },
+        {
+          "id": "IDSY1210-03.2",
+          "text": "Operate on-delay timers for applications in motor control circuits."
+        },
+        {
+          "id": "IDSY1210-03.3",
+          "text": "Operate off-delay timers for applications in motor control circuits."
+        },
+        {
+          "id": "IDSY1210-03.4",
+          "text": "Install a time delay relay for use in a motor control circuit."
+        },
+        {
+          "id": "IDSY1210-03.5",
+          "text": "Adjust the time on a time delay relay used in a motor control circuit."
+        },
+        {
+          "id": "IDSY1210-03.6",
+          "text": "Install a time delay relay and two magnetic starters to sequence the operation of two motors."
+        },
+        {
+          "id": "IDSY1210-03.7",
+          "text": "Install and operate a primary resistance starter motor controller."
+        },
+        {
+          "id": "IDSY1210-03.8",
+          "text": "Install and operate an auto-transformer starter in a motor control circuit."
+        },
+        {
+          "id": "IDSY1210-03.9",
+          "text": "Install and operate a wye-delta starter in a motor control circuit."
+        },
+        {
+          "id": "IDSY1210-03.10",
+          "text": "Install and operate a solid state starter in a motor control circuit."
+        },
+        {
+          "id": "IDSY1210-03.11",
+          "text": "Install various motor control components in a motor control center."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1210-04",
+      "title": "Variable Speed Motor Controls",
+      "outcomes": [
+        {
+          "id": "IDSY1210-04.1",
+          "text": "Cite industrial applications of variable speed motor control circuits."
+        },
+        {
+          "id": "IDSY1210-04.2",
+          "text": "Define the parameters torque, acceleration, deceleration, PWM, frequency, voltage/hertz ratio, boost, I.R. compensation, and high bus fault as applicable to variable speed motor controllers."
+        },
+        {
+          "id": "IDSY1210-04.3",
+          "text": "Describe how an AC frequency drive operates to vary motor speed."
+        },
+        {
+          "id": "IDSY1210-04.4",
+          "text": "Install an AC frequency drive to control motor speed."
+        },
+        {
+          "id": "IDSY1210-04.5",
+          "text": "Set up and calibrate an AC frequency drive to adapt to changing parameters."
+        },
+        {
+          "id": "IDSY1210-04.6",
+          "text": "Determine the interconnections needed for various AC motor speed applications on two speed motors."
+        },
+        {
+          "id": "IDSY1210-04.7",
+          "text": "Describe the relationships of torque and speed to series, shunt, and compound DC motors."
+        },
+        {
+          "id": "IDSY1210-04.8",
+          "text": "Diagram an armature rheostat variable speed circuit for DC motors."
+        },
+        {
+          "id": "IDSY1210-04.9",
+          "text": "Diagram compound variable speed DC motors."
+        },
+        {
+          "id": "IDSY1210-04.10",
+          "text": "Describe the methods used to obtain variable speed control of compound DC motors."
+        },
+        {
+          "id": "IDSY1210-04.11",
+          "text": "Install a DC variable speed drive for a DC motor."
+        },
+        {
+          "id": "IDSY1210-04.12",
+          "text": "Calibrate a DC variable speed drive for a DC motor."
+        },
+        {
+          "id": "IDSY1210-04.13",
+          "text": "Select the appropriate control cabinet for a variable speed motor control circuit."
+        },
+        {
+          "id": "IDSY1210-04.14",
+          "text": "Sketch floor plans for the installation of variable speed motor control systems."
+        },
+        {
+          "id": "IDSY1210-04.15",
+          "text": "Sketch the layout of electrical accessories and conductors used in variable speed motor control circuits."
+        },
+        {
+          "id": "IDSY1210-04.16",
+          "text": "Install components, wire control cabinets, operator's stations, and motors for variable speed DC and AC motor control circuits."
+        },
+        {
+          "id": "IDSY1210-04.17",
+          "text": "Explain the formulas for determining the synchronous speed of AC motors."
+        },
+        {
+          "id": "IDSY1210-04.18",
+          "text": "Diagram a bank of starters used to achieve speed ranges for AC motors."
+        },
+        {
+          "id": "IDSY1210-04.19",
+          "text": "Sketch circuits which use mechanical interlocks for starters in AC motor variable speed controllers."
+        },
+        {
+          "id": "IDSY1210-04.20",
+          "text": "Sketch circuits which use auxiliary contacts for interlocks between starters in AC motor variable speed controllers."
+        },
+        {
+          "id": "IDSY1210-04.21",
+          "text": "Sketch circuits which use pushbuttons for interlocks between starters in AC motor variable speed controllers."
+        },
+        {
+          "id": "IDSY1210-04.22",
+          "text": "Describe the timing factors of speed ranges for variable speed DC motor controllers."
+        },
+        {
+          "id": "IDSY1210-04.23",
+          "text": "Evaluate the use of DC motor and variable speed controllers in specific industrial applications."
+        }
+      ]
+    }
+  ]
+}

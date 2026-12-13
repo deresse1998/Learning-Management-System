@@ -1,0 +1,158 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDSY 1220",
+    "title": "Intermediate Industrial PLCs",
+    "credits": 4,
+    "prerequisites": "IDSY 1120",
+    "description": "This course provides for the hands-on development of operational skills in the maintenance and troubleshooting of industrial control systems and automated equipment. Topics include data manipulation, math instructions, an introduction to HMI, analog control, and troubleshooting discrete I/O devices."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1220",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "IDSY1220-01",
+      "title": "Industrial Safety",
+      "outcomes": [
+        {
+          "id": "IDSY1220-01.1",
+          "text": "Wear approved PPE (shoes, eye wear, hard hats)."
+        },
+        {
+          "id": "IDSY1220-01.2",
+          "text": "Mount a lock-out tag for use with a padlock."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1220-02",
+      "title": "Data Manipulation",
+      "outcomes": [
+        {
+          "id": "IDSY1220-02.1",
+          "text": "Discuss the data file types of PLCs."
+        },
+        {
+          "id": "IDSY1220-02.2",
+          "text": "Discuss the procedure for word level addressing."
+        },
+        {
+          "id": "IDSY1220-02.3",
+          "text": "Discuss and program the following instructions: greater than, less than, equal to, greater than or equal, less than or equal, limit test."
+        },
+        {
+          "id": "IDSY1220-02.4",
+          "text": "Discuss and program a move and masked move instruction."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1220-03",
+      "title": "Math Instructions",
+      "outcomes": [
+        {
+          "id": "IDSY1220-03.1",
+          "text": "Discuss and program add, subtract, multiply, divide."
+        },
+        {
+          "id": "IDSY1220-03.2",
+          "text": "Discuss and program a compute instruction."
+        },
+        {
+          "id": "IDSY1220-03.3",
+          "text": "Discuss and program conversion instructions for binary to decimal or decimal to binary."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1220-04",
+      "title": "Program Control Instructions",
+      "outcomes": [
+        {
+          "id": "IDSY1220-04.1",
+          "text": "Discuss and program a master control reset instruction."
+        },
+        {
+          "id": "IDSY1220-04.2",
+          "text": "Discuss and program jump and label instructions."
+        },
+        {
+          "id": "IDSY1220-04.3",
+          "text": "Discuss and program a temporary end instruction."
+        },
+        {
+          "id": "IDSY1220-04.4",
+          "text": "Discuss and program a jump to subroutine instruction."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1220-05",
+      "title": "Introduction to HMI",
+      "outcomes": [
+        {
+          "id": "IDSY1220-05.1",
+          "text": "Discuss and demonstrate the use of HMI devices in industry."
+        },
+        {
+          "id": "IDSY1220-05.2",
+          "text": "Discuss and demonstrate the configuration of HMI devices."
+        },
+        {
+          "id": "IDSY1220-05.3",
+          "text": "Discuss the use of alias and tag references."
+        },
+        {
+          "id": "IDSY1220-05.4",
+          "text": "Program and execute an HMI for control of discrete I/O."
+        },
+        {
+          "id": "IDSY1220-05.5",
+          "text": "Discuss and demonstrate animation capabilities of HMIs."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1220-06",
+      "title": "Analog Control",
+      "outcomes": [
+        {
+          "id": "IDSY1220-06.1",
+          "text": "Discuss the difference between digital and analog signals."
+        },
+        {
+          "id": "IDSY1220-06.2",
+          "text": "Discuss the types of analog signals: 4-20mA, 0-10V."
+        },
+        {
+          "id": "IDSY1220-06.3",
+          "text": "Discuss the types of analog inputs."
+        },
+        {
+          "id": "IDSY1220-06.4",
+          "text": "Discuss the types of analog outputs."
+        },
+        {
+          "id": "IDSY1220-06.5",
+          "text": "Discuss and program a scaling operation."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1220-07",
+      "title": "Troubleshooting Discrete I/O Devices",
+      "outcomes": [
+        {
+          "id": "IDSY1220-07.1",
+          "text": "Discuss and demonstrate the techniques for troubleshooting automated processes using PLCs."
+        },
+        {
+          "id": "IDSY1220-07.2",
+          "text": "Troubleshoot an automated process using the PLC interface."
+        }
+      ]
+    }
+  ]
+}

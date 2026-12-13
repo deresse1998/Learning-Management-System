@@ -1,0 +1,70 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "ECET 2111L",
+    "title": "Digital Systems II Lab",
+    "credits": 1,
+    "prerequisites": "ECET 1110",
+    "description": "Laboratory companion to ECET 2111. Laboratory work uses PLD platforms and microprocessor/microcontroller platforms to reinforce logic families, PLD programming, microcomputer architecture, programming, I/O, timers, interrupts and interfacing techniques."
+  },
+  "status": "draft",
+  "source": "https://www.gptc.edu/college-catalog/current/courses/ecet-2111l",
+  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "competencies": [
+    {
+      "id": "ECET2111L-01",
+      "title": "Development Tools",
+      "outcomes": [
+        {
+          "id": "ECET2111L-01.1",
+          "text": "Use an integrated development environment to edit, build, download, and debug microcontroller programs."
+        }
+      ]
+    },
+    {
+      "id": "ECET2111L-02",
+      "title": "PLD Lab",
+      "outcomes": [
+        {
+          "id": "ECET2111L-02.1",
+          "text": "Implement and test a design on a PLD platform."
+        }
+      ]
+    },
+    {
+      "id": "ECET2111L-03",
+      "title": "Microcontroller Programming Lab",
+      "outcomes": [
+        {
+          "id": "ECET2111L-03.1",
+          "text": "Write and test programs using arithmetic, logic, jump, loop, and call instructions."
+        }
+      ]
+    },
+    {
+      "id": "ECET2111L-04",
+      "title": "I/O, Timers, and Interrupts Lab",
+      "outcomes": [
+        {
+          "id": "ECET2111L-04.1",
+          "text": "Build and test programs that use I/O ports, timers, and interrupts."
+        }
+      ]
+    },
+    {
+      "id": "ECET2111L-05",
+      "title": "Interfacing Lab",
+      "outcomes": [
+        {
+          "id": "ECET2111L-05.1",
+          "text": "Interface and test external devices with a microcontroller."
+        },
+        {
+          "id": "ECET2111L-05.2",
+          "text": "Troubleshoot hardware and software faults in a microcontroller system."
+        }
+      ]
+    }
+  ]
+}

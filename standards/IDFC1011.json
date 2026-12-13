@@ -1,0 +1,122 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDFC 1011",
+    "title": "Direct Current I",
+    "credits": 3,
+    "prerequisites": "Provisional admission",
+    "description": "This course introduces direct current concepts and applications. Topics include electrical principles and laws; batteries; DC test equipment; series, parallel, and simple combination circuits; and laboratory procedures and safety practices."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idfc/syllabi/idfc-1011",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "IDFC1011-01",
+      "title": "Electrical Laws and Principles",
+      "outcomes": [
+        {
+          "id": "IDFC1011-01.1",
+          "text": "Define voltage, current, power, resistance, and conductance."
+        },
+        {
+          "id": "IDFC1011-01.2",
+          "text": "Read and interpret color codes to identify resistors."
+        },
+        {
+          "id": "IDFC1011-01.3",
+          "text": "Calculate resistance, conductance, voltage, current, and power."
+        },
+        {
+          "id": "IDFC1011-01.4",
+          "text": "Define basic terms used to describe electronics components and devices."
+        },
+        {
+          "id": "IDFC1011-01.5",
+          "text": "Identify the symbols associated with basic electronic components and devices."
+        }
+      ]
+    },
+    {
+      "id": "IDFC1011-02",
+      "title": "Batteries",
+      "outcomes": [
+        {
+          "id": "IDFC1011-02.1",
+          "text": "Explain the concept of polarity as it applies to batteries."
+        },
+        {
+          "id": "IDFC1011-02.2",
+          "text": "Perform a power test of various wet and dry cells and batteries."
+        }
+      ]
+    },
+    {
+      "id": "IDFC1011-03",
+      "title": "DC Test Equipment",
+      "outcomes": [
+        {
+          "id": "IDFC1011-03.1",
+          "text": "Explain the basic operating principles of a voltmeter, ohmmeter, ammeter, analog multimeter, and digital multimeter."
+        },
+        {
+          "id": "IDFC1011-03.2",
+          "text": "Measure circuit voltage, current, and resistance."
+        },
+        {
+          "id": "IDFC1011-03.3",
+          "text": "Explain the circuit conditions that cause shorts."
+        },
+        {
+          "id": "IDFC1011-03.4",
+          "text": "Determine the location of a short in a DC circuit."
+        },
+        {
+          "id": "IDFC1011-03.5",
+          "text": "Explain the circuit conditions that cause opens."
+        },
+        {
+          "id": "IDFC1011-03.6",
+          "text": "Determine the location of an open in a DC circuit."
+        }
+      ]
+    },
+    {
+      "id": "IDFC1011-04",
+      "title": "Series, Parallel, and Simple Combination Circuits",
+      "outcomes": [
+        {
+          "id": "IDFC1011-04.1",
+          "text": "Compute and measure DC series, parallel, and simple combination circuit voltage, current, and resistance."
+        }
+      ]
+    },
+    {
+      "id": "IDFC1011-05",
+      "title": "Laboratory Procedures and Safety Practices",
+      "outcomes": [
+        {
+          "id": "IDFC1011-05.1",
+          "text": "List personal and equipment safety rules for working with DC circuits."
+        },
+        {
+          "id": "IDFC1011-05.2",
+          "text": "Follow safety procedures for personal safety."
+        },
+        {
+          "id": "IDFC1011-05.3",
+          "text": "Demonstrate safe test equipment use."
+        },
+        {
+          "id": "IDFC1011-05.4",
+          "text": "Identify the major types of hazards associated with the electrical/electronics workplace."
+        },
+        {
+          "id": "IDFC1011-05.5",
+          "text": "State the location and activation process of the main disconnect switch for the electrical/electronics laboratory."
+        }
+      ]
+    }
+  ]
+}

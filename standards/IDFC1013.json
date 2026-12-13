@@ -1,0 +1,106 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDFC 1013",
+    "title": "Solid State Devices I",
+    "credits": 3,
+    "prerequisites": null,
+    "description": "Introduces the physical characteristics and applications of solid state devices. Topics include: introduction to semiconductor fundamentals, diode applications, basic transistor fundamentals, basic amplifiers, and semiconductor switching devices."
+  },
+  "status": "draft",
+  "source": "https://www.gptc.edu/college-catalog/current/courses/idfc-1013",
+  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "competencies": [
+    {
+      "id": "IDFC1013-01",
+      "title": "Semiconductor Fundamentals",
+      "outcomes": [
+        {
+          "id": "IDFC1013-01.1",
+          "text": "Describe the atomic structure and electrical properties of semiconductor materials."
+        },
+        {
+          "id": "IDFC1013-01.2",
+          "text": "Explain N-type and P-type doping and the PN junction."
+        },
+        {
+          "id": "IDFC1013-01.3",
+          "text": "Describe the effects of forward bias and reverse bias on a PN junction."
+        }
+      ]
+    },
+    {
+      "id": "IDFC1013-02",
+      "title": "Diode Applications",
+      "outcomes": [
+        {
+          "id": "IDFC1013-02.1",
+          "text": "Identify diodes and their schematic symbols."
+        },
+        {
+          "id": "IDFC1013-02.2",
+          "text": "Test diodes with a multimeter."
+        },
+        {
+          "id": "IDFC1013-02.3",
+          "text": "Build and measure half-wave, full-wave, and bridge rectifier circuits."
+        },
+        {
+          "id": "IDFC1013-02.4",
+          "text": "Describe Zener diode voltage regulation and LED operation."
+        }
+      ]
+    },
+    {
+      "id": "IDFC1013-03",
+      "title": "Basic Transistor Fundamentals",
+      "outcomes": [
+        {
+          "id": "IDFC1013-03.1",
+          "text": "Explain the construction and operation of NPN and PNP bipolar junction transistors."
+        },
+        {
+          "id": "IDFC1013-03.2",
+          "text": "Bias a transistor and measure its DC operating point."
+        },
+        {
+          "id": "IDFC1013-03.3",
+          "text": "Test transistors with a multimeter."
+        }
+      ]
+    },
+    {
+      "id": "IDFC1013-04",
+      "title": "Basic Amplifiers",
+      "outcomes": [
+        {
+          "id": "IDFC1013-04.1",
+          "text": "Identify common emitter, common base, and common collector amplifier configurations."
+        },
+        {
+          "id": "IDFC1013-04.2",
+          "text": "Calculate and measure voltage gain of a basic amplifier."
+        }
+      ]
+    },
+    {
+      "id": "IDFC1013-05",
+      "title": "Semiconductor Switching Devices",
+      "outcomes": [
+        {
+          "id": "IDFC1013-05.1",
+          "text": "Use a transistor as an electronic switch."
+        },
+        {
+          "id": "IDFC1013-05.2",
+          "text": "Describe the operation of SCRs, triacs, and diacs."
+        },
+        {
+          "id": "IDFC1013-05.3",
+          "text": "Describe the operation of MOSFETs and other power switching devices."
+        }
+      ]
+    }
+  ]
+}
