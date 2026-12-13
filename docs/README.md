@@ -6,6 +6,7 @@ Plans, decisions and guides for the Learning Management System.
 | --- | --- |
 | [architecture.md](architecture.md) | Approved architecture and phased roadmap (Phase 1 deliverable): competitive analysis, requirements, system design, ERD, roles and permissions, dashboards, mobile, security, integrations, roadmap, testing, deployment |
 | [decisions/](decisions/) | Architecture decision records (ADRs): one short file per decision, with the reason |
+| [development.md](development.md) | How to install, run and test the app |
 | [progress.md](progress.md) | Development progress report, updated as each phase moves |
 | [bugs.md](bugs.md) | Outstanding bugs list |
 
