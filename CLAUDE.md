@@ -13,9 +13,11 @@ language and keep things simple.
 
 ## Current state
 
-The repository is new. There is no code and no tech stack yet. Do not pick a
-framework, database or hosting service without asking the owner first. When a
-stack is chosen, update this file with the setup, run and test commands.
+The repository is new. The first piece is a Python Streamlit tutor app:
+`app.py`, `requirements.txt`, standards data in `standards/` (JSON/CSV) and
+`.streamlit/config.toml`. Run steps are in README.md. Do not add a new
+framework, database or hosting service without asking the owner first. Update
+this file when setup, run or test commands change.
 
 ## Planned structure
 
@@ -24,7 +26,8 @@ Use this layout unless the owner decides otherwise:
 ```
 docs/        Plans, decisions and notes
 content/     Course materials and quiz content (plain text or Markdown when possible)
-src/         Application code
+app.py       Streamlit tutor app (entry point)
+standards/   Industry standards and competencies (JSON/CSV)
 tests/       Automated tests
 ```
 

@@ -26,11 +26,13 @@ own pace and on any device.
 
 ## Project status
 
-Early planning. No code yet. The tech stack has not been chosen.
+Early stage. The first piece is a small Streamlit tutor app (`app.py`) with
+standards files in `standards/`.
 
 ## Getting started
 
-Setup steps will be added here once the first version of the app exists.
+Step-by-step run instructions for the tutor app live in the "Run the tutor app"
+section below (added with the app itself).
 
 ## Working with AI assistants
 
