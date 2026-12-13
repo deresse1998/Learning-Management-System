@@ -9,8 +9,18 @@
     "description": "This course provides instruction in the theory and application of solid state devices in the electronics industry. It places emphasis on the physical characteristics and uses of solid state devices. Topics include PN diodes, power supplies, voltage regulation, bipolar junction theory and application, field effect transistors, and special applications."
   },
   "status": "official",
-  "source": "https://athenstech.smartcatalogiq.com/en/2022-2023/syllabi/elcr/syllabi/elcr-1030",
-  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "official": true,
+  "version": "1.1.0",
+  "last_updated": "2026-12-13",
+  "source": {
+    "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
+    "published_by": "Athens Technical College (a TCSG college)",
+    "catalog_year": "2022-2023",
+    "url": "https://athenstech.smartcatalogiq.com/en/2022-2023/syllabi/elcr/syllabi/elcr-1030",
+    "retrieved": "2026-12-13",
+    "editorial_changes": "Minor typos and spelling corrected; wording otherwise unchanged."
+  },
+  "note": "Competency areas and learning outcomes are the official TCSG state standards for this course.",
   "competencies": [
     {
       "id": "ELCR1030-01",

@@ -9,8 +9,18 @@
     "description": "This course introduces the basic concepts, theories, and safety regulations and procedures of refrigeration. Topics include an introduction to OSHA, safety, first aid, laws of thermodynamics, pressure and temperature relationships, heat transfer, the refrigerant cycle, refrigerant identification, and types of air conditioning and refrigeration systems."
   },
   "status": "official",
-  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/airc/syllabi/airc-1005",
-  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "official": true,
+  "version": "1.1.0",
+  "last_updated": "2026-12-13",
+  "source": {
+    "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
+    "published_by": "Athens Technical College (a TCSG college)",
+    "catalog_year": "2024-2025",
+    "url": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/airc/syllabi/airc-1005",
+    "retrieved": "2026-12-13",
+    "editorial_changes": "Minor typos and spelling corrected; wording otherwise unchanged."
+  },
+  "note": "Competency areas and learning outcomes are the official TCSG state standards for this course.",
   "competencies": [
     {
       "id": "AIRC1005-01",

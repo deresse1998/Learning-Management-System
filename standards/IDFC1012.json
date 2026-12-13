@@ -9,8 +9,18 @@
     "description": "This course introduces the theory and application of varying sine wave voltages and current. Topics include magnetism, AC wave generation, AC test equipment, inductance, capacitance, and basic transformers."
   },
   "status": "official",
-  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idfc/syllabi/idfc-1012",
-  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "official": true,
+  "version": "1.1.0",
+  "last_updated": "2026-12-13",
+  "source": {
+    "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
+    "published_by": "Athens Technical College (a TCSG college)",
+    "catalog_year": "2024-2025",
+    "url": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idfc/syllabi/idfc-1012",
+    "retrieved": "2026-12-13",
+    "editorial_changes": "Minor typos and spelling corrected; wording otherwise unchanged."
+  },
+  "note": "Competency areas and learning outcomes are the official TCSG state standards for this course.",
   "competencies": [
     {
       "id": "IDFC1012-01",
