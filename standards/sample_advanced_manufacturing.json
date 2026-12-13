@@ -1,0 +1,43 @@
+{
+  "state": "GA",
+  "system": "Sample (replace with your official course standards)",
+  "course": {
+    "code": "SAMPLE-AMT",
+    "title": "Advanced Manufacturing Fundamentals (sample)",
+    "credits": 4
+  },
+  "competencies": [
+    {
+      "id": "AMT-SAFE",
+      "title": "Shop and Workplace Safety",
+      "outcomes": [
+        {"id": "AMT-SAFE.1", "text": "Explain the steps of a lockout/tagout (LOTO) procedure before servicing equipment."},
+        {"id": "AMT-SAFE.2", "text": "Select the correct personal protective equipment (PPE) for a given machining or welding task."}
+      ]
+    },
+    {
+      "id": "AMT-MEAS",
+      "title": "Precision Measurement and Blueprint Reading",
+      "outcomes": [
+        {"id": "AMT-MEAS.1", "text": "Read an outside micrometer and a dial caliper to the nearest 0.001 inch."},
+        {"id": "AMT-MEAS.2", "text": "Interpret dimensions, tolerances, and basic GD&T symbols on an engineering drawing."}
+      ]
+    },
+    {
+      "id": "AMT-MACH",
+      "title": "Machining and CNC",
+      "outcomes": [
+        {"id": "AMT-MACH.1", "text": "Calculate spindle speed (RPM) and feed rate from cutting speed, tool diameter, and chip load."},
+        {"id": "AMT-MACH.2", "text": "Identify the purpose of common G-codes and M-codes in a CNC program."}
+      ]
+    },
+    {
+      "id": "AMT-FLUID",
+      "title": "Fluid Power and Mechatronics",
+      "outcomes": [
+        {"id": "AMT-FLUID.1", "text": "Apply Pascal's law (F = P x A) to calculate force in a hydraulic or pneumatic cylinder."},
+        {"id": "AMT-FLUID.2", "text": "Trace the sequence of a basic PLC ladder logic rung with inputs, outputs, and a seal-in contact."}
+      ]
+    }
+  ]
+}
