@@ -1,0 +1,190 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDSY 1130",
+    "title": "Industrial Wiring",
+    "credits": 4,
+    "prerequisites": "Provisional admission",
+    "description": "This course covers the fundamental concepts of industrial wiring with an emphasis on installation procedures. Topics include grounding; raceways; three-phase systems; transformers (three-phase and single-phase); wire sizing; overcurrent protection; National Electric Code requirements; and industrial lighting systems, switches, receptacles, and cord connectors."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1130",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "IDSY1130-01",
+      "title": "Industrial Safety",
+      "outcomes": [
+        {
+          "id": "IDSY1130-01.1",
+          "text": "Identify and discuss the use of safety tools and equipment."
+        },
+        {
+          "id": "IDSY1130-01.2",
+          "text": "Demonstrate the safe use of hand tools."
+        },
+        {
+          "id": "IDSY1130-01.3",
+          "text": "Demonstrate the safe use of ladders and scaffolds."
+        },
+        {
+          "id": "IDSY1130-01.4",
+          "text": "Wear approved PPE (shoes, eye wear, hard hats)."
+        },
+        {
+          "id": "IDSY1130-01.5",
+          "text": "Mount a lock-out tag for use with a padlock."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1130-02",
+      "title": "Grounding",
+      "outcomes": [
+        {
+          "id": "IDSY1130-02.1",
+          "text": "Discuss Article 250 of the NEC."
+        },
+        {
+          "id": "IDSY1130-02.2",
+          "text": "Discuss various methods of bonding."
+        },
+        {
+          "id": "IDSY1130-02.3",
+          "text": "Install grounding and bonding connectors."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1130-03",
+      "title": "Raceway Installation",
+      "outcomes": [
+        {
+          "id": "IDSY1130-03.1",
+          "text": "Discuss and identify various materials and devices used in raceway installations."
+        },
+        {
+          "id": "IDSY1130-03.2",
+          "text": "Calculate and size raceway using NEC tables."
+        },
+        {
+          "id": "IDSY1130-03.3",
+          "text": "Cut, ream, and bend EMT conduit for installation for all types of bends."
+        },
+        {
+          "id": "IDSY1130-03.4",
+          "text": "Cut, ream, thread, and bend rigid and IMC conduit for installation."
+        },
+        {
+          "id": "IDSY1130-03.5",
+          "text": "Discuss the applications of industrial blueprints."
+        },
+        {
+          "id": "IDSY1130-03.6",
+          "text": "Interpret industrial blueprints."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1130-04",
+      "title": "Branch and Feeder Circuits",
+      "outcomes": [
+        {
+          "id": "IDSY1130-04.1",
+          "text": "Discuss branch circuits and their applications."
+        },
+        {
+          "id": "IDSY1130-04.2",
+          "text": "Discuss Article 210 of the NEC."
+        },
+        {
+          "id": "IDSY1130-04.3",
+          "text": "Install branch circuits."
+        },
+        {
+          "id": "IDSY1130-04.4",
+          "text": "Discuss feeder circuits and their applications."
+        },
+        {
+          "id": "IDSY1130-04.5",
+          "text": "Discuss Articles 215 and 220 of the NEC."
+        },
+        {
+          "id": "IDSY1130-04.6",
+          "text": "Install feeder circuits."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1130-05",
+      "title": "Switches, Receptacles, and Cord Connectors",
+      "outcomes": [
+        {
+          "id": "IDSY1130-05.1",
+          "text": "Discuss single pole, double pole, three-way, and four-way switches."
+        },
+        {
+          "id": "IDSY1130-05.2",
+          "text": "Install single pole, double pole, three-way, and four-way switches."
+        },
+        {
+          "id": "IDSY1130-05.3",
+          "text": "Discuss single and duplex 120, 240, and 480 volt receptacles."
+        },
+        {
+          "id": "IDSY1130-05.4",
+          "text": "Discuss split-wired receptacles."
+        },
+        {
+          "id": "IDSY1130-05.5",
+          "text": "Install single and duplex 120, 240, and 480 volt receptacles."
+        },
+        {
+          "id": "IDSY1130-05.6",
+          "text": "Install cord connectors for 120, 240, and 480 volt circuits."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1130-06",
+      "title": "Wire Sizing",
+      "outcomes": [
+        {
+          "id": "IDSY1130-06.1",
+          "text": "Discuss wire sizing and NEC requirements."
+        },
+        {
+          "id": "IDSY1130-06.2",
+          "text": "Size wire for different applications."
+        },
+        {
+          "id": "IDSY1130-06.3",
+          "text": "Discuss and apply voltage drop to wire sizing."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1130-07",
+      "title": "Overcurrent Protection",
+      "outcomes": [
+        {
+          "id": "IDSY1130-07.1",
+          "text": "Discuss and apply Article 240 of the NEC to size and install fuses."
+        },
+        {
+          "id": "IDSY1130-07.2",
+          "text": "Troubleshoot fuses."
+        },
+        {
+          "id": "IDSY1130-07.3",
+          "text": "Size circuit breakers and install circuit breakers."
+        },
+        {
+          "id": "IDSY1130-07.4",
+          "text": "Troubleshoot circuit breakers."
+        }
+      ]
+    }
+  ]
+}

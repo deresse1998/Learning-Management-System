@@ -1,0 +1,148 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDSY 1101",
+    "title": "DC Circuit Analysis",
+    "credits": 3,
+    "prerequisites": "Program admission",
+    "description": "This course introduces direct current concepts and applications. Topics include electrical principles and laws; batteries; DC test equipment; series, parallel, and simple combination circuits; laboratory procedures; and safety practices."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1101",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "IDSY1101-01",
+      "title": "Introduction to OSHA Safety Regulations",
+      "outcomes": [
+        {
+          "id": "IDSY1101-01.1",
+          "text": "Identify monitoring agencies from which safety regulations can be requested."
+        },
+        {
+          "id": "IDSY1101-01.2",
+          "text": "Discuss the Material Safety Data Sheets (MSDS) Right-to-Know Law."
+        },
+        {
+          "id": "IDSY1101-01.3",
+          "text": "Identify types of fires, extinguishers, and protective clothing."
+        },
+        {
+          "id": "IDSY1101-01.4",
+          "text": "Identify the appropriate action for reporting fires and appropriate firefighting procedures."
+        },
+        {
+          "id": "IDSY1101-01.5",
+          "text": "Demonstrate use of the lab emergency power disconnect (\"kill switch\")."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1101-02",
+      "title": "Electrical Laws and Principles",
+      "outcomes": [
+        {
+          "id": "IDSY1101-02.1",
+          "text": "Define voltage, current, power, resistance, and conductance."
+        },
+        {
+          "id": "IDSY1101-02.2",
+          "text": "Read and interpret color codes to identify resistors."
+        },
+        {
+          "id": "IDSY1101-02.3",
+          "text": "Calculate resistance, conductance, voltage, current, and power."
+        },
+        {
+          "id": "IDSY1101-02.4",
+          "text": "Define and draw simple resistive circuits."
+        },
+        {
+          "id": "IDSY1101-02.5",
+          "text": "Define basic terms used to describe electronics quantities, components, devices, circuits, and systems."
+        },
+        {
+          "id": "IDSY1101-02.6",
+          "text": "Identify the symbols associated with basic electronic components and devices."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1101-03",
+      "title": "Batteries",
+      "outcomes": [
+        {
+          "id": "IDSY1101-03.1",
+          "text": "Explain the concept of polarity as it applies to batteries."
+        },
+        {
+          "id": "IDSY1101-03.2",
+          "text": "Demonstrate a power test of various wet and dry cells and batteries."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1101-04",
+      "title": "Series, Parallel, and Simple Combination Circuits",
+      "outcomes": [
+        {
+          "id": "IDSY1101-04.1",
+          "text": "Measure and compute DC series, parallel and simple combination circuit voltage, current, resistance, and power."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1101-05",
+      "title": "DC Test Equipment",
+      "outcomes": [
+        {
+          "id": "IDSY1101-05.1",
+          "text": "Explain the basic operating principles of a voltmeter, ohmmeter, ammeter, analog multimeter, and digital multimeter."
+        },
+        {
+          "id": "IDSY1101-05.2",
+          "text": "Measure circuit voltage, current, and resistance."
+        },
+        {
+          "id": "IDSY1101-05.3",
+          "text": "Explain the circuit conditions that cause \"shorts\" and \"opens\"."
+        },
+        {
+          "id": "IDSY1101-05.4",
+          "text": "Determine the location of a short in a DC circuit."
+        },
+        {
+          "id": "IDSY1101-05.5",
+          "text": "Determine the location of an open in a DC circuit."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1101-06",
+      "title": "Laboratory Procedures and Safety Devices",
+      "outcomes": [
+        {
+          "id": "IDSY1101-06.1",
+          "text": "List personal and equipment safety rules for working with electrical and electronic circuits and power supplies."
+        },
+        {
+          "id": "IDSY1101-06.2",
+          "text": "Demonstrate an understanding of safety precautions and procedures."
+        },
+        {
+          "id": "IDSY1101-06.3",
+          "text": "Demonstrate the safe use of test equipment."
+        },
+        {
+          "id": "IDSY1101-06.4",
+          "text": "Identify the major types of hazards associated with the electrical/electronics workplace."
+        },
+        {
+          "id": "IDSY1101-06.5",
+          "text": "State the location and activation of the main disconnect switch for the electrical/electronics laboratory."
+        }
+      ]
+    }
+  ]
+}

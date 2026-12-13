@@ -1,0 +1,112 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "AUMF 1110",
+    "title": "Flexible Manufacturing Systems I",
+    "credits": 5,
+    "prerequisites": null,
+    "description": "This course provides instruction in manufacturing control process and work cell interfacing. Emphasis is placed on open and closed loop systems. Instruction is also given in the area of linear integrated circuits. Topics include process control, sensor and cell level interfacing, fluid level, pressure and flow measurement, pneumatic controls, and human factors and safety."
+  },
+  "status": "draft",
+  "source": "https://www.gptc.edu/college-catalog/current/courses/aumf-1110",
+  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "competencies": [
+    {
+      "id": "AUMF1110-01",
+      "title": "Process Control",
+      "outcomes": [
+        {
+          "id": "AUMF1110-01.1",
+          "text": "Describe the elements of a manufacturing process control system."
+        },
+        {
+          "id": "AUMF1110-01.2",
+          "text": "Compare open loop and closed loop control systems."
+        },
+        {
+          "id": "AUMF1110-01.3",
+          "text": "Explain on/off and proportional control in a manufacturing process."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1110-02",
+      "title": "Linear Integrated Circuits",
+      "outcomes": [
+        {
+          "id": "AUMF1110-02.1",
+          "text": "Explain the operation of operational amplifiers used in signal conditioning."
+        },
+        {
+          "id": "AUMF1110-02.2",
+          "text": "Build and test basic op-amp circuits used with process sensors."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1110-03",
+      "title": "Sensor and Cell Level Interfacing",
+      "outcomes": [
+        {
+          "id": "AUMF1110-03.1",
+          "text": "Identify common industrial sensors, including proximity, photoelectric, and limit switches."
+        },
+        {
+          "id": "AUMF1110-03.2",
+          "text": "Wire sensors to controller inputs and verify their operation."
+        },
+        {
+          "id": "AUMF1110-03.3",
+          "text": "Interface devices within a manufacturing work cell."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1110-04",
+      "title": "Fluid Level, Pressure, and Flow Measurement",
+      "outcomes": [
+        {
+          "id": "AUMF1110-04.1",
+          "text": "Describe methods for measuring fluid level, pressure, and flow."
+        },
+        {
+          "id": "AUMF1110-04.2",
+          "text": "Install and calibrate level, pressure, and flow sensing devices."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1110-05",
+      "title": "Pneumatic Controls",
+      "outcomes": [
+        {
+          "id": "AUMF1110-05.1",
+          "text": "Read pneumatic control schematics."
+        },
+        {
+          "id": "AUMF1110-05.2",
+          "text": "Assemble and operate pneumatic control circuits."
+        },
+        {
+          "id": "AUMF1110-05.3",
+          "text": "Troubleshoot pneumatic controls in a work cell."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1110-06",
+      "title": "Human Factors and Safety",
+      "outcomes": [
+        {
+          "id": "AUMF1110-06.1",
+          "text": "Apply safety procedures, including lockout/tagout, in an automated work cell."
+        },
+        {
+          "id": "AUMF1110-06.2",
+          "text": "Describe human factors and ergonomics in automated manufacturing."
+        }
+      ]
+    }
+  ]
+}

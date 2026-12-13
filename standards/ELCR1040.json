@@ -1,0 +1,216 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "ELCR 1040",
+    "title": "Digital and Microprocessor Fundamentals",
+    "credits": 5,
+    "prerequisites": "ELCR 1020 or permission of department",
+    "description": "This course covers digital electronics and microprocessor fundamentals. It introduces basic topics such as binary arithmetic, logic gates and truth tables, Boolean algebra and minimization techniques, logic families, and digital test equipment. Upon completion of the foundational digital requirements, a more advanced study of digital devices and circuits will include such topics as flip-flops, counters, multiplexers and de-multiplexers, encoding and decoding, displays, and analog-to-digital and digital-to-analog conversions. Students will also explore the basic architecture and hardware concepts of the microprocessor."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2022-2023/syllabi/elcr/syllabi/elcr-1040",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "ELCR1040-01",
+      "title": "Binary Arithmetic",
+      "outcomes": [
+        {
+          "id": "ELCR1040-01.1",
+          "text": "Demonstrate knowledge of binary arithmetic principles."
+        },
+        {
+          "id": "ELCR1040-01.2",
+          "text": "Convert between base numbering systems."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-02",
+      "title": "Logic Gates and Truth Tables",
+      "outcomes": [
+        {
+          "id": "ELCR1040-02.1",
+          "text": "Measure input and output terminals of basic logic gates."
+        },
+        {
+          "id": "ELCR1040-02.2",
+          "text": "Verify basic gate operation using truth tables."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-03",
+      "title": "Boolean Algebra and Minimization Techniques",
+      "outcomes": [
+        {
+          "id": "ELCR1040-03.1",
+          "text": "Simplify combinational circuits."
+        },
+        {
+          "id": "ELCR1040-03.2",
+          "text": "Convert among logic diagrams, Boolean expressions, and truth tables."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-04",
+      "title": "Logic Families",
+      "outcomes": [
+        {
+          "id": "ELCR1040-04.1",
+          "text": "List and explain major characteristics of TTL and CMOS logic."
+        },
+        {
+          "id": "ELCR1040-04.2",
+          "text": "List and explain major characteristics of TTL and CMOS logic subfamilies."
+        },
+        {
+          "id": "ELCR1040-04.3",
+          "text": "Explain characteristics of open collector and tri-state logic."
+        },
+        {
+          "id": "ELCR1040-04.4",
+          "text": "Explain techniques used to interface CMOS to TTL and TTL to CMOS."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-05",
+      "title": "Digital Test Equipment",
+      "outcomes": [
+        {
+          "id": "ELCR1040-05.1",
+          "text": "Analyze, troubleshoot, and document basic logic circuits."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-06",
+      "title": "Flip-Flops",
+      "outcomes": [
+        {
+          "id": "ELCR1040-06.1",
+          "text": "Explain basic flip-flop operation using a NAND flip-flop."
+        },
+        {
+          "id": "ELCR1040-06.2",
+          "text": "Explain synchronous and asynchronous modes of operation."
+        },
+        {
+          "id": "ELCR1040-06.3",
+          "text": "Explain clocked flip-flop operation."
+        },
+        {
+          "id": "ELCR1040-06.4",
+          "text": "Explain characteristics of S-R, J-K, and D flip-flops."
+        },
+        {
+          "id": "ELCR1040-06.5",
+          "text": "Explain the schematic symbols used for flip-flops."
+        },
+        {
+          "id": "ELCR1040-06.6",
+          "text": "Troubleshoot various types of flip-flops."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-07",
+      "title": "Counters",
+      "outcomes": [
+        {
+          "id": "ELCR1040-07.1",
+          "text": "Explain synchronous and asynchronous counter operation."
+        },
+        {
+          "id": "ELCR1040-07.2",
+          "text": "Explain the procedure for altering the counter MOD number."
+        },
+        {
+          "id": "ELCR1040-07.3",
+          "text": "Explain counter operation as a frequency counter and as a frequency divider."
+        },
+        {
+          "id": "ELCR1040-07.4",
+          "text": "Explain up/down and pre-settable counter operation."
+        },
+        {
+          "id": "ELCR1040-07.5",
+          "text": "Troubleshoot various counter ICs."
+        },
+        {
+          "id": "ELCR1040-07.6",
+          "text": "Observe a 555 monostable multivibrator and an astable multivibrator in operation."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-08",
+      "title": "Multiplexers and De-multiplexers",
+      "outcomes": [
+        {
+          "id": "ELCR1040-08.1",
+          "text": "Explain multiplexer operations."
+        },
+        {
+          "id": "ELCR1040-08.2",
+          "text": "Explain the operation of the devices used as de-multiplexers."
+        },
+        {
+          "id": "ELCR1040-08.3",
+          "text": "Troubleshoot multiplexer and de-multiplexer circuits."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-09",
+      "title": "Encoding and Decoding",
+      "outcomes": [
+        {
+          "id": "ELCR1040-09.1",
+          "text": "Explain encoder and decoder operation."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-10",
+      "title": "Displays",
+      "outcomes": [
+        {
+          "id": "ELCR1040-10.1",
+          "text": "Explain LCD display theory of operation and list the advantages and disadvantages of its use."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-11",
+      "title": "Analog-to-Digital and Digital-to-Analog Conversions",
+      "outcomes": [
+        {
+          "id": "ELCR1040-11.1",
+          "text": "Explain the use of analog to digital and digital to analog conversion."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1040-12",
+      "title": "Microprocessor Based Systems and Architecture",
+      "outcomes": [
+        {
+          "id": "ELCR1040-12.1",
+          "text": "Draw a functional block diagram of a microprocessor based system to include the accumulator, program counter, status registers, ALU, data, address, and control busses."
+        },
+        {
+          "id": "ELCR1040-12.2",
+          "text": "Identify and explain the following bus concepts: tri-state logic, data bus, address bus, and control bus."
+        },
+        {
+          "id": "ELCR1040-12.3",
+          "text": "Explain address decoders (I/O, RAM, and ROM)."
+        }
+      ]
+    }
+  ]
+}

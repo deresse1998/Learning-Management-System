@@ -1,6 +1,8 @@
-# Learning Management System
+# Classroom AI Tutor (Streamlit prototype)
 
-## Run the tutor app
+This is a working prototype that lives in `legacy/tutor/`. Per `docs/architecture.md`,
+its question-generation logic will later move into the LMS's AI Learning Assistant
+module, and then this Streamlit version retires.
 
 The **Classroom AI Tutor** is a small web app for students. It writes a practice
 question tied to a specific course standard, the student types an answer, and the
@@ -22,9 +24,9 @@ Claude model (`claude-opus-5-5`) and works on phones, tablets and computers.
 
 1. **Download the code.** On the GitHub page click **Code > Download ZIP** and unzip it,
    or run `git clone https://github.com/deresse1998/Learning-Management-System.git`.
-2. **Open a terminal in the project folder.**
+2. **Open a terminal in the tutor's folder.**
    ```
-   cd Learning-Management-System
+   cd Learning-Management-System/legacy/tutor
    ```
 3. **Create a virtual environment** (a private box for this app's packages):
    - Windows: `python -m venv .venv` then `.venv\Scripts\activate`
@@ -50,7 +52,7 @@ steps 2, 3 (just the `activate` part) and 5 are needed.
 
 ### Optional: save your key so you don't paste it every time
 
-Create a file `.streamlit/secrets.toml` containing:
+Create a file `legacy/tutor/.streamlit/secrets.toml` containing:
 
 ```toml
 ANTHROPIC_API_KEY = "sk-ant-your-key-here"
@@ -66,43 +68,26 @@ While the app runs, Streamlit prints a **Network URL** (like `http://192.168.1.2
 Phones on the same Wi-Fi can open that address. Students then use your API key, so only
 share it in class. If you'd rather each student use their own key, leave `secrets.toml` out.
 
-### Adding your own course standards
+### Course standards
 
-Standards live in the `standards/` folder. The app loads every `.json` and `.csv` file
-there, so you can add a file per course. The files included now are **samples**; replace
-them with your official course standards and delete the samples.
+The tutor reads every course file in the repository's top-level `standards/` folder
+(one `<CODE>.json` per course; the format, sources and change rules are in
+`standards/README.md`). In the sidebar you pick a course, a competency, and a
+learning outcome.
 
-**JSON** (one course per file, e.g. `standards/MCHT1011.json`):
+- **Provisional outcomes are always labelled.** A course counts as official only when
+  its file says `"official": true` (or `"status": "official"`). Any other course shows
+  "(provisional)" in the course list, and a "Provisional, not an official TCSG standard"
+  banner and tag on the question and on the grade. Claude is also told never to call
+  those outcomes official.
+- **Every question and grade carries its ids.** Each one shows the course code and
+  learning outcome id it was generated for, and grading uses those same ids.
+- For official courses, the source (authority, catalog year, link) is shown under the outcome.
 
-```json
-{
-  "state": "GA",
-  "system": "TCSG",
-  "course": { "code": "MCHT 1011", "title": "Introduction to Machine Tool", "credits": 4 },
-  "competencies": [
-    {
-      "id": "MCHT1011-01",
-      "title": "Shop Safety",
-      "outcomes": [
-        { "id": "MCHT1011-01.1", "text": "Explain lockout/tagout procedures." }
-      ]
-    }
-  ]
-}
-```
+The loader also accepts a flat CSV (`course_code,course_title,competency_id,competency_title,outcome_id,outcome_text`),
+but a CSV has no approval status, so its outcomes are always shown as provisional.
 
-`state`, `system` and `credits` are optional. Each **outcome** is one standard you can pick.
-
-**CSV** (easy to edit in Excel or Google Sheets; save as CSV). Use these column headers:
-
-```
-course_code,course_title,competency_id,competency_title,outcome_id,outcome_text
-```
-
-One row per standard; a CSV can hold several courses. See
-`standards/sample_quality_control.csv`.
-
-After adding or changing a file, restart the app (Ctrl + C, then `streamlit run app.py`).
+After changing a standards file, restart the app (Ctrl + C, then `streamlit run app.py`).
 If a file has a mistake, the sidebar shows a warning naming it and the rest still loads.
 
 ### Troubleshooting

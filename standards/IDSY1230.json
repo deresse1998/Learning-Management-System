@@ -1,0 +1,370 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDSY 1230",
+    "title": "Industrial Instrumentation",
+    "credits": 4,
+    "prerequisites": "Provisional admission",
+    "description": "This course provides instruction on the principles and practices of instrumentation for industrial process control systems. It emphasizes industrial maintenance techniques for production equipment. Topics include instrument tags; process documentation; basic control theory; sensing pressure, flow, level, and temperature; instrument calibration; and loop tuning."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1230",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "IDSY1230-01",
+      "title": "Industrial Safety",
+      "outcomes": [
+        {
+          "id": "IDSY1230-01.1",
+          "text": "Wear approved PPE (shoes, eye wear, hard hats)."
+        },
+        {
+          "id": "IDSY1230-01.2",
+          "text": "Mount a lock-out tag for use with a padlock."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1230-02",
+      "title": "Instrument Tags",
+      "outcomes": [
+        {
+          "id": "IDSY1230-02.1",
+          "text": "Describe the function of an instrument tag."
+        },
+        {
+          "id": "IDSY1230-02.2",
+          "text": "Identify the measured or initiated variable from an instrument tag."
+        },
+        {
+          "id": "IDSY1230-02.3",
+          "text": "Identify the function of the instrument from an instrument tag."
+        },
+        {
+          "id": "IDSY1230-02.4",
+          "text": "Identify the loop in which the device is connected."
+        },
+        {
+          "id": "IDSY1230-02.5",
+          "text": "Identify the location of the device."
+        },
+        {
+          "id": "IDSY1230-02.6",
+          "text": "Identify the type of instrument as indicated by the tag."
+        },
+        {
+          "id": "IDSY1230-02.7",
+          "text": "Determine if the device is visible to the operator."
+        },
+        {
+          "id": "IDSY1230-02.8",
+          "text": "Interpret an instrument tag."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1230-03",
+      "title": "Process Documentation",
+      "outcomes": [
+        {
+          "id": "IDSY1230-03.1",
+          "text": "Describe the function of a loop sheet."
+        },
+        {
+          "id": "IDSY1230-03.2",
+          "text": "Identify the common valves and instrument symbols found on a loop sheet."
+        },
+        {
+          "id": "IDSY1230-03.3",
+          "text": "Identify the type of line connections found on a loop sheet."
+        },
+        {
+          "id": "IDSY1230-03.4",
+          "text": "Interpret loop sheets."
+        },
+        {
+          "id": "IDSY1230-03.5",
+          "text": "Describe the function of an instrument index."
+        },
+        {
+          "id": "IDSY1230-03.6",
+          "text": "Describe the information found in an instrument index."
+        },
+        {
+          "id": "IDSY1230-03.7",
+          "text": "Use an instrument index to locate information about process devices."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1230-04",
+      "title": "Basic Control Theory",
+      "outcomes": [
+        {
+          "id": "IDSY1230-04.1",
+          "text": "Describe open loop control."
+        },
+        {
+          "id": "IDSY1230-04.2",
+          "text": "Discuss applications for open loop control."
+        },
+        {
+          "id": "IDSY1230-04.3",
+          "text": "Describe closed loop control."
+        },
+        {
+          "id": "IDSY1230-04.4",
+          "text": "Discuss applications for closed loop control."
+        },
+        {
+          "id": "IDSY1230-04.5",
+          "text": "Operate a closed loop system."
+        },
+        {
+          "id": "IDSY1230-04.6",
+          "text": "Describe proportional control."
+        },
+        {
+          "id": "IDSY1230-04.7",
+          "text": "Discuss proportional band and its effect on sensitivity and accuracy."
+        },
+        {
+          "id": "IDSY1230-04.8",
+          "text": "Demonstrate process response with a wide proportional band and a narrow proportional band."
+        },
+        {
+          "id": "IDSY1230-04.9",
+          "text": "Describe integral control."
+        },
+        {
+          "id": "IDSY1230-04.10",
+          "text": "Discuss the integral constant and its effect on sensitivity and accuracy."
+        },
+        {
+          "id": "IDSY1230-04.11",
+          "text": "Demonstrate process response with a high integral constant and a low integral constant."
+        },
+        {
+          "id": "IDSY1230-04.12",
+          "text": "Discuss reset wind-up and its effect on process response."
+        },
+        {
+          "id": "IDSY1230-04.13",
+          "text": "Describe the operation of a Proportional Integral control loop."
+        },
+        {
+          "id": "IDSY1230-04.14",
+          "text": "Set up and operate a PI control loop."
+        },
+        {
+          "id": "IDSY1230-04.15",
+          "text": "Describe Derivative control."
+        },
+        {
+          "id": "IDSY1230-04.16",
+          "text": "Discuss the Derivative constant and its effect on sensitivity and accuracy."
+        },
+        {
+          "id": "IDSY1230-04.17",
+          "text": "Demonstrate process response with a high Derivative constant and a low Derivative constant."
+        },
+        {
+          "id": "IDSY1230-04.18",
+          "text": "Describe the operation of a Proportional Integral Derivative control loop."
+        },
+        {
+          "id": "IDSY1230-04.19",
+          "text": "Set up and operate a PID control loop."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1230-05",
+      "title": "Sensing Pressure, Flow, Level, and Temperature",
+      "outcomes": [
+        {
+          "id": "IDSY1230-05.1",
+          "text": "Describe the function of pressure in common process systems."
+        },
+        {
+          "id": "IDSY1230-05.2",
+          "text": "Describe the application and operation of common pressure instruments."
+        },
+        {
+          "id": "IDSY1230-05.3",
+          "text": "Identify common pressure instruments."
+        },
+        {
+          "id": "IDSY1230-05.4",
+          "text": "Connect and operate a pressure loop."
+        },
+        {
+          "id": "IDSY1230-05.5",
+          "text": "Describe the function of flow in common process systems."
+        },
+        {
+          "id": "IDSY1230-05.6",
+          "text": "Describe the application and operation of common flow instruments."
+        },
+        {
+          "id": "IDSY1230-05.7",
+          "text": "Identify common flow instruments."
+        },
+        {
+          "id": "IDSY1230-05.8",
+          "text": "Connect and operate a flow loop."
+        },
+        {
+          "id": "IDSY1230-05.9",
+          "text": "Describe the function of level in common process systems."
+        },
+        {
+          "id": "IDSY1230-05.10",
+          "text": "Describe the application and operation of common level instruments."
+        },
+        {
+          "id": "IDSY1230-05.11",
+          "text": "Identify common level instruments."
+        },
+        {
+          "id": "IDSY1230-05.12",
+          "text": "Connect and operate a level loop."
+        },
+        {
+          "id": "IDSY1230-05.13",
+          "text": "Describe the function of temperature in common process systems."
+        },
+        {
+          "id": "IDSY1230-05.14",
+          "text": "Identify the four temperature scales and their applications."
+        },
+        {
+          "id": "IDSY1230-05.15",
+          "text": "Describe the application and operation of common temperature instruments."
+        },
+        {
+          "id": "IDSY1230-05.16",
+          "text": "Identify common temperature instruments."
+        },
+        {
+          "id": "IDSY1230-05.17",
+          "text": "Connect and operate a temperature loop."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1230-06",
+      "title": "Instrument Calibration",
+      "outcomes": [
+        {
+          "id": "IDSY1230-06.1",
+          "text": "Describe instrument calibration and its role in process system maintenance."
+        },
+        {
+          "id": "IDSY1230-06.2",
+          "text": "Identify and discuss calibration test equipment."
+        },
+        {
+          "id": "IDSY1230-06.3",
+          "text": "Define commonly used calibration terms such as sensitivity, resolution, hysteresis, range, span, and accuracy."
+        },
+        {
+          "id": "IDSY1230-06.4",
+          "text": "Discuss and demonstrate a zero error."
+        },
+        {
+          "id": "IDSY1230-06.5",
+          "text": "Discuss and demonstrate an angular error."
+        },
+        {
+          "id": "IDSY1230-06.6",
+          "text": "Discuss and demonstrate an error that has both a zero error and an angular error."
+        },
+        {
+          "id": "IDSY1230-06.7",
+          "text": "Identify and discuss the types of conformity and the applications of each."
+        },
+        {
+          "id": "IDSY1230-06.8",
+          "text": "Identify and discuss the types of linearity and the applications of each."
+        },
+        {
+          "id": "IDSY1230-06.9",
+          "text": "Describe the considerations when calibrating a level device."
+        },
+        {
+          "id": "IDSY1230-06.10",
+          "text": "Calibrate a level device."
+        },
+        {
+          "id": "IDSY1230-06.11",
+          "text": "Describe the considerations when calibrating a flow device."
+        },
+        {
+          "id": "IDSY1230-06.12",
+          "text": "Calibrate a flow device."
+        },
+        {
+          "id": "IDSY1230-06.13",
+          "text": "Describe the considerations when calibrating a pressure device."
+        },
+        {
+          "id": "IDSY1230-06.14",
+          "text": "Calibrate a pressure device."
+        },
+        {
+          "id": "IDSY1230-06.15",
+          "text": "Describe the considerations when calibrating a temperature device."
+        },
+        {
+          "id": "IDSY1230-06.16",
+          "text": "Calibrate a temperature device."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1230-07",
+      "title": "Loop Tuning",
+      "outcomes": [
+        {
+          "id": "IDSY1230-07.1",
+          "text": "Describe the types of process response and the applications of each."
+        },
+        {
+          "id": "IDSY1230-07.2",
+          "text": "Describe quarter wave decay and its application in control loops."
+        },
+        {
+          "id": "IDSY1230-07.3",
+          "text": "Describe how to determine ultimate gain."
+        },
+        {
+          "id": "IDSY1230-07.4",
+          "text": "Describe dead time's cause and effects on a process system."
+        },
+        {
+          "id": "IDSY1230-07.5",
+          "text": "Identify methods for reducing process dead time."
+        },
+        {
+          "id": "IDSY1230-07.6",
+          "text": "Define rise time and its effect on process systems."
+        },
+        {
+          "id": "IDSY1230-07.7",
+          "text": "Describe a time constant and its use in process systems."
+        },
+        {
+          "id": "IDSY1230-07.8",
+          "text": "Describe a multiple capacity process and the considerations when tuning a multiple capacity process."
+        },
+        {
+          "id": "IDSY1230-07.9",
+          "text": "Tune a process control loop."
+        }
+      ]
+    }
+  ]
+}

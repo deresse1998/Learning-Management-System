@@ -1,0 +1,82 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "ECET 1111L",
+    "title": "Digital Systems I Lab",
+    "credits": 1,
+    "prerequisites": null,
+    "description": "Laboratory companion to ECET 1111. Laboratory work parallels class work using trainers and simulation software for digital circuit fundamentals, simplification of logic circuits, sequential and combinational logic circuits, programmable logic devices, flip-flops and registers, binary number system, and arithmetic and logic operations."
+  },
+  "status": "draft",
+  "source": "https://www.gptc.edu/college-catalog/current/courses/ecet-1111l",
+  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "competencies": [
+    {
+      "id": "ECET1111L-01",
+      "title": "Lab Safety and Equipment",
+      "outcomes": [
+        {
+          "id": "ECET1111L-01.1",
+          "text": "Follow lab safety and ESD handling procedures for digital ICs."
+        },
+        {
+          "id": "ECET1111L-01.2",
+          "text": "Use a logic probe, multimeter, and digital trainer to test circuits."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111L-02",
+      "title": "Logic Gate Circuits",
+      "outcomes": [
+        {
+          "id": "ECET1111L-02.1",
+          "text": "Wire logic gate ICs on a breadboard or trainer and verify their truth tables."
+        },
+        {
+          "id": "ECET1111L-02.2",
+          "text": "Read IC data sheets and pin diagrams."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111L-03",
+      "title": "Combinational Logic Lab",
+      "outcomes": [
+        {
+          "id": "ECET1111L-03.1",
+          "text": "Build and test simplified combinational logic circuits."
+        },
+        {
+          "id": "ECET1111L-03.2",
+          "text": "Simulate logic circuits using simulation software."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111L-04",
+      "title": "Sequential Logic Lab",
+      "outcomes": [
+        {
+          "id": "ECET1111L-04.1",
+          "text": "Build and test flip-flop, register, and counter circuits."
+        },
+        {
+          "id": "ECET1111L-04.2",
+          "text": "Troubleshoot faults in digital circuits."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111L-05",
+      "title": "Programmable Logic Lab",
+      "outcomes": [
+        {
+          "id": "ECET1111L-05.1",
+          "text": "Program a PLD with a logic design and verify its operation."
+        }
+      ]
+    }
+  ]
+}

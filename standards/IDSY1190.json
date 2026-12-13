@@ -1,0 +1,340 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDSY 1190",
+    "title": "Fluid Power and Piping Systems",
+    "credits": 4,
+    "prerequisites": "Provisional admission",
+    "description": "This course provides instruction in the fundamentals of safely operating hydraulic, pneumatic, and pump and piping systems. Instructors also discuss theory and practical application concepts. Topics include hydraulic system principles and components; pneumatic system principles and components; and the installation, maintenance, and troubleshooting of pump and piping systems."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1190",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "IDSY1190-01",
+      "title": "Industrial Safety",
+      "outcomes": [
+        {
+          "id": "IDSY1190-01.1",
+          "text": "Wear approved PPE (shoes, eye wear, hard hats)."
+        },
+        {
+          "id": "IDSY1190-01.2",
+          "text": "Mount a lock-out tag for use with a padlock."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1190-02",
+      "title": "Hydraulic System Principles",
+      "outcomes": [
+        {
+          "id": "IDSY1190-02.1",
+          "text": "Define and discuss the following basic hydraulic terms: hydraulic, force, weight, mass, work, and pressure."
+        },
+        {
+          "id": "IDSY1190-02.2",
+          "text": "Explain how hydraulic power is transmitted."
+        },
+        {
+          "id": "IDSY1190-02.3",
+          "text": "Discuss conservation of energy as it applies to a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-02.4",
+          "text": "State the laws of physics that relate to hydraulic applications."
+        },
+        {
+          "id": "IDSY1190-02.5",
+          "text": "Explain how force, weight, mass, and pressure are used in the operation of hydraulic devices."
+        },
+        {
+          "id": "IDSY1190-02.6",
+          "text": "Use formulas to compute solutions for single variable problems relating to hydraulic systems where force, weight, mass, pressure, and work are the unknowns."
+        },
+        {
+          "id": "IDSY1190-02.7",
+          "text": "Identify the advantages of hydraulic power when compared to other methods of power transmission."
+        },
+        {
+          "id": "IDSY1190-02.8",
+          "text": "Identify the symbols used to represent components in a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-02.9",
+          "text": "Identify the purpose of a hydraulic system using circuit diagrams."
+        },
+        {
+          "id": "IDSY1190-02.10",
+          "text": "Draw a complete hydraulic system schematic using the appropriate symbols."
+        },
+        {
+          "id": "IDSY1190-02.11",
+          "text": "Read and interpret a hydraulic system schematic."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1190-03",
+      "title": "Hydraulic System Components",
+      "outcomes": [
+        {
+          "id": "IDSY1190-03.1",
+          "text": "Check for symptoms of binding rods and pistons."
+        },
+        {
+          "id": "IDSY1190-03.2",
+          "text": "Align a piston in a hydraulic cylinder."
+        },
+        {
+          "id": "IDSY1190-03.3",
+          "text": "Discuss the purpose and use of servo-proportional valves (SPV)."
+        },
+        {
+          "id": "IDSY1190-03.4",
+          "text": "Discuss troubleshooting procedures for actuators in a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-03.5",
+          "text": "Inspect a pressure control relief valve."
+        },
+        {
+          "id": "IDSY1190-03.6",
+          "text": "Measure the pressure in a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-03.7",
+          "text": "Measure the flow of fluid in a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-03.8",
+          "text": "Null a hydraulic servo valve."
+        },
+        {
+          "id": "IDSY1190-03.9",
+          "text": "Replace valves in a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-03.10",
+          "text": "Adjust the hydraulic pressure at a valve."
+        },
+        {
+          "id": "IDSY1190-03.11",
+          "text": "Test the accumulator charge in a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-03.12",
+          "text": "Recharge an accumulator."
+        },
+        {
+          "id": "IDSY1190-03.13",
+          "text": "Replace a defective accumulator."
+        },
+        {
+          "id": "IDSY1190-03.14",
+          "text": "Explain how hydraulic fluid is manufactured."
+        },
+        {
+          "id": "IDSY1190-03.15",
+          "text": "Identify types of hydraulic fluids and discuss their characteristics."
+        },
+        {
+          "id": "IDSY1190-03.16",
+          "text": "Explain viscosity ratings."
+        },
+        {
+          "id": "IDSY1190-03.17",
+          "text": "Select hydraulic fluids appropriate to the types of seals used in the system."
+        },
+        {
+          "id": "IDSY1190-03.18",
+          "text": "Check the fluid level in a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-03.19",
+          "text": "Replace and clean hydraulic filters and strainers."
+        },
+        {
+          "id": "IDSY1190-03.20",
+          "text": "Drain and refill a hydraulic system with the correct fluid."
+        },
+        {
+          "id": "IDSY1190-03.21",
+          "text": "Identify the various pumps used in the industry."
+        },
+        {
+          "id": "IDSY1190-03.22",
+          "text": "Refer to the proper section of the ASME codes for information on code requirements for industrial pumps."
+        },
+        {
+          "id": "IDSY1190-03.23",
+          "text": "Discuss gear, vane, and piston pump principles of operation."
+        },
+        {
+          "id": "IDSY1190-03.24",
+          "text": "Discuss the applications of various pumps used in the industry."
+        },
+        {
+          "id": "IDSY1190-03.25",
+          "text": "Discuss cavitation in a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-03.26",
+          "text": "Discuss pseudo-cavitation in a hydraulic system."
+        },
+        {
+          "id": "IDSY1190-03.27",
+          "text": "Discuss the effects of atmospheric pressure on the suction side of the pump."
+        },
+        {
+          "id": "IDSY1190-03.28",
+          "text": "Inspect a hydraulic pump for proper operation before and after an installation."
+        },
+        {
+          "id": "IDSY1190-03.29",
+          "text": "Determine the type of pump required for a specific application."
+        },
+        {
+          "id": "IDSY1190-03.30",
+          "text": "Install, maintain, and troubleshoot an industrial pump."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1190-04",
+      "title": "Pneumatic System Principles",
+      "outcomes": [
+        {
+          "id": "IDSY1190-04.1",
+          "text": "Define the terms force, weight, mass, pressure, volume, work, PSI, PSIA, PSIG, compressibility, pneumatic energy, and kinetic energy as they relate to pneumatic systems."
+        },
+        {
+          "id": "IDSY1190-04.2",
+          "text": "Describe the relationship between the following: force and area, work and time, volume and pressure, temperature and pressure, and temperature, volume, and pressure."
+        },
+        {
+          "id": "IDSY1190-04.3",
+          "text": "Describe the effects of air viscosity on velocity."
+        },
+        {
+          "id": "IDSY1190-04.4",
+          "text": "Explain Bernoulli's Principle."
+        },
+        {
+          "id": "IDSY1190-04.5",
+          "text": "Describe the relationship between pneumatic leverage and travel."
+        },
+        {
+          "id": "IDSY1190-04.6",
+          "text": "Use formulas to compute pneumatic output force when given input force and cylinder areas."
+        },
+        {
+          "id": "IDSY1190-04.7",
+          "text": "Use formulas to compute work when given cylinder bore, stroke, and air pressure."
+        },
+        {
+          "id": "IDSY1190-04.8",
+          "text": "Use formulas to compute output cylinder travel when given input cylinder travel and leverage increase ratio."
+        },
+        {
+          "id": "IDSY1190-04.9",
+          "text": "Identify the symbols used to represent components of pneumatic systems."
+        },
+        {
+          "id": "IDSY1190-04.10",
+          "text": "Describe the operation of pneumatic systems when supplied with a systems schematic."
+        },
+        {
+          "id": "IDSY1190-04.11",
+          "text": "Verify air logic with a pneumatic system diagram."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1190-05",
+      "title": "Pneumatic System Components",
+      "outcomes": [
+        {
+          "id": "IDSY1190-05.1",
+          "text": "Describe the various types of compressors."
+        },
+        {
+          "id": "IDSY1190-05.2",
+          "text": "Analyze the functions of compressors."
+        },
+        {
+          "id": "IDSY1190-05.3",
+          "text": "Service pneumatic system compressors."
+        },
+        {
+          "id": "IDSY1190-05.4",
+          "text": "Disassemble and reassemble a pneumatic system compressor."
+        },
+        {
+          "id": "IDSY1190-05.5",
+          "text": "Describe the various types of valves used in pneumatic systems."
+        },
+        {
+          "id": "IDSY1190-05.6",
+          "text": "Analyze the function of commonly used types of pneumatic valves."
+        },
+        {
+          "id": "IDSY1190-05.7",
+          "text": "Verify pneumatic valve operation."
+        },
+        {
+          "id": "IDSY1190-05.8",
+          "text": "Identify commonly used types of actuators."
+        },
+        {
+          "id": "IDSY1190-05.9",
+          "text": "Describe the operation of commonly used types of actuators."
+        },
+        {
+          "id": "IDSY1190-05.10",
+          "text": "Verify the proper operation of an air motor."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1190-06",
+      "title": "Piping Systems",
+      "outcomes": [
+        {
+          "id": "IDSY1190-06.1",
+          "text": "Discuss and identify various materials used in piping systems."
+        },
+        {
+          "id": "IDSY1190-06.2",
+          "text": "Identify various fittings used in piping systems."
+        },
+        {
+          "id": "IDSY1190-06.3",
+          "text": "Discuss and calculate fitting allowances and pipe measurements."
+        },
+        {
+          "id": "IDSY1190-06.4",
+          "text": "Cut, ream, and thread steel pipe."
+        },
+        {
+          "id": "IDSY1190-06.5",
+          "text": "Prepare tubing for installation by flaring, soldering, and using compression fittings."
+        },
+        {
+          "id": "IDSY1190-06.6",
+          "text": "Identify and discuss the types of valves used in piping systems."
+        },
+        {
+          "id": "IDSY1190-06.7",
+          "text": "Install various valves used in piping systems."
+        },
+        {
+          "id": "IDSY1190-06.8",
+          "text": "Refer to the proper section of the ASME codes for information on code requirements for piping systems."
+        }
+      ]
+    }
+  ]
+}

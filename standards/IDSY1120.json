@@ -1,0 +1,154 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDSY 1120",
+    "title": "Basic Industrial PLCs",
+    "credits": 4,
+    "prerequisites": "Provisional admission",
+    "description": "This course introduces the operational theory, systems terminology, installation, and programming procedures for programmable logic controllers. Instructors place emphasis on PLC programming, connections, installation, and start-up procedures. Other topics include timers and counters, relay logic instructions, and hardware and software applications."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1120",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "IDSY1120-01",
+      "title": "Industrial Safety",
+      "outcomes": [
+        {
+          "id": "IDSY1120-01.1",
+          "text": "Mount a lock-out tag for use with a padlock."
+        },
+        {
+          "id": "IDSY1120-01.2",
+          "text": "Wear approved PPE (shoes, eye wear, hard hats)."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1120-02",
+      "title": "PLC Hardware and Software",
+      "outcomes": [
+        {
+          "id": "IDSY1120-02.1",
+          "text": "Identify and discuss the function of all PLC components."
+        },
+        {
+          "id": "IDSY1120-02.2",
+          "text": "Discuss and install PLC software."
+        },
+        {
+          "id": "IDSY1120-02.3",
+          "text": "Discuss common terminology used in PLC applications."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1120-03",
+      "title": "PLC Installation, Configuration, and Setup",
+      "outcomes": [
+        {
+          "id": "IDSY1120-03.1",
+          "text": "Completely install a PLC processor, power supply and I/O cards."
+        },
+        {
+          "id": "IDSY1120-03.2",
+          "text": "Use PLC software to set up and configure a PLC for operation."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1120-04",
+      "title": "PLC Programming Basics",
+      "outcomes": [
+        {
+          "id": "IDSY1120-04.1",
+          "text": "Discuss the operation of the following logic gates: AND, OR, NAND, NOR, XOR, XNOR, NOT, and BUFFERS."
+        },
+        {
+          "id": "IDSY1120-04.2",
+          "text": "Discuss and convert values using Decimal, Binary, Octal, Hexadecimal, and Binary Coded Decimal."
+        },
+        {
+          "id": "IDSY1120-04.3",
+          "text": "Discuss the terms related to data storage including: Data Words, Bytes, Nibbles, Bits, Signed and Unsigned Integers, and Double Words."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1120-05",
+      "title": "Ladder Logic Instructions",
+      "outcomes": [
+        {
+          "id": "IDSY1120-05.1",
+          "text": "Discuss and execute relay instructions including Examine if Closed/Normally Open, Examine if Open/Normally Closed, Output/Coil, Latch and Unlatch, and One Shot."
+        },
+        {
+          "id": "IDSY1120-05.2",
+          "text": "Discuss the addressing for bit level instructions."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1120-06",
+      "title": "Timers and Counters",
+      "outcomes": [
+        {
+          "id": "IDSY1120-06.1",
+          "text": "Discuss the operation of on-delay timers, off-delay timers, and retentive timers."
+        },
+        {
+          "id": "IDSY1120-06.2",
+          "text": "Program and execute each type of timer in a program."
+        },
+        {
+          "id": "IDSY1120-06.3",
+          "text": "Reset operation for timers."
+        },
+        {
+          "id": "IDSY1120-06.4",
+          "text": "Discuss the operation of up and down counters."
+        },
+        {
+          "id": "IDSY1120-06.5",
+          "text": "Program and execute each type of counter in a program."
+        },
+        {
+          "id": "IDSY1120-06.6",
+          "text": "Reset operation for counters."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1120-07",
+      "title": "Connecting Field Devices to I/O Cards",
+      "outcomes": [
+        {
+          "id": "IDSY1120-07.1",
+          "text": "Discuss the operation of Triacs and Diacs."
+        },
+        {
+          "id": "IDSY1120-07.2",
+          "text": "Discuss the difference between Sourcing and Sinking."
+        },
+        {
+          "id": "IDSY1120-07.3",
+          "text": "Discuss the difference between NPN and PNP."
+        },
+        {
+          "id": "IDSY1120-07.4",
+          "text": "Install switches and other control devices to input cards and address the terminals."
+        },
+        {
+          "id": "IDSY1120-07.5",
+          "text": "Install relays, indicator lights, solenoids, and motor starters to output cards and address the terminals."
+        },
+        {
+          "id": "IDSY1120-07.6",
+          "text": "Write and execute a program using field connected devices."
+        }
+      ]
+    }
+  ]
+}

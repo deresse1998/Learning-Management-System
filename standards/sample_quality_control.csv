@@ -1,4 +1,0 @@
-course_code,course_title,competency_id,competency_title,outcome_id,outcome_text
-SAMPLE-QC,Quality Control (sample CSV),QC-SPC,Statistical Process Control,QC-SPC.1,"Calculate the mean, range, and control limits for an X-bar and R chart."
-SAMPLE-QC,Quality Control (sample CSV),QC-SPC,Statistical Process Control,QC-SPC.2,Recognize when a process is out of control using common control chart rules.
-SAMPLE-QC,Quality Control (sample CSV),QC-LEAN,Lean Manufacturing,QC-LEAN.1,Identify the eight wastes of lean manufacturing in a shop-floor scenario.
