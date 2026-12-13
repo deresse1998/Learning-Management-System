@@ -1,12 +1,35 @@
 # Installation and development guide
 
 How to run the LMS on your own computer and check that it works. (The full
-Installation Guide grows with each phase; this covers Phase 2 step 1.)
+Installation Guide grows with each phase; this covers Phase 2 steps 1 and 2.)
 
 ## What you need once
 
 1. **Node.js 22 or newer**: download the "LTS" installer from nodejs.org.
 2. **Git**, and a copy of this repository (`git clone ...`).
+
+## Set up the database (once)
+
+The app stores everything in PostgreSQL 16. The easiest way to run it locally
+is Docker Desktop (free for education and small use):
+
+```bash
+docker compose up -d                  # starts PostgreSQL in the background
+cp .env.example .env.local            # database settings for your computer
+npm install                           # also prepares the database client
+npm run db:deploy                     # creates the tables
+npm run db:seed                       # loads made-up demo organizations and users
+```
+
+Without Docker, install PostgreSQL 16, create two databases (`lms_dev` and
+`lms_test`), and put their addresses in `.env.local` as shown in `.env.example`.
+
+| Command | What it does |
+| --- | --- |
+| `npm run db:deploy` | Applies any new migrations to your database |
+| `npm run db:migrate` | For developers: after editing `prisma/schema.prisma`, creates a new migration |
+| `npm run db:seed` | Loads the demo data (safe to run again) |
+| `npm run db:studio` | Opens a browser view of the database tables |
 
 ## Run the app
 
@@ -31,11 +54,14 @@ under `src/` appear in the browser right away. Press Ctrl+C to stop.
 | `npx playwright install chromium` | One time: downloads the test browser |
 | `npm run test:e2e` | Browser tests on a phone and a desktop screen, including WCAG 2.2 AA accessibility scans, against the production build (run `npm run build` first) |
 
+| `npm run test:db` | Database tests (tables, rules, cross-organization protection) against the `_test` database; needs PostgreSQL running |
+
 `npm run check` runs lint, type check and unit tests together.
 
 ## Where things live
 
 ```
+prisma/         database schema, migrations and demo seed data
 src/app/        pages and API routes (Next.js App Router)
 src/app/api/v1/ REST API for mobile apps and integrations
 src/core/       platform-wide code: tenant context, permissions, audit log (coming)
@@ -47,5 +73,5 @@ docs/           architecture, decisions, guides
 
 ## Settings and secrets
 
-Copy `.env.example` to `.env.local` when a step needs settings. `.env.local` is
-never committed. Phase 2 step 1 needs no settings.
+Copy `.env.example` to `.env.local`. `.env.local` is never committed. The
+passwords in `.env.example` are for a database on your own computer only.

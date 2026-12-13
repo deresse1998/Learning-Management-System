@@ -46,3 +46,6 @@ next-env.d.ts
 
 # allow the example env file
 !.env.example
+
+# generated database client (made by "prisma generate")
+/src/generated/
