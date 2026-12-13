@@ -1,0 +1,288 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "IDSY 1110",
+    "title": "Industrial Motor Controls I",
+    "credits": 4,
+    "prerequisites": "Provisional admission",
+    "description": "This course introduces the fundamental concepts, principles, and devices involved in industrial motor controls; theories and applications of single- and three-phase motors; wiring motor control circuits; and magnetic starters and braking. Topics include motor theory and operating principles, control devices, symbols and schematic diagrams, National Electrical Manufacturers Association standards, Article 430 of the National Electric Code, preventative maintenance, and troubleshooting."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1110",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "IDSY1110-01",
+      "title": "Industrial Safety",
+      "outcomes": [
+        {
+          "id": "IDSY1110-01.1",
+          "text": "Wear approved PPE (shoes, eye wear, hard hats)."
+        },
+        {
+          "id": "IDSY1110-01.2",
+          "text": "Mount a lock-out tag for use with a padlock."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1110-02",
+      "title": "Motor Theory and Operating Principles",
+      "outcomes": [
+        {
+          "id": "IDSY1110-02.1",
+          "text": "Describe the laws of magnetism and their application to AC and DC motors."
+        },
+        {
+          "id": "IDSY1110-02.2",
+          "text": "Compare the operating principles of AC motors with those of DC motors."
+        },
+        {
+          "id": "IDSY1110-02.3",
+          "text": "Compare the characteristics of AC motors with those of DC motors."
+        },
+        {
+          "id": "IDSY1110-02.4",
+          "text": "Define terms associated with electric motors."
+        },
+        {
+          "id": "IDSY1110-02.5",
+          "text": "Identify the component parts of an electric motor."
+        },
+        {
+          "id": "IDSY1110-02.6",
+          "text": "Name different types of AC and DC motors."
+        },
+        {
+          "id": "IDSY1110-02.7",
+          "text": "Determine voltage, amperage, speed, horsepower, NEMA class, and environmental requirements of electric motors using data from the motor name plate."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1110-03",
+      "title": "Principles of Motor Controls",
+      "outcomes": [
+        {
+          "id": "IDSY1110-03.1",
+          "text": "Describe the operating characteristics of the three classes of DC motors."
+        },
+        {
+          "id": "IDSY1110-03.2",
+          "text": "State the function of starter devices in DC motors."
+        },
+        {
+          "id": "IDSY1110-03.3",
+          "text": "Name the types of manual DC motor starters."
+        },
+        {
+          "id": "IDSY1110-03.4",
+          "text": "Identify the components used in DC motor controls."
+        },
+        {
+          "id": "IDSY1110-03.5",
+          "text": "Name the types of automatic DC motor starters."
+        },
+        {
+          "id": "IDSY1110-03.6",
+          "text": "Describe the methods of controlling the speed of DC motors."
+        },
+        {
+          "id": "IDSY1110-03.7",
+          "text": "Describe the operating characteristics of the three classes of AC motors."
+        },
+        {
+          "id": "IDSY1110-03.8",
+          "text": "State the purpose of controllers in AC motor circuits."
+        },
+        {
+          "id": "IDSY1110-03.9",
+          "text": "Name the types of AC motor controllers."
+        },
+        {
+          "id": "IDSY1110-03.10",
+          "text": "Identify the components used in AC motor controls."
+        },
+        {
+          "id": "IDSY1110-03.11",
+          "text": "Describe the methods used to provide circuit protection in AC motor control applications."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1110-04",
+      "title": "Control Devices",
+      "outcomes": [
+        {
+          "id": "IDSY1110-04.1",
+          "text": "Identify and describe various devices used for sensing temperature, pressure, level, motion and position."
+        },
+        {
+          "id": "IDSY1110-04.2",
+          "text": "Identify and describe the devices used in switching circuits."
+        },
+        {
+          "id": "IDSY1110-04.3",
+          "text": "Identify and describe the devices used for motor overload protection."
+        },
+        {
+          "id": "IDSY1110-04.4",
+          "text": "Identify and describe the devices used for ground fault and short circuit protection."
+        },
+        {
+          "id": "IDSY1110-04.5",
+          "text": "Identify and describe various other devices used in motor control circuits."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1110-05",
+      "title": "Symbols and Schematic Diagrams",
+      "outcomes": [
+        {
+          "id": "IDSY1110-05.1",
+          "text": "Identify and draw the various symbols for components and conditional state of devices used in motor control circuits."
+        },
+        {
+          "id": "IDSY1110-05.2",
+          "text": "Describe a typical motor control schematic."
+        },
+        {
+          "id": "IDSY1110-05.3",
+          "text": "Draw a schematic diagram of a motor control circuit."
+        },
+        {
+          "id": "IDSY1110-05.4",
+          "text": "Interpret schematic diagrams of various motor control circuits."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1110-06",
+      "title": "Magnetic Starters and Braking",
+      "outcomes": [
+        {
+          "id": "IDSY1110-06.1",
+          "text": "Wire control transformers for the various 24V, 120V, and 230V secondary control voltages."
+        },
+        {
+          "id": "IDSY1110-06.2",
+          "text": "Wire an across-the-line motor starter using a start-stop switch."
+        },
+        {
+          "id": "IDSY1110-06.3",
+          "text": "Wire a forward/reverse motor control using a stop/forward/reverse switch."
+        },
+        {
+          "id": "IDSY1110-06.4",
+          "text": "Wire a magnetic starter for a motor control using a run/jog/stop switch without a control relay."
+        },
+        {
+          "id": "IDSY1110-06.5",
+          "text": "Wire a magnetic starter for a motor control using a control relay and a run/jog/stop switch."
+        },
+        {
+          "id": "IDSY1110-06.6",
+          "text": "Identify and describe the different dynamic, plugging, electronic, electric, and manual types of motor braking devices used in industry."
+        },
+        {
+          "id": "IDSY1110-06.7",
+          "text": "Install a braking system on a motor."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1110-07",
+      "title": "NEMA Standards",
+      "outcomes": [
+        {
+          "id": "IDSY1110-07.1",
+          "text": "Identify the purpose of NEMA standards for electric motors."
+        },
+        {
+          "id": "IDSY1110-07.2",
+          "text": "Relate NEMA design codes to operating characteristics of electric motors."
+        },
+        {
+          "id": "IDSY1110-07.3",
+          "text": "Describe NEMA standards for types of electric motor enclosures."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1110-08",
+      "title": "Article 430 NEC",
+      "outcomes": [
+        {
+          "id": "IDSY1110-08.1",
+          "text": "Calculate the size for branch circuit conductors covered by NEC section 430-22."
+        },
+        {
+          "id": "IDSY1110-08.2",
+          "text": "Calculate the size for feeder circuit protection covered by NEC section 430-22."
+        },
+        {
+          "id": "IDSY1110-08.3",
+          "text": "Calculate the size for ground fault/short circuit protection (fuses and circuit breakers) using locked rotor current, Table 430-152 and Article 430-52 of the NEC."
+        },
+        {
+          "id": "IDSY1110-08.4",
+          "text": "Calculate the size of overload protection according to sections 430-74 and 430-34 of the NEC."
+        },
+        {
+          "id": "IDSY1110-08.5",
+          "text": "Size and locate the motor disconnects according to NEC Part H, Article 430."
+        },
+        {
+          "id": "IDSY1110-08.6",
+          "text": "Size controllers according to the NEMA standards."
+        },
+        {
+          "id": "IDSY1110-08.7",
+          "text": "Calculate the size of control conductors according to Article 430-72 of the NEC."
+        },
+        {
+          "id": "IDSY1110-08.8",
+          "text": "Size raceways for motor control circuits using Chapter 9: Tables 3A, 3B, 3C, 4, and 5 of the NEC."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1110-09",
+      "title": "Preventive Maintenance and Troubleshooting",
+      "outcomes": [
+        {
+          "id": "IDSY1110-09.1",
+          "text": "Perform visual inspection using the procedure described in the manufacturer's service manual."
+        },
+        {
+          "id": "IDSY1110-09.2",
+          "text": "Lubricate a motor according to the procedure described in the manufacturer's service manual."
+        },
+        {
+          "id": "IDSY1110-09.3",
+          "text": "Clean a motor according to the procedure outlined in the manufacturer's service manual."
+        },
+        {
+          "id": "IDSY1110-09.4",
+          "text": "Discuss techniques for troubleshooting electric motors."
+        }
+      ]
+    },
+    {
+      "id": "IDSY1110-10",
+      "title": "Laboratory Safety Procedures and Practices",
+      "outcomes": [
+        {
+          "id": "IDSY1110-10.1",
+          "text": "Review general safety standards for working with electrical components in the laboratory."
+        },
+        {
+          "id": "IDSY1110-10.2",
+          "text": "Identify and discuss the potential safety hazards and precautions of working with specific electric motors and controlling devices."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "ECET 1111",
+    "title": "Digital Systems I",
+    "credits": 3,
+    "prerequisites": null,
+    "description": "Study of digital circuit fundamentals with an emphasis on digital electronics and techniques, simplification of logic circuits, sequential and combinational logic circuits, programmable logic devices, flip-flops and registers, binary number system, and arithmetic and logic operations."
+  },
+  "status": "draft",
+  "source": "https://www.gptc.edu/college-catalog/current/courses/ecet-1111",
+  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "competencies": [
+    {
+      "id": "ECET1111-01",
+      "title": "Binary Number System",
+      "outcomes": [
+        {
+          "id": "ECET1111-01.1",
+          "text": "Convert among decimal, binary, octal, hexadecimal, and BCD number systems."
+        },
+        {
+          "id": "ECET1111-01.2",
+          "text": "Perform binary addition, subtraction, and two's complement arithmetic."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111-02",
+      "title": "Digital Electronics and Logic Gates",
+      "outcomes": [
+        {
+          "id": "ECET1111-02.1",
+          "text": "Describe the operation of AND, OR, NOT, NAND, NOR, XOR, and XNOR gates."
+        },
+        {
+          "id": "ECET1111-02.2",
+          "text": "Build and verify truth tables for logic gates and simple logic circuits."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111-03",
+      "title": "Simplification of Logic Circuits",
+      "outcomes": [
+        {
+          "id": "ECET1111-03.1",
+          "text": "Write Boolean expressions from logic diagrams and truth tables."
+        },
+        {
+          "id": "ECET1111-03.2",
+          "text": "Simplify logic expressions using Boolean algebra and Karnaugh maps."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111-04",
+      "title": "Combinational Logic Circuits",
+      "outcomes": [
+        {
+          "id": "ECET1111-04.1",
+          "text": "Design combinational circuits such as adders, comparators, encoders, decoders, and multiplexers."
+        },
+        {
+          "id": "ECET1111-04.2",
+          "text": "Troubleshoot combinational logic circuits."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111-05",
+      "title": "Flip-Flops and Registers",
+      "outcomes": [
+        {
+          "id": "ECET1111-05.1",
+          "text": "Describe the operation of S-R, D, and J-K flip-flops."
+        },
+        {
+          "id": "ECET1111-05.2",
+          "text": "Explain clocked and edge-triggered operation."
+        },
+        {
+          "id": "ECET1111-05.3",
+          "text": "Describe shift registers and their applications."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111-06",
+      "title": "Sequential Logic Circuits",
+      "outcomes": [
+        {
+          "id": "ECET1111-06.1",
+          "text": "Analyze and design asynchronous and synchronous counters."
+        },
+        {
+          "id": "ECET1111-06.2",
+          "text": "Explain state diagrams for simple sequential circuits."
+        }
+      ]
+    },
+    {
+      "id": "ECET1111-07",
+      "title": "Programmable Logic Devices",
+      "outcomes": [
+        {
+          "id": "ECET1111-07.1",
+          "text": "Describe the types of programmable logic devices."
+        },
+        {
+          "id": "ECET1111-07.2",
+          "text": "Enter, simulate, and program a simple logic design into a PLD."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "AUMF 1150",
+    "title": "Introduction to Robotics",
+    "credits": 3,
+    "prerequisites": "IDSY 1120",
+    "description": "Explores basic robotic concepts. Studies robots in typical application environments. Topics include: robot history and fundamentals, robot classification, power sources, robot applications in the workplace, robot control techniques, path control, end of arm tooling, robot operation and robot controllers, controller architecture in a system, robotic language programming, and human interface issues."
+  },
+  "status": "draft",
+  "source": "https://www.gptc.edu/college-catalog/current/courses/aumf-1150",
+  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "competencies": [
+    {
+      "id": "AUMF1150-01",
+      "title": "Robot History and Fundamentals",
+      "outcomes": [
+        {
+          "id": "AUMF1150-01.1",
+          "text": "Describe the history and development of industrial robots."
+        },
+        {
+          "id": "AUMF1150-01.2",
+          "text": "Define basic robotics terms such as axis, degree of freedom, work envelope, payload, and repeatability."
+        },
+        {
+          "id": "AUMF1150-01.3",
+          "text": "Identify the major components of an industrial robot system."
+        },
+        {
+          "id": "AUMF1150-01.4",
+          "text": "Follow robot safety practices and standards in the work cell."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1150-02",
+      "title": "Robot Classification",
+      "outcomes": [
+        {
+          "id": "AUMF1150-02.1",
+          "text": "Classify robots by geometry, including Cartesian, cylindrical, spherical, SCARA, and articulated."
+        },
+        {
+          "id": "AUMF1150-02.2",
+          "text": "Compare the work envelopes and typical applications of each robot type."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1150-03",
+      "title": "Power Sources",
+      "outcomes": [
+        {
+          "id": "AUMF1150-03.1",
+          "text": "Compare electric, hydraulic, and pneumatic robot drive systems."
+        },
+        {
+          "id": "AUMF1150-03.2",
+          "text": "Identify the advantages and limitations of each power source."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1150-04",
+      "title": "Robot Applications in the Workplace",
+      "outcomes": [
+        {
+          "id": "AUMF1150-04.1",
+          "text": "Describe common industrial robot applications such as material handling, welding, painting, assembly, and inspection."
+        },
+        {
+          "id": "AUMF1150-04.2",
+          "text": "Evaluate whether a task is a good candidate for robotic automation."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1150-05",
+      "title": "Robot Control Techniques and Path Control",
+      "outcomes": [
+        {
+          "id": "AUMF1150-05.1",
+          "text": "Distinguish between open-loop and closed-loop robot control."
+        },
+        {
+          "id": "AUMF1150-05.2",
+          "text": "Describe point-to-point, continuous path, and controlled path motion."
+        },
+        {
+          "id": "AUMF1150-05.3",
+          "text": "Explain joint, world, and tool coordinate systems."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1150-06",
+      "title": "End of Arm Tooling",
+      "outcomes": [
+        {
+          "id": "AUMF1150-06.1",
+          "text": "Identify types of end effectors, including mechanical, vacuum, and magnetic grippers and process tools."
+        },
+        {
+          "id": "AUMF1150-06.2",
+          "text": "Select end of arm tooling for a given application."
+        },
+        {
+          "id": "AUMF1150-06.3",
+          "text": "Define and set a tool center point."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1150-07",
+      "title": "Robot Operation and Controllers",
+      "outcomes": [
+        {
+          "id": "AUMF1150-07.1",
+          "text": "Power up, jog, and home a robot using the teach pendant."
+        },
+        {
+          "id": "AUMF1150-07.2",
+          "text": "Describe the functions of the robot controller."
+        },
+        {
+          "id": "AUMF1150-07.3",
+          "text": "Explain controller architecture and how the robot controller communicates with PLCs and other devices in a system."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1150-08",
+      "title": "Robotic Language Programming",
+      "outcomes": [
+        {
+          "id": "AUMF1150-08.1",
+          "text": "Create, edit, and run a robot program using teach pendant programming."
+        },
+        {
+          "id": "AUMF1150-08.2",
+          "text": "Use motion, I/O, wait, and branching instructions in a robot program."
+        },
+        {
+          "id": "AUMF1150-08.3",
+          "text": "Teach and modify position points."
+        }
+      ]
+    },
+    {
+      "id": "AUMF1150-09",
+      "title": "Human Interface Issues",
+      "outcomes": [
+        {
+          "id": "AUMF1150-09.1",
+          "text": "Describe safety devices and safeguarding used in robot work cells."
+        },
+        {
+          "id": "AUMF1150-09.2",
+          "text": "Explain human-robot interaction, including collaborative robots."
+        },
+        {
+          "id": "AUMF1150-09.3",
+          "text": "Discuss operator interface considerations for robotic systems."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "ELCR 1005",
+    "title": "Soldering Technology",
+    "credits": 1,
+    "prerequisites": "Provisional admission",
+    "description": "This course develops students' ability to solder and desolder connectors, components, and printed circuit boards using industry standards. Topics include safety practices, soldering, desoldering, anti-static grounding, and surface mount techniques."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2022-2023/syllabi/elcr/syllabi/elcr-1005",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "ELCR1005-01",
+      "title": "Safety Practices",
+      "outcomes": [
+        {
+          "id": "ELCR1005-01.1",
+          "text": "List personal and equipment safety precautions to follow during the soldering and desoldering processes."
+        },
+        {
+          "id": "ELCR1005-01.2",
+          "text": "Identify proper soldering irons, solders, hand tools, and safety wear for soldering and desoldering."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1005-02",
+      "title": "Soldering",
+      "outcomes": [
+        {
+          "id": "ELCR1005-02.1",
+          "text": "Identify electrical components and match them to their schematic symbols."
+        },
+        {
+          "id": "ELCR1005-02.2",
+          "text": "Orient electronic components on a PC board."
+        },
+        {
+          "id": "ELCR1005-02.3",
+          "text": "Demonstrate the processes for soldering wires, connectors, components, and boards which meet industrial standards."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1005-03",
+      "title": "Desoldering",
+      "outcomes": [
+        {
+          "id": "ELCR1005-03.1",
+          "text": "Demonstrate the processes for desoldering wires, connectors, and boards which meet industrial standards."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1005-04",
+      "title": "Anti-Static Grounding",
+      "outcomes": [
+        {
+          "id": "ELCR1005-04.1",
+          "text": "Explain the cause and effect of static discharge on static sensitive components."
+        },
+        {
+          "id": "ELCR1005-04.2",
+          "text": "Demonstrate proper anti-static grounding methods to prevent static sensitive component damage."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1005-05",
+      "title": "Surface Mount Techniques",
+      "outcomes": [
+        {
+          "id": "ELCR1005-05.1",
+          "text": "Explain the industry standards and demonstrate the proper procedures for removing and replacing surface mount devices on PC boards."
+        }
+      ]
+    }
+  ]
+}

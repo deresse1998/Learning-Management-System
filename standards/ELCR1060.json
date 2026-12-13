@@ -1,0 +1,102 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "ELCR 1060",
+    "title": "Linear Integrated Circuits",
+    "credits": 3,
+    "prerequisites": "ELCR 1020 or permission of department",
+    "description": "This course provides in-depth instruction on the characteristics and applications of linear integrated circuits. Topics include operational amplifiers, timers, and three-terminal voltage regulators."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2022-2023/syllabi/elcr/syllabi/elcr-1060",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "ELCR1060-01",
+      "title": "Operational Amplifiers",
+      "outcomes": [
+        {
+          "id": "ELCR1060-01.1",
+          "text": "Explain characteristics of the ideal op-amp."
+        },
+        {
+          "id": "ELCR1060-01.2",
+          "text": "Identify which stage produces each characteristic."
+        },
+        {
+          "id": "ELCR1060-01.3",
+          "text": "Define the following parameters and their effect on circuit performance: input offset voltage, input bias current, and input offset current."
+        },
+        {
+          "id": "ELCR1060-01.4",
+          "text": "Explain the concept of virtual ground."
+        },
+        {
+          "id": "ELCR1060-01.5",
+          "text": "Outline the procedure for offset nulling an inverting op-amp."
+        },
+        {
+          "id": "ELCR1060-01.6",
+          "text": "Explain the parameters that affect op-amp frequency response."
+        },
+        {
+          "id": "ELCR1060-01.7",
+          "text": "Define slew rate."
+        },
+        {
+          "id": "ELCR1060-01.8",
+          "text": "Compute gain-bandwidth product."
+        },
+        {
+          "id": "ELCR1060-01.9",
+          "text": "Given schematic diagrams, construct circuits and calculate and measure output voltages for inverting, non-inverting, voltage follower, summing, and averaging op-amp configurations."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1060-02",
+      "title": "Timers",
+      "outcomes": [
+        {
+          "id": "ELCR1060-02.1",
+          "text": "Describe the sections of a 555 timer."
+        },
+        {
+          "id": "ELCR1060-02.2",
+          "text": "Draw a diagram of a 555 timer with the IC pins identified."
+        },
+        {
+          "id": "ELCR1060-02.3",
+          "text": "Explain 555 timer operation and basic modes."
+        },
+        {
+          "id": "ELCR1060-02.4",
+          "text": "Explain IC timer applications."
+        },
+        {
+          "id": "ELCR1060-02.5",
+          "text": "Construct a 555 monostable multivibrator and an astable multivibrator."
+        }
+      ]
+    },
+    {
+      "id": "ELCR1060-03",
+      "title": "Three-Terminal Voltage Regulators",
+      "outcomes": [
+        {
+          "id": "ELCR1060-03.1",
+          "text": "Identify different types of three-terminal IC regulators."
+        },
+        {
+          "id": "ELCR1060-03.2",
+          "text": "Design and construct power supply circuits with three-terminal regulators."
+        },
+        {
+          "id": "ELCR1060-03.3",
+          "text": "Explain the functional block diagram of three-terminal IC regulators."
+        }
+      ]
+    }
+  ]
+}

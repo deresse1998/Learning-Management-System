@@ -1,0 +1,286 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "AIRC 1005",
+    "title": "Refrigeration Fundamentals",
+    "credits": 4,
+    "prerequisites": "None",
+    "description": "This course introduces the basic concepts, theories, and safety regulations and procedures of refrigeration. Topics include an introduction to OSHA, safety, first aid, laws of thermodynamics, pressure and temperature relationships, heat transfer, the refrigerant cycle, refrigerant identification, and types of air conditioning and refrigeration systems."
+  },
+  "status": "official",
+  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/airc/syllabi/airc-1005",
+  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "competencies": [
+    {
+      "id": "AIRC1005-01",
+      "title": "Introduction to OSHA Regulations",
+      "outcomes": [
+        {
+          "id": "AIRC1005-01.1",
+          "text": "Refer to applicable sections of OSHA regulations."
+        },
+        {
+          "id": "AIRC1005-01.2",
+          "text": "Identify monitoring agencies from which safety regulations can be requested."
+        },
+        {
+          "id": "AIRC1005-01.3",
+          "text": "Discuss the MSDS Right-to-Know Law."
+        },
+        {
+          "id": "AIRC1005-01.4",
+          "text": "Obtain MSDS information concerning the hazards of the workplace."
+        },
+        {
+          "id": "AIRC1005-01.5",
+          "text": "Identify types of fires, extinguishers, and protective clothing."
+        },
+        {
+          "id": "AIRC1005-01.6",
+          "text": "Identify the appropriate action for reporting fires and appropriate firefighting procedures."
+        }
+      ]
+    },
+    {
+      "id": "AIRC1005-02",
+      "title": "Safety",
+      "outcomes": [
+        {
+          "id": "AIRC1005-02.1",
+          "text": "Identify shop safety procedures."
+        },
+        {
+          "id": "AIRC1005-02.2",
+          "text": "Identify potential hazards in the HVAC lab."
+        },
+        {
+          "id": "AIRC1005-02.3",
+          "text": "Identify and discuss the use of safety tools and equipment."
+        },
+        {
+          "id": "AIRC1005-02.4",
+          "text": "Discuss appropriate protective apparel for various tasks."
+        },
+        {
+          "id": "AIRC1005-02.5",
+          "text": "Demonstrate the safe use of hand and power tools."
+        },
+        {
+          "id": "AIRC1005-02.6",
+          "text": "Prepare a tools and equipment pouch for on-site maintenance tasks."
+        },
+        {
+          "id": "AIRC1005-02.7",
+          "text": "Select the proper ladder and/or scaffold for equipment inspection, maintenance, troubleshooting, and system component replacement."
+        },
+        {
+          "id": "AIRC1005-02.8",
+          "text": "Demonstrate the safe use of ladders and scaffolds."
+        },
+        {
+          "id": "AIRC1005-02.9",
+          "text": "Demonstrate proper procedures for handling selected materials."
+        },
+        {
+          "id": "AIRC1005-02.10",
+          "text": "Discuss safety zones and safety zone identification."
+        },
+        {
+          "id": "AIRC1005-02.11",
+          "text": "Identify types of chemicals used by electricians and their particular safety requirements."
+        },
+        {
+          "id": "AIRC1005-02.12",
+          "text": "Identify and discuss the importance of proper ventilation, lighting, heating, grounding, and communication requirements for work in confined spaces."
+        },
+        {
+          "id": "AIRC1005-02.13",
+          "text": "Identify and discuss the use of proper workplace clothing."
+        },
+        {
+          "id": "AIRC1005-02.14",
+          "text": "Demonstrate the proper use of flame-resistant clothing."
+        },
+        {
+          "id": "AIRC1005-02.15",
+          "text": "Change to clean clothing when clothing becomes soiled with oil or grease."
+        },
+        {
+          "id": "AIRC1005-02.16",
+          "text": "Select the proper shoe for the work site."
+        },
+        {
+          "id": "AIRC1005-02.17",
+          "text": "Check shoes for flapping soles, worn heels, or ripped upper/outer layers."
+        },
+        {
+          "id": "AIRC1005-02.18",
+          "text": "Wear a hard hat in designated areas."
+        },
+        {
+          "id": "AIRC1005-02.19",
+          "text": "Wear safety glasses/face shields in designated areas."
+        },
+        {
+          "id": "AIRC1005-02.20",
+          "text": "Wear appropriate work gloves in designated areas."
+        },
+        {
+          "id": "AIRC1005-02.21",
+          "text": "Explain appropriate safety practices for soldering and brazing operations."
+        },
+        {
+          "id": "AIRC1005-02.22",
+          "text": "Wear appropriate PPE for soldering and brazing operations."
+        },
+        {
+          "id": "AIRC1005-02.23",
+          "text": "Identify electrical service protective clothing and equipment."
+        },
+        {
+          "id": "AIRC1005-02.24",
+          "text": "Identify and demonstrate grounding and circuit control box tagging procedures."
+        },
+        {
+          "id": "AIRC1005-02.25",
+          "text": "Mount a lock-out tag for use with a padlock."
+        },
+        {
+          "id": "AIRC1005-02.26",
+          "text": "Mount a padlock on a breaker box/lock-out tag."
+        },
+        {
+          "id": "AIRC1005-02.27",
+          "text": "Use a fuse puller to remove a fuse."
+        },
+        {
+          "id": "AIRC1005-02.28",
+          "text": "Select the appropriate flashlight for work site use."
+        },
+        {
+          "id": "AIRC1005-02.29",
+          "text": "Discuss the use of the National Electrical Code for identifying safety requirements for electrical equipment installation."
+        },
+        {
+          "id": "AIRC1005-02.30",
+          "text": "Identify secondary sources of safety information related to industry."
+        }
+      ]
+    },
+    {
+      "id": "AIRC1005-03",
+      "title": "First Aid",
+      "outcomes": [
+        {
+          "id": "AIRC1005-03.1",
+          "text": "Identify proper first aid and/or CPR practices."
+        },
+        {
+          "id": "AIRC1005-03.2",
+          "text": "List methods of preventing shock, burns, fires and explosions."
+        },
+        {
+          "id": "AIRC1005-03.3",
+          "text": "Develop an emergency/first aid plan for the shop or work site."
+        }
+      ]
+    },
+    {
+      "id": "AIRC1005-04",
+      "title": "Laws of Thermodynamics",
+      "outcomes": [
+        {
+          "id": "AIRC1005-04.1",
+          "text": "Identify definitions and terms used in the refrigeration industry."
+        }
+      ]
+    },
+    {
+      "id": "AIRC1005-05",
+      "title": "Pressure and Temperature Relationships",
+      "outcomes": [
+        {
+          "id": "AIRC1005-05.1",
+          "text": "Define pressure as it relates to refrigeration systems."
+        },
+        {
+          "id": "AIRC1005-05.2",
+          "text": "Define temperature as it relates to refrigeration systems."
+        },
+        {
+          "id": "AIRC1005-05.3",
+          "text": "Explain the relationship of temperature and pressure in a refrigeration system."
+        }
+      ]
+    },
+    {
+      "id": "AIRC1005-06",
+      "title": "Refrigerant Identification",
+      "outcomes": [
+        {
+          "id": "AIRC1005-06.1",
+          "text": "Recognize properties of current refrigerants."
+        },
+        {
+          "id": "AIRC1005-06.2",
+          "text": "Differentiate between current refrigerants."
+        }
+      ]
+    },
+    {
+      "id": "AIRC1005-07",
+      "title": "Refrigeration Cycle",
+      "outcomes": [
+        {
+          "id": "AIRC1005-07.1",
+          "text": "Identify refrigeration system components."
+        },
+        {
+          "id": "AIRC1005-07.2",
+          "text": "Explain or trace the basic refrigeration cycle."
+        }
+      ]
+    },
+    {
+      "id": "AIRC1005-08",
+      "title": "Refrigeration Systems",
+      "outcomes": [
+        {
+          "id": "AIRC1005-08.1",
+          "text": "Discuss mechanical compression cycle refrigeration."
+        },
+        {
+          "id": "AIRC1005-08.2",
+          "text": "Discuss the absorption cycle."
+        },
+        {
+          "id": "AIRC1005-08.3",
+          "text": "Discuss the evaporative cycle."
+        },
+        {
+          "id": "AIRC1005-08.4",
+          "text": "Discuss thermo-electric refrigeration."
+        }
+      ]
+    },
+    {
+      "id": "AIRC1005-09",
+      "title": "Types of AC Systems",
+      "outcomes": [
+        {
+          "id": "AIRC1005-09.1",
+          "text": "Identify types of air conditioning systems."
+        },
+        {
+          "id": "AIRC1005-09.2",
+          "text": "List human comfort conditions."
+        },
+        {
+          "id": "AIRC1005-09.3",
+          "text": "List the types of coils used on DX systems."
+        }
+      ]
+    }
+  ]
+}

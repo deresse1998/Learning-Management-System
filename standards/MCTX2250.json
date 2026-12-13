@@ -1,0 +1,146 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "MCTX 2250",
+    "title": "Mechatronics Capstone",
+    "credits": 3,
+    "prerequisites": null,
+    "description": "This capstone course for the mechatronics specialization track will be used as the final project for the mechatronics students. Students will integrate and build upon knowledge and skills gained in previous courses to design, assemble, and analyze mechatronic systems using modern methods and tools. Lectures and laboratory experiences will include control theory, dynamic system behavior, communication protocols, pneumatics, embedded programming, and analysis in time-and-frequency domains. The course concludes with an open-ended team-based multi-week design project."
+  },
+  "status": "draft",
+  "source": "https://www.gptc.edu/college-catalog/current/courses/mctx-2250",
+  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "competencies": [
+    {
+      "id": "MCTX2250-01",
+      "title": "Control Theory",
+      "outcomes": [
+        {
+          "id": "MCTX2250-01.1",
+          "text": "Explain open-loop and closed-loop control and identify each in a mechatronic system."
+        },
+        {
+          "id": "MCTX2250-01.2",
+          "text": "Describe proportional, integral, and derivative control actions and their effect on system response."
+        },
+        {
+          "id": "MCTX2250-01.3",
+          "text": "Tune a PID loop on a mechatronic system and evaluate the result."
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-02",
+      "title": "Dynamic System Behavior",
+      "outcomes": [
+        {
+          "id": "MCTX2250-02.1",
+          "text": "Model the behavior of a simple mechanical, electrical, or fluid system."
+        },
+        {
+          "id": "MCTX2250-02.2",
+          "text": "Describe first-order and second-order system responses, including time constant, overshoot, and settling time."
+        },
+        {
+          "id": "MCTX2250-02.3",
+          "text": "Measure and interpret the step response of a mechatronic system."
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-03",
+      "title": "Communication Protocols",
+      "outcomes": [
+        {
+          "id": "MCTX2250-03.1",
+          "text": "Compare common industrial communication protocols such as serial, Ethernet/IP, Modbus, and fieldbus networks."
+        },
+        {
+          "id": "MCTX2250-03.2",
+          "text": "Configure communication between a controller and field devices or an HMI."
+        },
+        {
+          "id": "MCTX2250-03.3",
+          "text": "Troubleshoot a communication fault between networked devices."
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-04",
+      "title": "Pneumatics",
+      "outcomes": [
+        {
+          "id": "MCTX2250-04.1",
+          "text": "Read and interpret pneumatic schematics used in automated systems."
+        },
+        {
+          "id": "MCTX2250-04.2",
+          "text": "Integrate pneumatic actuators and valves with electrical controls."
+        },
+        {
+          "id": "MCTX2250-04.3",
+          "text": "Troubleshoot a pneumatic subsystem within a mechatronic system."
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-05",
+      "title": "Embedded Programming",
+      "outcomes": [
+        {
+          "id": "MCTX2250-05.1",
+          "text": "Write and debug a program for a microcontroller or embedded controller that reads inputs and drives outputs."
+        },
+        {
+          "id": "MCTX2250-05.2",
+          "text": "Interface sensors and actuators with an embedded controller."
+        },
+        {
+          "id": "MCTX2250-05.3",
+          "text": "Use timers and interrupts in an embedded control program."
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-06",
+      "title": "Time- and Frequency-Domain Analysis",
+      "outcomes": [
+        {
+          "id": "MCTX2250-06.1",
+          "text": "Analyze system signals in the time domain using measurements such as rise time, period, and amplitude."
+        },
+        {
+          "id": "MCTX2250-06.2",
+          "text": "Explain frequency response and interpret basic frequency-domain plots."
+        },
+        {
+          "id": "MCTX2250-06.3",
+          "text": "Use data acquisition tools to capture and analyze system performance."
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-07",
+      "title": "Team-Based Design Project",
+      "outcomes": [
+        {
+          "id": "MCTX2250-07.1",
+          "text": "Define project requirements, constraints, and a project schedule as a team."
+        },
+        {
+          "id": "MCTX2250-07.2",
+          "text": "Design, assemble, and integrate a mechatronic system that meets the stated requirements."
+        },
+        {
+          "id": "MCTX2250-07.3",
+          "text": "Test, troubleshoot, and document the completed system."
+        },
+        {
+          "id": "MCTX2250-07.4",
+          "text": "Present the design, results, and lessons learned."
+        }
+      ]
+    }
+  ]
+}
