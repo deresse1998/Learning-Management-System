@@ -117,8 +117,9 @@ Every request, from a page or the API, passes the same guard before any module s
 **Code layout (planned)**
 
 ```
-apps/web/            Next.js app (pages, API routes, layouts)
-src/modules/<name>/  one folder per module: service.ts, schema.ts (Zod), ui/, tests/
+package.json, src/   Next.js app at the repository root (ADR 0007)
+src/app/             pages, layouts and API routes (/api/v1/...)
+src/modules/<name>/  one folder per module: service.ts, schema.ts (Zod), ui/, tests
 src/core/            tenant context, permissions, audit log, files, jobs, AI adapter
 prisma/              schema.prisma, migrations/, seed (made-up sample data only)
 docs/                architecture, ERD, permission matrix, guides, decisions (ADRs)
