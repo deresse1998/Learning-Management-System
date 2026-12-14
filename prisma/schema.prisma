@@ -1,0 +1,170 @@
+// LMS database schema (PostgreSQL). Phase 2 step 2: tenancy and identity.
+// Rules (docs/decisions/0002-multi-tenant-isolation.md):
+// - Every tenant table has organization_id and @@unique([organizationId, id]).
+// - Links between tenant tables use composite foreign keys that include
+//   organization_id, so a record can never point into another organization.
+// - Column and table names are snake_case in the database.
+// Change this file only through migrations: npm run db:migrate
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Market {
+  HIGHER_EDUCATION
+  TECHNICAL_EDUCATION
+  CORPORATE
+  WORKFORCE
+}
+
+enum OrganizationStatus {
+  ACTIVE
+  SUSPENDED
+  ARCHIVED
+}
+
+enum UserStatus {
+  ACTIVE
+  DEACTIVATED
+}
+
+enum MembershipStatus {
+  INVITED
+  ACTIVE
+  DEACTIVATED
+}
+
+/// A tenant: one college, company or training center.
+model Organization {
+  id           String             @id @default(uuid(7)) @db.Uuid
+  slug         String             @unique /// short web name, e.g. "demo-technical-college"
+  name         String
+  status       OrganizationStatus @default(ACTIVE)
+  markets      Market[]           /// which of the four markets this organization uses
+  logoUrl      String?            @map("logo_url")
+  primaryColor String?            @map("primary_color") /// brand color as #RRGGBB
+  isDemo       Boolean            @default(false) @map("is_demo") /// made-up demonstration data
+  createdAt    DateTime           @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime           @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  settings    OrganizationSettings?
+  departments Department[]
+  campuses    Campus[]
+  memberships Membership[]
+
+  @@map("organizations")
+}
+
+/// One row of settings per organization.
+model OrganizationSettings {
+  organizationId    String   @id @map("organization_id") @db.Uuid
+  timezone          String   @default("America/New_York")
+  locale            String   @default("en-US")
+  dataRetentionDays Int?     @map("data_retention_days") /// empty = keep until deleted
+  updatedAt         DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@map("organization_settings")
+}
+
+/// A department, school, division or business unit. Can be nested.
+model Department {
+  id             String   @id @default(uuid(7)) @db.Uuid
+  organizationId String   @map("organization_id") @db.Uuid
+  parentId       String?  @map("parent_id") @db.Uuid
+  name           String
+  code           String?
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  parent       Department?  @relation("DepartmentTree", fields: [organizationId, parentId], references: [organizationId, id], onDelete: NoAction)
+  children     Department[] @relation("DepartmentTree")
+  memberships  Membership[]
+
+  @@unique([organizationId, id])
+  @@unique([organizationId, name])
+  @@map("departments")
+}
+
+/// A campus, site or training location.
+model Campus {
+  id             String   @id @default(uuid(7)) @db.Uuid
+  organizationId String   @map("organization_id") @db.Uuid
+  name           String
+  city           String?
+  region         String? /// state or province
+  timezone       String?  /// empty = organization's timezone
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  memberships  Membership[]
+
+  @@unique([organizationId, id])
+  @@unique([organizationId, name])
+  @@map("campuses")
+}
+
+/// A person's login identity. One person can belong to several organizations
+/// through memberships; organizations only see users who are their members.
+model User {
+  id              String     @id @default(uuid(7)) @db.Uuid
+  email           String     @unique /// stored lowercase
+  emailVerifiedAt DateTime?  @map("email_verified_at") @db.Timestamptz(3)
+  status          UserStatus @default(ACTIVE)
+  createdAt       DateTime   @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime   @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  profile     UserProfile?
+  memberships Membership[]
+
+  @@map("users")
+}
+
+/// A user's personal details.
+model UserProfile {
+  userId      String   @id @map("user_id") @db.Uuid
+  firstName   String   @map("first_name")
+  lastName    String   @map("last_name")
+  displayName String?  @map("display_name")
+  phone       String?
+  avatarUrl   String?  @map("avatar_url")
+  locale      String?  /// empty = organization's locale
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_profiles")
+}
+
+/// A user's place in one organization: status, department, campus and IDs.
+model Membership {
+  id             String           @id @default(uuid(7)) @db.Uuid
+  organizationId String           @map("organization_id") @db.Uuid
+  userId         String           @map("user_id") @db.Uuid
+  status         MembershipStatus @default(INVITED)
+  departmentId   String?          @map("department_id") @db.Uuid
+  campusId       String?          @map("campus_id") @db.Uuid
+  externalId     String?          @map("external_id") /// student or employee number
+  joinedAt       DateTime?        @map("joined_at") @db.Timestamptz(3)
+  createdAt      DateTime         @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime         @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  user         User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  department   Department?  @relation(fields: [organizationId, departmentId], references: [organizationId, id], onDelete: NoAction)
+  campus       Campus?      @relation(fields: [organizationId, campusId], references: [organizationId, id], onDelete: NoAction)
+
+  @@unique([organizationId, id])
+  @@unique([organizationId, userId])
+  @@unique([organizationId, externalId])
+  @@index([userId])
+  @@map("memberships")
+}
