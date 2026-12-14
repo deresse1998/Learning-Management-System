@@ -7,6 +7,29 @@ of the new content, and who approved it.
 Versions: MAJOR when an outcome is retired, MINOR when outcomes are added or reworded or a
 course changes status, PATCH for typo fixes and metadata only.
 
+## 1.2.0 (2026-12-14)
+
+Source: Georgia Piedmont Technical College course syllabi provided by the instructor on
+2026-12-14: IDSY 1101 DC Circuit Analysis (Summer 2025) and IDSY 1105 AC Circuit Analysis
+(Spring 2027). Approved by: Deresse T. Dube (instructor), standing instruction of 2026-12-13
+to apply official syllabus wording when supplied. All existing ids kept.
+
+- IDSY 1101 (1.1.0 to 1.2.0): wording now follows the GPTC syllabus.
+  - IDSY1101-01 title: "Introduction to OSHA Safety Regulations" to "Introduction to OSHA and Safety Regulations".
+  - IDSY1101-01.5: "Demonstrate use of the lab emergency power disconnect" to "Discuss the purpose and use of the Lab Emergency Power Disconnect".
+  - IDSY1101-04.1: adds "simple series/parallel combination".
+  - IDSY1101-05.4: "a short" to "a short circuit".
+  - IDSY1101-06.4, 06.5: "electrical/electronics" to "electrical/electronic".
+  - Prerequisites "Program admission" to "None"; description updated to the GPTC wording.
+- IDSY 1105 (1.1.0 to 1.2.0): wording now follows the GPTC syllabus.
+  - Added IDSY1105-01.5 "Demonstrate use of the Lab Emergency Power Disconnect ("Kill Switch")." (new id).
+  - IDSY1105-05.5: "voltage-turns ratios" to "voltage-turn ratios".
+  - IDSY1105-07.4, 07.5: "electrical/electronics" to "electrical/electronic".
+  - Prerequisites "IDSY 1101" to "Program admission"; description updated to the GPTC wording.
+- Both files: `source` now names the GPTC syllabus as the primary document, with the Athens
+  Technical College state syllabus kept as corroboration.
+- No outcomes retired.
+
 ## 1.1.0 (2026-12-13)
 
 Approved by: Deresse T. Dube (instructor), 2026-12-13, with the governance rules in README.md.

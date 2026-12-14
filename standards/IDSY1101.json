@@ -5,26 +5,28 @@
     "code": "IDSY 1101",
     "title": "DC Circuit Analysis",
     "credits": 3,
-    "prerequisites": "Program admission",
-    "description": "This course introduces direct current concepts and applications. Topics include electrical principles and laws; batteries; DC test equipment; series, parallel, and simple combination circuits; laboratory procedures; and safety practices."
+    "prerequisites": "None",
+    "description": "This course introduces direct current (DC) concepts and applications. Topics include electrical principles and laws; batteries; DC test equipment; series, parallel, and simple combination circuits; and laboratory procedures and safety practices."
   },
   "status": "official",
   "official": true,
-  "version": "1.1.0",
-  "last_updated": "2026-12-13",
+  "version": "1.2.0",
+  "last_updated": "2026-12-14",
   "source": {
     "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
-    "published_by": "Athens Technical College (a TCSG college)",
-    "catalog_year": "2024-2025",
+    "published_by": "Georgia Piedmont Technical College",
+    "document": "GPTC course syllabus, IDSY 1101 DC Circuit Analysis, Summer 2025, provided by the instructor (Deresse T. Dube) on 2026-12-14",
+    "catalog_year": "Summer 2025",
     "url": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1101",
-    "retrieved": "2026-12-13",
-    "editorial_changes": "Minor typos and spelling corrected; wording otherwise unchanged."
+    "retrieved": "2026-12-14",
+    "corroborated_by": "TCSG state standard syllabus as published by Athens Technical College (2024-2025), same competency areas and outcomes",
+    "editorial_changes": "Typos corrected: \"lows\" to \"laws\" in the description; \"Defining basic terms used to describe electronics, quantities\" kept as \"Define basic terms used to describe electronics quantities\". Wording otherwise as in the GPTC syllabus."
   },
   "note": "Competency areas and learning outcomes are the official TCSG state standards for this course.",
   "competencies": [
     {
       "id": "IDSY1101-01",
-      "title": "Introduction to OSHA Safety Regulations",
+      "title": "Introduction to OSHA and Safety Regulations",
       "outcomes": [
         {
           "id": "IDSY1101-01.1",
@@ -44,7 +46,7 @@
         },
         {
           "id": "IDSY1101-01.5",
-          "text": "Demonstrate use of the lab emergency power disconnect (\"kill switch\")."
+          "text": "Discuss the purpose and use of the Lab Emergency Power Disconnect (\"Kill Switch\")."
         }
       ]
     },
@@ -98,7 +100,7 @@
       "outcomes": [
         {
           "id": "IDSY1101-04.1",
-          "text": "Measure and compute DC series, parallel and simple combination circuit voltage, current, resistance, and power."
+          "text": "Measure and compute DC series, parallel, and simple series/parallel combination circuit voltage, current, resistance, and power."
         }
       ]
     },
@@ -120,7 +122,7 @@
         },
         {
           "id": "IDSY1101-05.4",
-          "text": "Determine the location of a short in a DC circuit."
+          "text": "Determine the location of a short circuit in a DC circuit."
         },
         {
           "id": "IDSY1101-05.5",
@@ -146,11 +148,11 @@
         },
         {
           "id": "IDSY1101-06.4",
-          "text": "Identify the major types of hazards associated with the electrical/electronics workplace."
+          "text": "Identify the major types of hazards associated with the electrical/electronic workplace."
         },
         {
           "id": "IDSY1101-06.5",
-          "text": "State the location and activation of the main disconnect switch for the electrical/electronics laboratory."
+          "text": "State the location and activation of the main disconnect switch for the electrical/electronic laboratory."
         }
       ]
     }

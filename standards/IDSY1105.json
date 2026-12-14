@@ -5,20 +5,22 @@
     "code": "IDSY 1105",
     "title": "AC Circuit Analysis",
     "credits": 3,
-    "prerequisites": "IDSY 1101",
-    "description": "This course introduces alternating current concepts, theory, and applications of varying sine wave voltages and current, as well as the physical characteristics and applications of solid state devices. Topics include electrical principles and laws, magnetism, inductance, and capacitance."
+    "prerequisites": "Program admission",
+    "description": "This course introduces alternating current concepts, theory, and application of varying sine wave voltages and current, and the physical characteristics and applications of solid-state devices. Topics include electrical laws and principles, magnetism, inductance, and capacitance."
   },
   "status": "official",
   "official": true,
-  "version": "1.1.0",
-  "last_updated": "2026-12-13",
+  "version": "1.2.0",
+  "last_updated": "2026-12-14",
   "source": {
     "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
-    "published_by": "Athens Technical College (a TCSG college)",
-    "catalog_year": "2024-2025",
+    "published_by": "Georgia Piedmont Technical College",
+    "document": "GPTC course syllabus, IDSY 1105 AC Circuit Analysis, Spring 2027, provided by the instructor (Deresse T. Dube) on 2026-12-14",
+    "catalog_year": "Spring 2027",
     "url": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1105",
-    "retrieved": "2026-12-13",
-    "editorial_changes": "Minor typos and spelling corrected; wording otherwise unchanged."
+    "retrieved": "2026-12-14",
+    "corroborated_by": "TCSG state standard syllabus as published by Athens Technical College (2024-2025), same competency areas; GPTC adds outcome 01.5",
+    "editorial_changes": "Typo corrected: \"magnetic principal application\" kept as \"magnetic principle application\". Wording otherwise as in the GPTC syllabus."
   },
   "note": "Competency areas and learning outcomes are the official TCSG state standards for this course.",
   "competencies": [
@@ -41,6 +43,10 @@
         {
           "id": "IDSY1105-01.4",
           "text": "Identify the appropriate action for reporting fires and appropriate firefighting procedures."
+        },
+        {
+          "id": "IDSY1105-01.5",
+          "text": "Demonstrate use of the Lab Emergency Power Disconnect (\"Kill Switch\")."
         }
       ]
     },
@@ -156,7 +162,7 @@
         },
         {
           "id": "IDSY1105-05.5",
-          "text": "Calculate voltage-turns ratios."
+          "text": "Calculate voltage-turn ratios."
         },
         {
           "id": "IDSY1105-05.6",
@@ -216,11 +222,11 @@
         },
         {
           "id": "IDSY1105-07.4",
-          "text": "Identify the major types of hazards associated with the electrical/electronics workplace."
+          "text": "Identify the major types of hazards associated with the electrical/electronic workplace."
         },
         {
           "id": "IDSY1105-07.5",
-          "text": "State the location and activation of the main disconnect switch for the electrical/electronics laboratory."
+          "text": "State the location and activation of the main disconnect switch for the electrical/electronic laboratory."
         }
       ]
     }
