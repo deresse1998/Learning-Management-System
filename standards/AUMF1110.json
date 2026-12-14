@@ -8,9 +8,18 @@
     "prerequisites": null,
     "description": "This course provides instruction in manufacturing control process and work cell interfacing. Emphasis is placed on open and closed loop systems. Instruction is also given in the area of linear integrated circuits. Topics include process control, sensor and cell level interfacing, fluid level, pressure and flow measurement, pneumatic controls, and human factors and safety."
   },
-  "status": "draft",
-  "source": "https://www.gptc.edu/college-catalog/current/courses/aumf-1110",
-  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "status": "provisional",
+  "official": false,
+  "version": "1.1.0",
+  "last_updated": "2026-12-13",
+  "source": {
+    "authority": "None. Provisional, instructor-drafted outcomes; not official TCSG course standards.",
+    "competency_areas_from": "Official course description, Georgia Piedmont Technical College catalog",
+    "url": "https://www.gptc.edu/college-catalog/current/courses/aumf-1110",
+    "retrieved": "2026-12-13",
+    "outcomes_written_by": "Drafted with Claude for the instructor; pending replacement with the official Georgia Piedmont syllabus outcomes."
+  },
+  "note": "PROVISIONAL: these learning outcomes are not officially approved course standards. Competency areas follow the official course description; outcome wording is a placeholder until the official Georgia Piedmont syllabus is supplied. Outcome ids are permanent.",
   "competencies": [
     {
       "id": "AUMF1110-01",

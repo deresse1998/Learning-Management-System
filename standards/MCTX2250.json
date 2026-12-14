@@ -8,9 +8,18 @@
     "prerequisites": null,
     "description": "This capstone course for the mechatronics specialization track will be used as the final project for the mechatronics students. Students will integrate and build upon knowledge and skills gained in previous courses to design, assemble, and analyze mechatronic systems using modern methods and tools. Lectures and laboratory experiences will include control theory, dynamic system behavior, communication protocols, pneumatics, embedded programming, and analysis in time-and-frequency domains. The course concludes with an open-ended team-based multi-week design project."
   },
-  "status": "draft",
-  "source": "https://www.gptc.edu/college-catalog/current/courses/mctx-2250",
-  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "status": "provisional",
+  "official": false,
+  "version": "1.1.0",
+  "last_updated": "2026-12-13",
+  "source": {
+    "authority": "None. Provisional, instructor-drafted outcomes; not official TCSG course standards.",
+    "competency_areas_from": "Official course description, Georgia Piedmont Technical College catalog",
+    "url": "https://www.gptc.edu/college-catalog/current/courses/mctx-2250",
+    "retrieved": "2026-12-13",
+    "outcomes_written_by": "Drafted with Claude for the instructor; pending replacement with the official Georgia Piedmont syllabus outcomes."
+  },
+  "note": "PROVISIONAL: these learning outcomes are not officially approved course standards. Competency areas follow the official course description; outcome wording is a placeholder until the official Georgia Piedmont syllabus is supplied. Outcome ids are permanent.",
   "competencies": [
     {
       "id": "MCTX2250-01",

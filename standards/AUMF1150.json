@@ -8,9 +8,18 @@
     "prerequisites": "IDSY 1120",
     "description": "Explores basic robotic concepts. Studies robots in typical application environments. Topics include: robot history and fundamentals, robot classification, power sources, robot applications in the workplace, robot control techniques, path control, end of arm tooling, robot operation and robot controllers, controller architecture in a system, robotic language programming, and human interface issues."
   },
-  "status": "draft",
-  "source": "https://www.gptc.edu/college-catalog/current/courses/aumf-1150",
-  "note": "DRAFT: competency areas are the topics in the official TCSG course description; the learning outcomes were written to match them and are not the official state outcomes. Replace with the official syllabus outcomes when available, keeping the ids.",
+  "status": "provisional",
+  "official": false,
+  "version": "1.1.0",
+  "last_updated": "2026-12-13",
+  "source": {
+    "authority": "None. Provisional, instructor-drafted outcomes; not official TCSG course standards.",
+    "competency_areas_from": "Official course description, Georgia Piedmont Technical College catalog",
+    "url": "https://www.gptc.edu/college-catalog/current/courses/aumf-1150",
+    "retrieved": "2026-12-13",
+    "outcomes_written_by": "Drafted with Claude for the instructor; pending replacement with the official Georgia Piedmont syllabus outcomes."
+  },
+  "note": "PROVISIONAL: these learning outcomes are not officially approved course standards. Competency areas follow the official course description; outcome wording is a placeholder until the official Georgia Piedmont syllabus is supplied. Outcome ids are permanent.",
   "competencies": [
     {
       "id": "AUMF1150-01",
