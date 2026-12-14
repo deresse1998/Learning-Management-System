@@ -9,8 +9,18 @@
     "description": "This course covers digital electronics and microprocessor fundamentals. It introduces basic topics such as binary arithmetic, logic gates and truth tables, Boolean algebra and minimization techniques, logic families, and digital test equipment. Upon completion of the foundational digital requirements, a more advanced study of digital devices and circuits will include such topics as flip-flops, counters, multiplexers and de-multiplexers, encoding and decoding, displays, and analog-to-digital and digital-to-analog conversions. Students will also explore the basic architecture and hardware concepts of the microprocessor."
   },
   "status": "official",
-  "source": "https://athenstech.smartcatalogiq.com/en/2022-2023/syllabi/elcr/syllabi/elcr-1040",
-  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "official": true,
+  "version": "1.1.0",
+  "last_updated": "2026-12-13",
+  "source": {
+    "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
+    "published_by": "Athens Technical College (a TCSG college)",
+    "catalog_year": "2022-2023",
+    "url": "https://athenstech.smartcatalogiq.com/en/2022-2023/syllabi/elcr/syllabi/elcr-1040",
+    "retrieved": "2026-12-13",
+    "editorial_changes": "Minor typos and spelling corrected; wording otherwise unchanged."
+  },
+  "note": "Competency areas and learning outcomes are the official TCSG state standards for this course.",
   "competencies": [
     {
       "id": "ELCR1040-01",

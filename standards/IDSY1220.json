@@ -9,8 +9,18 @@
     "description": "This course provides for the hands-on development of operational skills in the maintenance and troubleshooting of industrial control systems and automated equipment. Topics include data manipulation, math instructions, an introduction to HMI, analog control, and troubleshooting discrete I/O devices."
   },
   "status": "official",
-  "source": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1220",
-  "note": "Competency areas and learning outcomes from the TCSG state standard course syllabus, as published by Athens Technical College (a TCSG college). Minor typos corrected.",
+  "official": true,
+  "version": "1.1.0",
+  "last_updated": "2026-12-13",
+  "source": {
+    "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
+    "published_by": "Athens Technical College (a TCSG college)",
+    "catalog_year": "2024-2025",
+    "url": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1220",
+    "retrieved": "2026-12-13",
+    "editorial_changes": "Minor typos and spelling corrected; wording otherwise unchanged."
+  },
+  "note": "Competency areas and learning outcomes are the official TCSG state standards for this course.",
   "competencies": [
     {
       "id": "IDSY1220-01",
