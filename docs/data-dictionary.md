@@ -98,6 +98,21 @@ A user's place in one organization.
 | external_id | text, optional | Student or employee number; unique within the organization |
 | joined_at | timestamp, optional | When the invitation was accepted |
 
+## Who can see which rows (Row-Level Security)
+
+App code reads and writes an organization's data through the tenant context
+(ADR 0009). There, the database applies these rules on top of everything above:
+
+| Table | Visible and changeable inside an organization |
+| --- | --- |
+| organizations | Only the current organization (read and update) |
+| organization_settings | Only the current organization's settings (read and update) |
+| departments, campuses, memberships | Only the current organization's rows (read, add, change, delete) |
+| users | Only members of the current organization (read only) |
+| user_profiles | Only members of the current organization (read and update) |
+
+With no organization set, nothing is visible.
+
 ## Deleting
 
 Deleting an organization deletes its settings, departments, campuses and

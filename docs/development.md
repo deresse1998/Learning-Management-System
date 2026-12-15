@@ -1,7 +1,7 @@
 # Installation and development guide
 
 How to run the LMS on your own computer and check that it works. (The full
-Installation Guide grows with each phase; this covers Phase 2 steps 1 and 2.)
+Installation Guide grows with each phase; this covers Phase 2 steps 1 to 3.)
 
 ## What you need once
 
@@ -21,7 +21,8 @@ npm run db:deploy                     # creates the tables
 npm run db:seed                       # loads made-up demo organizations and users
 ```
 
-Without Docker, install PostgreSQL 16, create two databases (`lms_dev` and
+Without Docker, install PostgreSQL 16 (the database user needs permission to
+create roles, because the migrations create the restricted `lms_app` role), create two databases (`lms_dev` and
 `lms_test`), and put their addresses in `.env.local` as shown in `.env.example`.
 
 | Command | What it does |
@@ -54,7 +55,7 @@ under `src/` appear in the browser right away. Press Ctrl+C to stop.
 | `npx playwright install chromium` | One time: downloads the test browser |
 | `npm run test:e2e` | Browser tests on a phone and a desktop screen, including WCAG 2.2 AA accessibility scans, against the production build (run `npm run build` first) |
 
-| `npm run test:db` | Database tests (tables, rules, cross-organization protection) against the `_test` database; needs PostgreSQL running |
+| `npm run test:db` | Database tests (tables, rules, Row-Level Security, cross-organization protection) against the `_test` database; needs PostgreSQL running |
 
 `npm run check` runs lint, type check and unit tests together.
 

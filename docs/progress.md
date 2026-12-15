@@ -3,7 +3,7 @@
 | Phase | Status | Notes |
 | --- | --- | --- |
 | 1. Research and architecture | Done, approved 2026-12-13 | [architecture.md](architecture.md), [decisions/](decisions/) |
-| 2. Platform foundation | In progress | Step 1 project skeleton: done (PR #4). Step 2 database and Prisma: in review. Next: step 3, tenant context and Row-Level Security |
+| 2. Platform foundation | In progress | Steps 1 (skeleton, PR #4) and 2 (database, PR #5): done. Step 3 organization isolation (Row-Level Security): in review. Next: step 4, login |
 | 3. Core learning management | Not started | |
 | 4a. MVP completion | Not started | |
 | 4b. Academic management | Not started | |
