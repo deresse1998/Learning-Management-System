@@ -54,7 +54,7 @@ Prisma refuses `migrate reset` for AI agents: use a fresh empty database instead
 ## Rules that must not be broken
 
 1. **Tenant isolation.** Every tenant-owned record has an `organizationId`;
-   queries go through the tenant context, never around it. Add a
+   queries go through the tenant context (Phase 2 step 3), never around it. Add a
    cross-organization isolation test for any new tenant data (ADR 0002).
 2. **Small PRs, tests before merge.** One topic per pull request, CI green,
    tests added with the code (ADR 0006).

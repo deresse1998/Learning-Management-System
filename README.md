@@ -43,7 +43,7 @@ and Playwright. Why each was chosen is recorded in [docs/decisions/](docs/decisi
 | Folder | What is in it |
 | --- | --- |
 | `src/app/` | Pages and API routes |
-| `src/core/` | Platform-wide code: database, settings, tenant context |
+| `src/core/` | Platform-wide code: database and settings (tenant context and permissions come next) |
 | `src/modules/` | One folder per LMS feature area |
 | `prisma/` | Database schema, migrations and demo data |
 | `standards/` | Course standards and competencies (JSON), used as demo and import data |
