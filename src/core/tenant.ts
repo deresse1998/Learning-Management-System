@@ -4,7 +4,7 @@ import { ensureSafeRoleIfRequired, getDb } from "./db";
 
 /**
  * Tenant context: how code reads and writes ONE organization's data
- * (docs/decisions/0009-row-level-security.md).
+ * (docs/decisions/0010-row-level-security.md).
  *
  * Inside the callback the database itself hides every other organization's
  * rows and refuses writes into them, even if the code forgets a filter.

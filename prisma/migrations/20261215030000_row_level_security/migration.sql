@@ -1,5 +1,5 @@
 -- Phase 2 step 3: organization isolation with PostgreSQL Row-Level Security.
--- See docs/decisions/0009-row-level-security.md.
+-- See docs/decisions/0010-row-level-security.md.
 --
 -- Three database roles, none of which can bypass Row-Level Security:
 --

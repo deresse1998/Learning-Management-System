@@ -100,7 +100,7 @@ A user's place in one organization.
 
 ## Who can see which rows (Row-Level Security)
 
-Row-Level Security is on and forced for every table (ADR 0009). The app's
+Row-Level Security is on and forced for every table (ADR 0010). The app's
 login role has no table rights of its own; it works through one of two roles.
 
 **Organization work** (`lms_app`, via `withOrganizationMember` or `withTenant`):

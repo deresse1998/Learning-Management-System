@@ -5,7 +5,7 @@ import nextTs from "eslint-config-next/typescript";
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
-  // Database safety (docs/decisions/0009-row-level-security.md): pages, API
+  // Database safety (docs/decisions/0010-row-level-security.md): pages, API
   // routes and modules never touch the raw database connection or platform
   // access, and pages and routes get an organization only from a verified
   // membership (withOrganizationMember), never by calling withTenant directly.
@@ -16,13 +16,13 @@ const eslintConfig = defineConfig([
         "error",
         {
           paths: [
-            { name: "@/core/db", message: "Use withOrganizationMember from @/core/tenant instead (ADR 0009)." },
-            { name: "@/core/platform-db", message: "Platform access is for src/core/ only (ADR 0009)." },
-            { name: "pg", message: "Use the tenant context in @/core/tenant (ADR 0009)." },
-            { name: "@prisma/adapter-pg", message: "Use the tenant context in @/core/tenant (ADR 0009)." },
+            { name: "@/core/db", message: "Use withOrganizationMember from @/core/tenant instead (ADR 0010)." },
+            { name: "@/core/platform-db", message: "Platform access is for src/core/ only (ADR 0010)." },
+            { name: "pg", message: "Use the tenant context in @/core/tenant (ADR 0010)." },
+            { name: "@prisma/adapter-pg", message: "Use the tenant context in @/core/tenant (ADR 0010)." },
           ],
           patterns: [
-            { group: ["**/core/db", "**/core/platform-db"], message: "Database access goes through @/core/tenant (ADR 0009)." },
+            { group: ["**/core/db", "**/core/platform-db"], message: "Database access goes through @/core/tenant (ADR 0010)." },
           ],
         },
       ],
@@ -35,18 +35,18 @@ const eslintConfig = defineConfig([
         "error",
         {
           paths: [
-            { name: "@/core/db", message: "Use withOrganizationMember from @/core/tenant instead (ADR 0009)." },
-            { name: "@/core/platform-db", message: "Platform access is for src/core/ only (ADR 0009)." },
-            { name: "pg", message: "Use the tenant context in @/core/tenant (ADR 0009)." },
-            { name: "@prisma/adapter-pg", message: "Use the tenant context in @/core/tenant (ADR 0009)." },
+            { name: "@/core/db", message: "Use withOrganizationMember from @/core/tenant instead (ADR 0010)." },
+            { name: "@/core/platform-db", message: "Platform access is for src/core/ only (ADR 0010)." },
+            { name: "pg", message: "Use the tenant context in @/core/tenant (ADR 0010)." },
+            { name: "@prisma/adapter-pg", message: "Use the tenant context in @/core/tenant (ADR 0010)." },
             {
               name: "@/core/tenant",
               importNames: ["withTenant"],
-              message: "Pages and routes use withOrganizationMember, so the organization comes from a verified membership (ADR 0009).",
+              message: "Pages and routes use withOrganizationMember, so the organization comes from a verified membership (ADR 0010).",
             },
           ],
           patterns: [
-            { group: ["**/core/db", "**/core/platform-db"], message: "Database access goes through @/core/tenant (ADR 0009)." },
+            { group: ["**/core/db", "**/core/platform-db"], message: "Database access goes through @/core/tenant (ADR 0010)." },
           ],
         },
       ],

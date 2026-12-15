@@ -22,7 +22,7 @@ npm run db:app-role                   # creates the app's restricted database lo
 npm run db:seed                       # loads made-up demo organizations and users
 ```
 
-The app uses two database logins (ADR 0009): `DATABASE_ADMIN_URL` owns the
+The app uses two database logins (ADR 0010): `DATABASE_ADMIN_URL` owns the
 tables and runs migrations; `DATABASE_URL` is the restricted login the app
 uses, which cannot get around the organization security rules.
 

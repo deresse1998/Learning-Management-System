@@ -1,4 +1,4 @@
-# 0009. Row-Level Security, database roles and the tenant context
+# 0010. Row-Level Security, database roles and the tenant context
 
 Status: Accepted 2026-12-15 (Phase 2 step 3), revised after the owner's review of PR #11
 

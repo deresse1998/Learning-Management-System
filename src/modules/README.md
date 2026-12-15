@@ -11,6 +11,6 @@ on), added phase by phase. Each module folder holds:
 Services read and write an organization's data only inside
 `withTenant(organizationId, (tx) => ...)` from `src/core/tenant.ts`, never
 through `getDb()` directly. The database then hides other organizations' rows
-(ADR 0009).
+(ADR 0010).
 
 See `docs/architecture.md` (section 3) and `docs/decisions/0001-modular-monolith-stack.md`.

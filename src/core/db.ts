@@ -3,7 +3,7 @@ import { PrismaClient } from "@/generated/prisma/client";
 import { getServerEnv } from "./env";
 
 /**
- * Database connections (docs/decisions/0009-row-level-security.md).
+ * Database connections (docs/decisions/0010-row-level-security.md).
  *
  * The app connects with a restricted login role that has NO table rights of
  * its own. Every query must run inside one of:
