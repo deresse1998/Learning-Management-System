@@ -38,6 +38,12 @@ Rules the owner set for this work:
 5. The platform stays universal and multi-tenant. The pilot uses real
    Georgia Piedmont courses as its first tenant; that does not make the data
    model manufacturing-specific.
+6. Approved requirement 6 in [architecture.md](../architecture.md)
+   ("Manufacturing examples are demonstration content only") still stands
+   with its original intent. Manufacturing content used in general
+   demonstrations must remain demo content. The GPTC pilot is an explicitly
+   authorized exception and may use actual GPTC course materials and approved
+   course standards.
 
 ## Consequences
 
