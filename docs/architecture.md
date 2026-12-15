@@ -19,6 +19,8 @@ Still open (decided in later phases): hosting provider and budget (Phase 9), the
 
 **What ships first and what waits**
 
+> **Updated 2026-12-14 ([ADR 0009](decisions/0009-pilot-scope-and-ai-sequence.md)):** the pilot now also includes attendance, assignments and submissions, examinations, instructor grading, laboratory sign-offs and certification tracking. AI tutoring, question generation and outcome analytics follow straight after the pilot core. See the revised plan in [progress.md](progress.md).
+
 | Release | What it includes | Markets served |
 | --- | --- | --- |
 | MVP (Phases 2 to 4a) | Organizations, departments, users, invitations, login, roles and permissions, branding (logo, colors); courses, modules, lessons (text, video, PDF, images, links), draft/publish; enrollment; learner dashboard and progress; quizzes (multiple choice, multi-select, true/false, short answer) with auto-grading; competencies imported from your standards files; practical skills checklists with rubrics; basic gradebook; CSV user import; audit log; PWA install | Technical education, small colleges |
@@ -291,6 +293,8 @@ Phases 7 to 9 (mobile polish, testing, production) run alongside every phase.
 5. Roles and permissions: tables, built-in roles, the permission guard, tests.
 6. App shell: layouts, role-based menu, light and dark themes, accessibility checks.
 7. Organization admin: organization profile, branding, departments, campuses, invitations, audit log view.
+
+> The paragraph below is the original 2026-12-13 sequence. The current sequence is in [progress.md](progress.md) (ADR 0009).
 
 **Phase 3: Core learning** (users, CSV import, courses, authoring, enrollment, learner portal, progress). **Phase 4a: MVP completion** (quizzes with auto-grading, competencies import from `standards/*.json`, practical skills checklists and rubrics, basic gradebook, PWA install). **MVP gate: pilot with one of your own classes.** Then Phase 4b (academic management), Phase 5 (corporate and workforce), Phase 6 (AI, analytics, communication, integrations), with Phase 7 (mobile polish), 8 (QA) and 9 (production) running alongside rather than only at the end.
 
