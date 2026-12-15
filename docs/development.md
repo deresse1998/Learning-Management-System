@@ -17,9 +17,14 @@ is Docker Desktop (free for education and small use):
 docker compose up -d                  # starts PostgreSQL in the background
 cp .env.example .env.local            # database settings for your computer
 npm install                           # also prepares the database client
-npm run db:deploy                     # creates the tables
+npm run db:deploy                     # creates the tables and security rules
+npm run db:app-role                   # creates the app's restricted database login
 npm run db:seed                       # loads made-up demo organizations and users
 ```
+
+The app uses two database logins (ADR 0009): `DATABASE_ADMIN_URL` owns the
+tables and runs migrations; `DATABASE_URL` is the restricted login the app
+uses, which cannot get around the organization security rules.
 
 Without Docker, install PostgreSQL 16 (the database user needs permission to
 create roles, because the migrations create the restricted `lms_app` role), create two databases (`lms_dev` and
@@ -29,6 +34,7 @@ create roles, because the migrations create the restricted `lms_app` role), crea
 | --- | --- |
 | `npm run db:deploy` | Applies any new migrations to your database |
 | `npm run db:migrate` | For developers: after editing `prisma/schema.prisma`, creates a new migration |
+| `npm run db:app-role` | Creates or updates the app's restricted login (safe to run again) |
 | `npm run db:seed` | Loads the demo data (safe to run again) |
 | `npm run db:studio` | Opens a browser view of the database tables |
 

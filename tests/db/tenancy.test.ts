@@ -1,10 +1,15 @@
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
-import { createTestDb, makeOrg, wipe } from "./helpers";
+import { asPlatform, createAdminDb, createTestDb, makeOrg, wipe } from "./helpers";
 
-const db = createTestDb();
+const app = createTestDb();
+const admin = createAdminDb();
+const db = asPlatform(app);
 
-beforeEach(() => wipe(db));
-afterAll(() => db.$disconnect());
+beforeEach(() => wipe(admin));
+afterAll(async () => {
+  await app.$disconnect();
+  await admin.$disconnect();
+});
 
 describe("organizations", () => {
   it("creates an organization with default settings", async () => {

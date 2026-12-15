@@ -6,6 +6,7 @@
  */
 import type { PrismaClient } from "../src/generated/prisma/client";
 import { Market, MembershipStatus } from "../src/generated/prisma/enums";
+import { withPlatform, type PlatformTx } from "../src/core/platform-db";
 
 interface DemoPerson {
   email: string;
@@ -54,61 +55,66 @@ export const DEMO_ORGANIZATIONS: DemoOrganization[] = [
   },
 ];
 
-export async function seedDemoData(db: PrismaClient): Promise<void> {
-  for (const demo of DEMO_ORGANIZATIONS) {
-    const org = await db.organization.upsert({
-      where: { slug: demo.slug },
-      update: { name: demo.name, markets: demo.markets, primaryColor: demo.primaryColor, isDemo: true },
+/** Loads the demo data as platform work (it spans several organizations). */
+export async function seedDemoData(client: PrismaClient): Promise<void> {
+  await withPlatform(async (db) => {
+    for (const demo of DEMO_ORGANIZATIONS) await seedOrganization(db, demo);
+  }, client);
+}
+
+async function seedOrganization(db: PlatformTx, demo: DemoOrganization): Promise<void> {
+  const org = await db.organization.upsert({
+    where: { slug: demo.slug },
+    update: { name: demo.name, markets: demo.markets, primaryColor: demo.primaryColor, isDemo: true },
+    create: {
+      slug: demo.slug,
+      name: demo.name,
+      markets: demo.markets,
+      primaryColor: demo.primaryColor,
+      isDemo: true,
+      settings: { create: {} },
+    },
+  });
+
+  const campusIds: string[] = [];
+  for (const name of demo.campuses) {
+    const campus = await db.campus.upsert({
+      where: { organizationId_name: { organizationId: org.id, name } },
+      update: {},
+      create: { organizationId: org.id, name },
+    });
+    campusIds.push(campus.id);
+  }
+
+  const departmentIds = new Map<string, string>();
+  for (const name of demo.departments) {
+    const department = await db.department.upsert({
+      where: { organizationId_name: { organizationId: org.id, name } },
+      update: {},
+      create: { organizationId: org.id, name },
+    });
+    departmentIds.set(name, department.id);
+  }
+
+  for (const person of demo.people) {
+    const user = await db.user.upsert({
+      where: { email: person.email },
+      update: {},
       create: {
-        slug: demo.slug,
-        name: demo.name,
-        markets: demo.markets,
-        primaryColor: demo.primaryColor,
-        isDemo: true,
-        settings: { create: {} },
+        email: person.email,
+        profile: { create: { firstName: person.firstName, lastName: person.lastName } },
       },
     });
-
-    const campusIds: string[] = [];
-    for (const name of demo.campuses) {
-      const campus = await db.campus.upsert({
-        where: { organizationId_name: { organizationId: org.id, name } },
-        update: {},
-        create: { organizationId: org.id, name },
-      });
-      campusIds.push(campus.id);
-    }
-
-    const departmentIds = new Map<string, string>();
-    for (const name of demo.departments) {
-      const department = await db.department.upsert({
-        where: { organizationId_name: { organizationId: org.id, name } },
-        update: {},
-        create: { organizationId: org.id, name },
-      });
-      departmentIds.set(name, department.id);
-    }
-
-    for (const person of demo.people) {
-      const user = await db.user.upsert({
-        where: { email: person.email },
-        update: {},
-        create: {
-          email: person.email,
-          profile: { create: { firstName: person.firstName, lastName: person.lastName } },
-        },
-      });
-      const membership = {
-        status: MembershipStatus.ACTIVE,
-        departmentId: departmentIds.get(person.department) ?? null,
-        campusId: campusIds[0] ?? null,
-        externalId: person.externalId,
-      };
-      await db.membership.upsert({
-        where: { organizationId_userId: { organizationId: org.id, userId: user.id } },
-        update: membership,
-        create: { organizationId: org.id, userId: user.id, joinedAt: new Date(), ...membership },
-      });
-    }
+    const membership = {
+      status: MembershipStatus.ACTIVE,
+      departmentId: departmentIds.get(person.department) ?? null,
+      campusId: campusIds[0] ?? null,
+      externalId: person.externalId,
+    };
+    await db.membership.upsert({
+      where: { organizationId_userId: { organizationId: org.id, userId: user.id } },
+      update: membership,
+      create: { organizationId: org.id, userId: user.id, joinedAt: new Date(), ...membership },
+    });
   }
 }

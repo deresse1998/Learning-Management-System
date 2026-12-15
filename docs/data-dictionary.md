@@ -100,8 +100,10 @@ A user's place in one organization.
 
 ## Who can see which rows (Row-Level Security)
 
-App code reads and writes an organization's data through the tenant context
-(ADR 0009). There, the database applies these rules on top of everything above:
+Row-Level Security is on and forced for every table (ADR 0009). The app's
+login role has no table rights of its own; it works through one of two roles.
+
+**Organization work** (`lms_app`, via `withOrganizationMember` or `withTenant`):
 
 | Table | Visible and changeable inside an organization |
 | --- | --- |
@@ -112,6 +114,10 @@ App code reads and writes an organization's data through the tenant context
 | user_profiles | Only members of the current organization (read and update) |
 
 With no organization set, nothing is visible.
+
+**Platform work** (`lms_platform`, via `withPlatform`, `src/core/` only): every
+row, through policies named `platform_access`. Used for sign-in look-ups,
+platform administration and the demo seed.
 
 ## Deleting
 
