@@ -7,6 +7,24 @@ of the new content, and who approved it.
 Versions: MAJOR when an outcome is retired, MINOR when outcomes are added or reworded or a
 course changes status, PATCH for typo fixes and metadata only.
 
+## 2.0.0 (2026-12-15)
+
+Source: Georgia Piedmont Technical College course syllabus for MCTX 2250 Mechatronics Capstone,
+provided by the instructor on 2026-12-15. Approved by: Deresse T. Dube (instructor), standing
+instruction of 2026-12-13 to apply official syllabus wording when supplied.
+
+- MCTX 2250 (1.1.0 to 2.0.0): status `provisional` to `official`. The official syllabus has 14
+  competency areas and 57 outcomes that do not correspond to the 7 provisional areas, so no
+  provisional outcome had a match to keep its id.
+  - New competencies MCTX2250-08 to MCTX2250-21 with outcomes MCTX2250-08.1 to MCTX2250-21.2,
+    added to `outcome-ids.tsv`.
+  - Retired (provisional, never official): MCTX2250-01.1, MCTX2250-01.2, MCTX2250-01.3, MCTX2250-02.1, MCTX2250-02.2, MCTX2250-02.3, MCTX2250-03.1, MCTX2250-03.2, MCTX2250-03.3, MCTX2250-04.1, MCTX2250-04.2, MCTX2250-04.3, MCTX2250-05.1, MCTX2250-05.2, MCTX2250-05.3, MCTX2250-06.1, MCTX2250-06.2, MCTX2250-06.3, MCTX2250-07.1, MCTX2250-07.2, MCTX2250-07.3, MCTX2250-07.4.
+  - Added an optional `level` field on outcomes with the syllabus's Bloom level
+    (for example "Cognitive Knowledge").
+  - Prerequisites set to "None" per the syllabus. Description and credits (3) kept from the
+    GPTC catalog: the syllabus description is cut off and it lists 4 credits.
+  - Editorial changes are listed in the file's `source.editorial_changes`.
+
 ## 1.2.0 (2026-12-14)
 
 Source: Georgia Piedmont Technical College course syllabi provided by the instructor on

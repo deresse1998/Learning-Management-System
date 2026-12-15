@@ -5,149 +5,388 @@
     "code": "MCTX 2250",
     "title": "Mechatronics Capstone",
     "credits": 3,
-    "prerequisites": null,
+    "prerequisites": "None",
     "description": "This capstone course for the mechatronics specialization track will be used as the final project for the mechatronics students. Students will integrate and build upon knowledge and skills gained in previous courses to design, assemble, and analyze mechatronic systems using modern methods and tools. Lectures and laboratory experiences will include control theory, dynamic system behavior, communication protocols, pneumatics, embedded programming, and analysis in time-and-frequency domains. The course concludes with an open-ended team-based multi-week design project."
   },
-  "status": "provisional",
-  "official": false,
-  "version": "1.1.0",
-  "last_updated": "2026-12-13",
+  "status": "official",
+  "official": true,
+  "version": "2.0.0",
+  "last_updated": "2026-12-15",
   "source": {
-    "authority": "None. Provisional, instructor-drafted outcomes; not official TCSG course standards.",
-    "competency_areas_from": "Official course description, Georgia Piedmont Technical College catalog",
+    "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
+    "published_by": "Georgia Piedmont Technical College",
+    "document": "GPTC course syllabus, MCTX 2250 Mechatronics Capstone, provided by the instructor (Deresse T. Dube) on 2026-12-15",
+    "catalog_year": "Current GPTC syllabus (2026-12-15)",
     "url": "https://www.gptc.edu/college-catalog/current/courses/mctx-2250",
-    "retrieved": "2026-12-13",
-    "outcomes_written_by": "Drafted with Claude for the instructor; pending replacement with the official Georgia Piedmont syllabus outcomes."
+    "retrieved": "2026-12-15",
+    "editorial_changes": "Bloom levels moved from the outcome text to a separate level field. Two unnumbered outcomes placed in their sections (CPU Checklist 4, Evaluate Manufacturing Design Options 6); a stray \"Cognitive Knowledge\" line in System Diagnostics merged into the outcome above it; \"chambers\" read as \"chamfers\"; capitalization and end punctuation normalized. Course description and credits kept from the GPTC catalog, because the syllabus description is cut off and it lists 4 credits against the catalog's 3."
   },
-  "note": "PROVISIONAL: these learning outcomes are not officially approved course standards. Competency areas follow the official course description; outcome wording is a placeholder until the official Georgia Piedmont syllabus is supplied. Outcome ids are permanent.",
+  "note": "Competency areas and learning outcomes are the official course standards from the Georgia Piedmont Technical College syllabus for this course.",
   "competencies": [
     {
-      "id": "MCTX2250-01",
-      "title": "Control Theory",
+      "id": "MCTX2250-08",
+      "title": "Introduction to OSHA and Safety Regulations",
       "outcomes": [
         {
-          "id": "MCTX2250-01.1",
-          "text": "Explain open-loop and closed-loop control and identify each in a mechatronic system."
+          "id": "MCTX2250-08.1",
+          "text": "Identify monitoring agencies from which safety regulations can be requested.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-01.2",
-          "text": "Describe proportional, integral, and derivative control actions and their effect on system response."
+          "id": "MCTX2250-08.2",
+          "text": "Discuss the Material Safety Data Sheets (MSDS) Right-to-Know law.",
+          "level": "Cognitive Comprehension"
         },
         {
-          "id": "MCTX2250-01.3",
-          "text": "Tune a PID loop on a mechatronic system and evaluate the result."
+          "id": "MCTX2250-08.3",
+          "text": "Identify types of fires, extinguishers, and protective clothing.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-08.4",
+          "text": "Identify the appropriate action for reporting fires and appropriate firefighting procedures.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-08.5",
+          "text": "Discuss the purpose and use of the Lab Emergency Power Disconnect (\"Kill Switch\").",
+          "level": "Cognitive Comprehension"
         }
       ]
     },
     {
-      "id": "MCTX2250-02",
-      "title": "Dynamic System Behavior",
+      "id": "MCTX2250-09",
+      "title": "CPU Checklist",
       "outcomes": [
         {
-          "id": "MCTX2250-02.1",
-          "text": "Model the behavior of a simple mechanical, electrical, or fluid system."
+          "id": "MCTX2250-09.1",
+          "text": "Identify processor and document specifications.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-02.2",
-          "text": "Describe first-order and second-order system responses, including time constant, overshoot, and settling time."
+          "id": "MCTX2250-09.2",
+          "text": "Identify memory and document specifications.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-02.3",
-          "text": "Measure and interpret the step response of a mechatronic system."
+          "id": "MCTX2250-09.3",
+          "text": "Identify power supply and document specifications.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-09.4",
+          "text": "Identify and document manufacturers' recommendations for environmental control.",
+          "level": "Cognitive Knowledge"
         }
       ]
     },
     {
-      "id": "MCTX2250-03",
-      "title": "Communication Protocols",
+      "id": "MCTX2250-10",
+      "title": "Software Checklist",
       "outcomes": [
         {
-          "id": "MCTX2250-03.1",
-          "text": "Compare common industrial communication protocols such as serial, Ethernet/IP, Modbus, and fieldbus networks."
+          "id": "MCTX2250-10.1",
+          "text": "Identify language and specifications.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-03.2",
-          "text": "Configure communication between a controller and field devices or an HMI."
+          "id": "MCTX2250-10.2",
+          "text": "Identify software coils and specifications.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-03.3",
-          "text": "Troubleshoot a communication fault between networked devices."
+          "id": "MCTX2250-10.3",
+          "text": "Identify math functions and specifications.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-10.4",
+          "text": "Identify data handling and specifications.",
+          "level": "Cognitive Knowledge"
         }
       ]
     },
     {
-      "id": "MCTX2250-04",
-      "title": "Pneumatics",
+      "id": "MCTX2250-11",
+      "title": "Programming and Storage Device Checklist",
       "outcomes": [
         {
-          "id": "MCTX2250-04.1",
-          "text": "Read and interpret pneumatic schematics used in automated systems."
+          "id": "MCTX2250-11.1",
+          "text": "Identify computer functions and specifications.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-04.2",
-          "text": "Integrate pneumatic actuators and valves with electrical controls."
-        },
-        {
-          "id": "MCTX2250-04.3",
-          "text": "Troubleshoot a pneumatic subsystem within a mechatronic system."
+          "id": "MCTX2250-11.2",
+          "text": "Identify manual programmer and specifications.",
+          "level": "Cognitive Knowledge"
         }
       ]
     },
     {
-      "id": "MCTX2250-05",
-      "title": "Embedded Programming",
+      "id": "MCTX2250-12",
+      "title": "System Diagnostics Checklist",
       "outcomes": [
         {
-          "id": "MCTX2250-05.1",
-          "text": "Write and debug a program for a microcontroller or embedded controller that reads inputs and drives outputs."
+          "id": "MCTX2250-12.1",
+          "text": "Identify power supply specifications and power loss detection.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-05.2",
-          "text": "Interface sensors and actuators with an embedded controller."
+          "id": "MCTX2250-12.2",
+          "text": "Identify voltage loss detection.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-05.3",
-          "text": "Use timers and interrupts in an embedded control program."
+          "id": "MCTX2250-12.3",
+          "text": "Recite diagnostics monitoring.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-12.4",
+          "text": "Describe memory watchdog timer.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-12.5",
+          "text": "Identify battery check OK.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-12.6",
+          "text": "Identify processor local or remote.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-12.7",
+          "text": "Identify communication local or remote.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-12.8",
+          "text": "Identify fault indicators (processor, remote, LAN, I/O) and all specifications.",
+          "level": "Cognitive Knowledge"
         }
       ]
     },
     {
-      "id": "MCTX2250-06",
-      "title": "Time- and Frequency-Domain Analysis",
+      "id": "MCTX2250-13",
+      "title": "System's Transfer Function and Analysis of I/O (Input/Output)",
       "outcomes": [
         {
-          "id": "MCTX2250-06.1",
-          "text": "Analyze system signals in the time domain using measurements such as rise time, period, and amplitude."
+          "id": "MCTX2250-13.1",
+          "text": "Identify control elements.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-06.2",
-          "text": "Explain frequency response and interpret basic frequency-domain plots."
+          "id": "MCTX2250-13.2",
+          "text": "Perform Laplace transforms.",
+          "level": "Psychomotor Guided Response"
         },
         {
-          "id": "MCTX2250-06.3",
-          "text": "Use data acquisition tools to capture and analyze system performance."
+          "id": "MCTX2250-13.3",
+          "text": "Demonstrate set point and transfer function."
         }
       ]
     },
     {
-      "id": "MCTX2250-07",
-      "title": "Team-Based Design Project",
+      "id": "MCTX2250-14",
+      "title": "Extract Useful Data from a Noisy Signal",
       "outcomes": [
         {
-          "id": "MCTX2250-07.1",
-          "text": "Define project requirements, constraints, and a project schedule as a team."
+          "id": "MCTX2250-14.1",
+          "text": "Demonstrate Microsoft Office products for extraction and manipulation."
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-15",
+      "title": "Standard Communication Protocols",
+      "outcomes": [
+        {
+          "id": "MCTX2250-15.1",
+          "text": "Identify and explain the OSI model.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-07.2",
-          "text": "Design, assemble, and integrate a mechatronic system that meets the stated requirements."
+          "id": "MCTX2250-15.2",
+          "text": "Identify and explain the TCP/IP model.",
+          "level": "Cognitive Knowledge"
         },
         {
-          "id": "MCTX2250-07.3",
-          "text": "Test, troubleshoot, and document the completed system."
+          "id": "MCTX2250-15.3",
+          "text": "Apply (connect) using RS232.",
+          "level": "Cognitive Application"
         },
         {
-          "id": "MCTX2250-07.4",
-          "text": "Present the design, results, and lessons learned."
+          "id": "MCTX2250-15.4",
+          "text": "Apply (connect) using RS422.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-15.5",
+          "text": "Apply (connect) using Ethernet.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-15.6",
+          "text": "Apply (connect) to an Ethernet network.",
+          "level": "Cognitive Application"
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-16",
+      "title": "Programming",
+      "outcomes": [
+        {
+          "id": "MCTX2250-16.1",
+          "text": "Demonstrate (program) Continuous Path (CP).",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-16.2",
+          "text": "Demonstrate (program) Point-to-Point (PTP).",
+          "level": "Cognitive Application"
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-17",
+      "title": "Design and Analyze Basic Pneumatic Systems",
+      "outcomes": [
+        {
+          "id": "MCTX2250-17.1",
+          "text": "Explain and identify air-driven actuators.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "MCTX2250-17.2",
+          "text": "Explain and identify pneumatic system conditioning.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "MCTX2250-17.3",
+          "text": "Identify the Filter-Regulator-Lubricator.",
+          "level": "Cognitive Knowledge"
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-18",
+      "title": "Evaluate Manufacturing Design Options",
+      "outcomes": [
+        {
+          "id": "MCTX2250-18.1",
+          "text": "Describe fastener type.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "MCTX2250-18.2",
+          "text": "Describe base plate.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "MCTX2250-18.3",
+          "text": "Identify size and shape of work envelope.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-18.4",
+          "text": "Identify methods of control.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-18.5",
+          "text": "Identify safe payload limits.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-18.6",
+          "text": "Describe range of operating speeds.",
+          "level": "Cognitive Comprehension"
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-19",
+      "title": "Apply Manufacturing Design Options",
+      "outcomes": [
+        {
+          "id": "MCTX2250-19.1",
+          "text": "Establish (minimize) the number of parts to reduce complexity.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-19.2",
+          "text": "Change (reduce) directions of approach.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-19.3",
+          "text": "Establish (minimize) the number of obstructions.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-19.4",
+          "text": "Demonstrate use of subassemblies.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-19.5",
+          "text": "Include (add) chamfers, guide pins, and ridges for robot part location.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-19.6",
+          "text": "Provide (give) parts common features.",
+          "level": "Cognitive Application"
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-20",
+      "title": "Quality Control Review",
+      "outcomes": [
+        {
+          "id": "MCTX2250-20.1",
+          "text": "Determine mean time between failure.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-20.2",
+          "text": "Determine reliability of components.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-20.3",
+          "text": "Define the 5 pillars of TPM.",
+          "level": "Cognitive Knowledge"
+        },
+        {
+          "id": "MCTX2250-20.4",
+          "text": "Demonstrate (perform) failure mode effect analysis (FMEA).",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-20.5",
+          "text": "Articulate (define) and use Risk Priority Numbers (RPN).",
+          "level": "Cognitive Application"
+        }
+      ]
+    },
+    {
+      "id": "MCTX2250-21",
+      "title": "Design Presentation",
+      "outcomes": [
+        {
+          "id": "MCTX2250-21.1",
+          "text": "Use a Microsoft Office product (PowerPoint).",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "MCTX2250-21.2",
+          "text": "Assess (present) application of the capstone in a manufacturing environment.",
+          "level": "Cognitive Application"
         }
       ]
     }
