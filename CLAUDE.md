@@ -47,6 +47,8 @@ npm run test:db      # database tests (needs PostgreSQL, uses the *_test DB)
 npm run db:migrate   # after editing prisma/schema.prisma
 ```
 
+The full list of scripts is in README.md and `package.json`.
+
 Setup details are in [docs/development.md](docs/development.md). CI
 (`.github/workflows/ci.yml`) runs the same checks plus a migration drift check.
 Prisma refuses `migrate reset` for AI agents: use a fresh empty database instead.
@@ -64,14 +66,17 @@ Prisma refuses `migrate reset` for AI agents: use a fresh empty database instead
    when what they describe changes.
 5. **Ask before adding** a new framework, service, hosting provider or major
    dependency.
-6. **Manufacturing is demo content only.** Nothing in the code may assume a
-   particular subject or market (ADR 0005).
+6. **Stay universal.** The pilot uses real Advanced Manufacturing courses, but
+   nothing in the code may assume a particular subject, college or market
+   (ADR 0005, ADR 0009).
 7. **No real personal data or secrets.** Use made-up sample data; never commit
    `.env.local`, passwords or API keys.
 
 ## Conventions
 
 - Mobile first and accessible (WCAG 2.2 AA); the e2e suite checks both.
+- Never claim the app works offline, or that tenant isolation alone is user
+  authorization, unless that has been built and tested.
 - Module code calls other modules only through their `service.ts`.
 - Validate every input with Zod.
 - Prefer the simplest approach that works; avoid unnecessary libraries.
