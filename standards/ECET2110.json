@@ -1,0 +1,180 @@
+{
+  "state": "GA",
+  "system": "TCSG",
+  "course": {
+    "code": "ECET 2110",
+    "title": "Digital Systems II",
+    "credits": 4,
+    "prerequisites": "ECET 1110 & MATH 1111",
+    "description": "Continues the study of digital systems with emphasis on the study of microcomputers with programming applications involving external devices with which the microprocessor/microcontroller must communicate. Topics include: logic families, PLD programming, microcomputer architecture, programming with arithmetic/logic instructions, jump, loop and call operations, I/O programming, timers, interrupts and interfacing techniques. Laboratory work parallels class work to include use of PLD (programmable logic devices) platforms, and microprocessor/microcontroller platforms to reinforce and edify theoretical concepts."
+  },
+  "status": "official",
+  "official": true,
+  "version": "3.0.0",
+  "last_updated": "2026-12-16",
+  "source": {
+    "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
+    "published_by": "Georgia Piedmont Technical College",
+    "document": "GPTC course syllabus, ECET 2110 Digital II, provided by the instructor (Deresse T. Dube) on 2026-12-15",
+    "catalog_year": "Current GPTC syllabus (2026-12-15)",
+    "url": "https://www.gptc.edu/college-catalog/current/courses/ecet-2110",
+    "retrieved": "2026-12-16",
+    "editorial_changes": "Bloom levels moved to the level field; duplicated \"fan-out\" removed from 02.1; capitalization and end punctuation normalized. Competency ids follow the syllabus's area numbers; area 3 \"(PLD Programming) / Microcontroller Programming\" has no outcomes in the syllabus, so ECET2110-03 is not listed."
+  },
+  "note": "Competency areas and learning outcomes are the official course standards from the Georgia Piedmont ECET 2110 syllabus.",
+  "competencies": [
+    {
+      "id": "ECET2110-01",
+      "title": "Sequential Logic Circuits",
+      "outcomes": [
+        {
+          "id": "ECET2110-01.1",
+          "text": "Connect shift registers as data transfer circuits."
+        },
+        {
+          "id": "ECET2110-01.2",
+          "text": "Demonstrate knowledge of the operation and characteristics of synchronous and asynchronous up and down counters."
+        }
+      ]
+    },
+    {
+      "id": "ECET2110-02",
+      "title": "Logic Families",
+      "outcomes": [
+        {
+          "id": "ECET2110-02.1",
+          "text": "Understand digital IC terminology as specified in manufacturers' data sheets to include fan-out, propagation delay, noise immunity, and current and voltage parameters.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2110-02.2",
+          "text": "Compare the major characteristics of and differences among TTL, ECL, MOS and CMOS logic families."
+        }
+      ]
+    },
+    {
+      "id": "ECET2110-04",
+      "title": "Microcomputer Architecture",
+      "outcomes": [
+        {
+          "id": "ECET2110-04.1",
+          "text": "Describe the purpose of major components of a computer system.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2110-04.2",
+          "text": "Describe the purpose of major components within the CPU.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2110-04.3",
+          "text": "Describe the purpose of the different types of memory used in a computer system.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2110-04.4",
+          "text": "Describe the purpose of each of the buses found in a computer system.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2110-04.5",
+          "text": "Draw a block diagram showing the relationship between system components linked by address, data, and control busses."
+        }
+      ]
+    },
+    {
+      "id": "ECET2110-05",
+      "title": "Programming with Arithmetic/Logic Instructions",
+      "outcomes": [
+        {
+          "id": "ECET2110-05.1",
+          "text": "Understand the use of registers and stack.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2110-05.2",
+          "text": "Develop algorithms for microprocessor/microcontroller programming.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "ECET2110-05.3",
+          "text": "Manipulate data using arithmetic logic instructions and commonly used programming techniques."
+        },
+        {
+          "id": "ECET2110-05.4",
+          "text": "Understand the difference between jump, loop and call operations and their use in programs.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "ECET2110-05.5",
+          "text": "Write, test and debug programs.",
+          "level": "Cognitive Knowledge"
+        }
+      ]
+    },
+    {
+      "id": "ECET2110-06",
+      "title": "I/O Programming",
+      "outcomes": [
+        {
+          "id": "ECET2110-06.1",
+          "text": "Explain I/O configuration and data/bit manipulation for ports.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2110-06.2",
+          "text": "Explain handshaking techniques.",
+          "level": "Cognitive Comprehension"
+        }
+      ]
+    },
+    {
+      "id": "ECET2110-07",
+      "title": "Timers and Interrupts",
+      "outcomes": [
+        {
+          "id": "ECET2110-07.1",
+          "text": "Describe timers, their associated registers and the various modes of their operation."
+        },
+        {
+          "id": "ECET2110-07.2",
+          "text": "Program timers to generate time delays and for event counting."
+        },
+        {
+          "id": "ECET2110-07.3",
+          "text": "Describe various types of interrupts available in a microprocessor/microcontroller system."
+        },
+        {
+          "id": "ECET2110-07.4",
+          "text": "Understand priorities in interrupt handling and the associated use of interrupt service routines."
+        },
+        {
+          "id": "ECET2110-07.5",
+          "text": "Understand the purpose of various sensors in digital applications."
+        }
+      ]
+    },
+    {
+      "id": "ECET2110-08",
+      "title": "Interfacing",
+      "outcomes": [
+        {
+          "id": "ECET2110-08.1",
+          "text": "Interface display devices to the microprocessor/microcontroller."
+        },
+        {
+          "id": "ECET2110-08.2",
+          "text": "Interface ADCs and DACs to the microprocessor/microcontroller."
+        },
+        {
+          "id": "ECET2110-08.3",
+          "text": "Understand techniques used in interfacing other external devices to the microprocessor/microcontroller."
+        },
+        {
+          "id": "ECET2110-08.4",
+          "text": "Understand the purpose and function of various sensors in digital applications."
+        }
+      ]
+    }
+  ]
+}
