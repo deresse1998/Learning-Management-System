@@ -4,8 +4,32 @@ Every change to a file in `standards/` gets an entry here, newest first, and bum
 file's `version` and `last_updated`. Each entry names the courses, what changed, the source
 of the new content, and who approved it.
 
-Versions: MAJOR when an outcome is retired, MINOR when outcomes are added or reworded or a
+Each release has a number, and a file's `version` is the release in which it last changed.
+Releases: MAJOR when an outcome is retired, MINOR when outcomes are added or reworded or a
 course changes status, PATCH for typo fixes and metadata only.
+
+## 3.0.0 (2026-12-16)
+
+Source: Georgia Piedmont Technical College syllabi for ECET 2110 Digital Systems II and
+IDSY 1130 Industrial Wiring (v2), provided by the instructor on 2026-12-15. Approved by:
+Deresse T. Dube (instructor), 2026-12-16: "Go ahead finish the syllabi i gave you".
+
+- ECET 2111 (1.1.0 to 3.0.0): status `provisional` to `official`, from the ECET 2110 syllabus,
+  whose course description is identical to ECET 2111's. Open question for the instructor:
+  confirm ECET 2110 applies to ECET 2111, and whether it also applies to ECET 2111L
+  (ECET 2111L stays provisional for now).
+  - Kept ids with new official wording: ECET2111-01.1, 03.1, 03.2, 04.1, 06.1, 07.1, 07.2, 08.1.
+  - New: competency ECET2111-09 Sequential Logic Circuits (09.1, 09.2), and 01.3, 03.3, 03.4,
+    03.5, 04.2, 04.3, 04.4, 04.5, 06.2, 07.3, 07.4, 07.5, 08.3, 08.4, 08.5.
+  - Retired (provisional, never official): ECET2111-01.2, ECET2111-02.1, ECET2111-05.1, ECET2111-05.2, ECET2111-08.2.
+  - Competencies ECET2111-02 (the syllabus area has no outcomes) and ECET2111-05 (merged into
+    04 in the syllabus) are no longer listed.
+- IDSY 1130 (1.1.0 to 3.0.0): GPTC v2 syllabus applied to Industrial Safety, Grounding,
+  Switches/Receptacles/Cord Connectors, Wire Sizing and Overcurrent Protection: Bloom levels
+  added, IDSY1130-01.2 now "hand and power tools", description and prerequisites (None) from
+  the syllabus. Open question for the instructor: the syllabus's Raceway Installation section
+  lists three-phase, branch/feeder and transformer items and drops Branch and Feeder Circuits;
+  IDSY1130-03 and IDSY1130-04 keep the state standard outcomes until confirmed. No ids changed.
 
 ## 2.0.0 (2026-12-15)
 

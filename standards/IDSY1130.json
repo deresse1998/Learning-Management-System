@@ -5,20 +5,23 @@
     "code": "IDSY 1130",
     "title": "Industrial Wiring",
     "credits": 4,
-    "prerequisites": "Provisional admission",
-    "description": "This course covers the fundamental concepts of industrial wiring with an emphasis on installation procedures. Topics include grounding; raceways; three-phase systems; transformers (three-phase and single-phase); wire sizing; overcurrent protection; National Electric Code requirements; and industrial lighting systems, switches, receptacles, and cord connectors."
+    "prerequisites": "None",
+    "description": "Teaches the fundamental concepts of industrial wiring with an emphasis on installation procedures. Topics include: grounding, raceways, three-phase systems, transformers (three-phase and single-phase), wire sizing, overcurrent protection, NEC requirements, industrial lighting systems, and switches, receptacles, and cord connectors."
   },
   "status": "official",
   "official": true,
-  "version": "1.1.0",
-  "last_updated": "2026-12-13",
+  "version": "3.0.0",
+  "last_updated": "2026-12-16",
   "source": {
     "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
-    "published_by": "Athens Technical College (a TCSG college)",
-    "catalog_year": "2024-2025",
+    "published_by": "Georgia Piedmont Technical College",
+    "document": "GPTC course syllabus IDSY 1130 Industrial Wiring (v2), provided by the instructor (Deresse T. Dube) on 2026-12-15",
+    "catalog_year": "Current GPTC syllabus (2026-12-15)",
     "url": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1130",
-    "retrieved": "2026-12-13",
-    "editorial_changes": "Minor typos and spelling corrected; wording otherwise unchanged."
+    "retrieved": "2026-12-16",
+    "corroborated_by": "TCSG state standard syllabus as published by Athens Technical College (2024-2025)",
+    "open_question": "In the GPTC v2 syllabus, Raceway Installation lists three-phase, branch/feeder and transformer items and the Branch and Feeder Circuits area is missing. Until the instructor confirms, IDSY1130-03 and IDSY1130-04 keep the state standard outcomes.",
+    "editorial_changes": "Bloom levels added from the GPTC syllabus (not for 03 and 04). Wording kept as before where the GPTC text differs only in the leading \"Perform\" or in phrasing of 07.1."
   },
   "note": "Competency areas and learning outcomes are the official TCSG state standards for this course.",
   "competencies": [
@@ -28,23 +31,28 @@
       "outcomes": [
         {
           "id": "IDSY1130-01.1",
-          "text": "Identify and discuss the use of safety tools and equipment."
+          "text": "Identify and discuss the use of safety tools and equipment.",
+          "level": "Cognitive Knowledge"
         },
         {
           "id": "IDSY1130-01.2",
-          "text": "Demonstrate the safe use of hand tools."
+          "text": "Demonstrate the safe use of hand and power tools.",
+          "level": "Psychomotor Guided Response"
         },
         {
           "id": "IDSY1130-01.3",
-          "text": "Demonstrate the safe use of ladders and scaffolds."
+          "text": "Demonstrate the safe use of ladders and scaffolds.",
+          "level": "Psychomotor Guided Response"
         },
         {
           "id": "IDSY1130-01.4",
-          "text": "Wear approved PPE (shoes, eye wear, hard hats)."
+          "text": "Wear approved PPE (shoes, eye wear, hard hats).",
+          "level": "Psychomotor Guided Response"
         },
         {
           "id": "IDSY1130-01.5",
-          "text": "Mount a lock-out tag for use with a padlock."
+          "text": "Mount a lock-out tag for use with a padlock.",
+          "level": "Psychomotor Guided Response"
         }
       ]
     },
@@ -54,15 +62,18 @@
       "outcomes": [
         {
           "id": "IDSY1130-02.1",
-          "text": "Discuss Article 250 of the NEC."
+          "text": "Discuss Article 250 of the NEC.",
+          "level": "Cognitive Comprehension"
         },
         {
           "id": "IDSY1130-02.2",
-          "text": "Discuss various methods of bonding."
+          "text": "Discuss various methods of bonding.",
+          "level": "Cognitive Comprehension"
         },
         {
           "id": "IDSY1130-02.3",
-          "text": "Install grounding and bonding connectors."
+          "text": "Install grounding and bonding connectors.",
+          "level": "Psychomotor Guided Response"
         }
       ]
     },
@@ -132,27 +143,33 @@
       "outcomes": [
         {
           "id": "IDSY1130-05.1",
-          "text": "Discuss single pole, double pole, three-way, and four-way switches."
+          "text": "Discuss single pole, double pole, three-way, and four-way switches.",
+          "level": "Cognitive Comprehension"
         },
         {
           "id": "IDSY1130-05.2",
-          "text": "Install single pole, double pole, three-way, and four-way switches."
+          "text": "Install single pole, double pole, three-way, and four-way switches.",
+          "level": "Psychomotor Guided Response"
         },
         {
           "id": "IDSY1130-05.3",
-          "text": "Discuss single and duplex 120, 240, and 480 volt receptacles."
+          "text": "Discuss single and duplex 120, 240, and 480 volt receptacles.",
+          "level": "Cognitive Comprehension"
         },
         {
           "id": "IDSY1130-05.4",
-          "text": "Discuss split-wired receptacles."
+          "text": "Discuss split-wired receptacles.",
+          "level": "Cognitive Comprehension"
         },
         {
           "id": "IDSY1130-05.5",
-          "text": "Install single and duplex 120, 240, and 480 volt receptacles."
+          "text": "Install single and duplex 120, 240, and 480 volt receptacles.",
+          "level": "Psychomotor Guided Response"
         },
         {
           "id": "IDSY1130-05.6",
-          "text": "Install cord connectors for 120, 240, and 480 volt circuits."
+          "text": "Install cord connectors for 120, 240, and 480 volt circuits.",
+          "level": "Psychomotor Guided Response"
         }
       ]
     },
@@ -162,15 +179,18 @@
       "outcomes": [
         {
           "id": "IDSY1130-06.1",
-          "text": "Discuss wire sizing and NEC requirements."
+          "text": "Discuss wire sizing and NEC requirements.",
+          "level": "Cognitive Comprehension"
         },
         {
           "id": "IDSY1130-06.2",
-          "text": "Size wire for different applications."
+          "text": "Size wire for different applications.",
+          "level": "Cognitive Application"
         },
         {
           "id": "IDSY1130-06.3",
-          "text": "Discuss and apply voltage drop to wire sizing."
+          "text": "Discuss and apply voltage drop to wire sizing.",
+          "level": "Cognitive Comprehension"
         }
       ]
     },
@@ -180,19 +200,23 @@
       "outcomes": [
         {
           "id": "IDSY1130-07.1",
-          "text": "Discuss and apply Article 240 of the NEC to size and install fuses."
+          "text": "Discuss and apply Article 240 of the NEC to size and install fuses.",
+          "level": "Cognitive Comprehension"
         },
         {
           "id": "IDSY1130-07.2",
-          "text": "Troubleshoot fuses."
+          "text": "Troubleshoot fuses.",
+          "level": "Cognitive Application"
         },
         {
           "id": "IDSY1130-07.3",
-          "text": "Size circuit breakers and install circuit breakers."
+          "text": "Size circuit breakers and install circuit breakers.",
+          "level": "Cognitive Application"
         },
         {
           "id": "IDSY1130-07.4",
-          "text": "Troubleshoot circuit breakers."
+          "text": "Troubleshoot circuit breakers.",
+          "level": "Cognitive Application"
         }
       ]
     }

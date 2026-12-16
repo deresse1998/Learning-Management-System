@@ -8,40 +8,48 @@
     "prerequisites": "ECET 1110",
     "description": "Continues the study of digital systems with emphasis on the study of microcomputers with programming applications involving external devices with which the microprocessor/microcontroller must communicate. Topics include: logic families, PLD programming, microcomputer architecture, programming with arithmetic/logic instructions, jump, loop and call operations, I/O programming, timers, interrupts and interfacing techniques."
   },
-  "status": "provisional",
-  "official": false,
-  "version": "1.1.0",
-  "last_updated": "2026-12-13",
+  "status": "official",
+  "official": true,
+  "version": "3.0.0",
+  "last_updated": "2026-12-16",
   "source": {
-    "authority": "None. Provisional, instructor-drafted outcomes; not official TCSG course standards.",
-    "competency_areas_from": "Official course description, Georgia Piedmont Technical College catalog",
+    "authority": "Technical College System of Georgia (TCSG) state standard course syllabus",
+    "published_by": "Georgia Piedmont Technical College",
+    "document": "GPTC course syllabus for ECET 2110 Digital Systems II, provided by the instructor (Deresse T. Dube) on 2026-12-15. Applied to ECET 2111 because its course description is word for word the ECET 2111 description.",
+    "catalog_year": "Current GPTC syllabus (2026-12-15)",
     "url": "https://www.gptc.edu/college-catalog/current/courses/ecet-2111",
-    "retrieved": "2026-12-13",
-    "outcomes_written_by": "Drafted with Claude for the instructor; pending replacement with the official Georgia Piedmont syllabus outcomes."
+    "retrieved": "2026-12-16",
+    "open_question": "The syllabus is for ECET 2110, not ECET 2111. Instructor to confirm it applies to ECET 2111 (and whether to ECET 2111L).",
+    "editorial_changes": "Bloom levels moved to the level field; duplicated \"fan-out\" removed from 01.3; capitalization and end punctuation normalized. The syllabus lists competency area 3 \"(PLD Programming) / Microcontroller Programming\" with no outcomes, so it is not included. Credits (3) and prerequisite (ECET 1110) kept from the GPTC catalog for ECET 2111; the ECET 2110 syllabus lists ECET 1110 & MATH 1111."
   },
-  "note": "PROVISIONAL: these learning outcomes are not officially approved course standards. Competency areas follow the official course description; outcome wording is a placeholder until the official Georgia Piedmont syllabus is supplied. Outcome ids are permanent.",
+  "note": "Competency areas and learning outcomes are the official course standards from the Georgia Piedmont ECET 2110 syllabus, which shares this course's description. Open question recorded in source.",
   "competencies": [
+    {
+      "id": "ECET2111-09",
+      "title": "Sequential Logic Circuits",
+      "outcomes": [
+        {
+          "id": "ECET2111-09.1",
+          "text": "Connect shift registers as data transfer circuits."
+        },
+        {
+          "id": "ECET2111-09.2",
+          "text": "Demonstrate knowledge of the operation and characteristics of synchronous and asynchronous up and down counters."
+        }
+      ]
+    },
     {
       "id": "ECET2111-01",
       "title": "Logic Families",
       "outcomes": [
         {
-          "id": "ECET2111-01.1",
-          "text": "Compare the characteristics of TTL and CMOS logic families."
+          "id": "ECET2111-01.3",
+          "text": "Understand digital IC terminology as specified in manufacturers' data sheets to include fan-out, propagation delay, noise immunity, and current and voltage parameters.",
+          "level": "Cognitive Comprehension"
         },
         {
-          "id": "ECET2111-01.2",
-          "text": "Explain interfacing between logic families."
-        }
-      ]
-    },
-    {
-      "id": "ECET2111-02",
-      "title": "PLD Programming",
-      "outcomes": [
-        {
-          "id": "ECET2111-02.1",
-          "text": "Design and program logic using a hardware description language or schematic entry for a PLD."
+          "id": "ECET2111-01.1",
+          "text": "Compare the major characteristics of and differences among TTL, ECL, MOS and CMOS logic families."
         }
       ]
     },
@@ -51,35 +59,57 @@
       "outcomes": [
         {
           "id": "ECET2111-03.1",
-          "text": "Describe the architecture of a microprocessor/microcontroller, including the CPU, memory, buses, and registers."
+          "text": "Describe the purpose of major components of a computer system.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2111-03.3",
+          "text": "Describe the purpose of major components within the CPU.",
+          "level": "Cognitive Comprehension"
         },
         {
           "id": "ECET2111-03.2",
-          "text": "Explain memory organization and addressing modes."
+          "text": "Describe the purpose of the different types of memory used in a computer system.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2111-03.4",
+          "text": "Describe the purpose of each of the buses found in a computer system.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2111-03.5",
+          "text": "Draw a block diagram showing the relationship between system components linked by address, data, and control busses."
         }
       ]
     },
     {
       "id": "ECET2111-04",
-      "title": "Arithmetic and Logic Instructions",
+      "title": "Programming with Arithmetic/Logic Instructions",
       "outcomes": [
         {
-          "id": "ECET2111-04.1",
-          "text": "Write programs using arithmetic and logic instructions."
-        }
-      ]
-    },
-    {
-      "id": "ECET2111-05",
-      "title": "Jump, Loop, and Call Operations",
-      "outcomes": [
-        {
-          "id": "ECET2111-05.1",
-          "text": "Write programs using jump, loop, and call/return instructions."
+          "id": "ECET2111-04.2",
+          "text": "Understand the use of registers and stack.",
+          "level": "Cognitive Comprehension"
         },
         {
-          "id": "ECET2111-05.2",
-          "text": "Use the stack and subroutines in a program."
+          "id": "ECET2111-04.3",
+          "text": "Develop algorithms for microprocessor/microcontroller programming.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "ECET2111-04.1",
+          "text": "Manipulate data using arithmetic logic instructions and commonly used programming techniques."
+        },
+        {
+          "id": "ECET2111-04.4",
+          "text": "Understand the difference between jump, loop and call operations and their use in programs.",
+          "level": "Cognitive Application"
+        },
+        {
+          "id": "ECET2111-04.5",
+          "text": "Write, test and debug programs.",
+          "level": "Cognitive Knowledge"
         }
       ]
     },
@@ -89,7 +119,13 @@
       "outcomes": [
         {
           "id": "ECET2111-06.1",
-          "text": "Program microcontroller I/O ports to read inputs and control outputs."
+          "text": "Explain I/O configuration and data/bit manipulation for ports.",
+          "level": "Cognitive Comprehension"
+        },
+        {
+          "id": "ECET2111-06.2",
+          "text": "Explain handshaking techniques.",
+          "level": "Cognitive Comprehension"
         }
       ]
     },
@@ -98,26 +134,46 @@
       "title": "Timers and Interrupts",
       "outcomes": [
         {
+          "id": "ECET2111-07.3",
+          "text": "Describe timers, their associated registers and the various modes of their operation."
+        },
+        {
           "id": "ECET2111-07.1",
-          "text": "Configure and use microcontroller timers and counters."
+          "text": "Program timers to generate time delays and for event counting."
+        },
+        {
+          "id": "ECET2111-07.4",
+          "text": "Describe various types of interrupts available in a microprocessor/microcontroller system."
         },
         {
           "id": "ECET2111-07.2",
-          "text": "Write interrupt service routines."
+          "text": "Understand priorities in interrupt handling and the associated use of interrupt service routines."
+        },
+        {
+          "id": "ECET2111-07.5",
+          "text": "Understand the purpose of various sensors in digital applications."
         }
       ]
     },
     {
       "id": "ECET2111-08",
-      "title": "Interfacing Techniques",
+      "title": "Interfacing",
       "outcomes": [
         {
-          "id": "ECET2111-08.1",
-          "text": "Interface external devices such as switches, displays, sensors, and motors to a microcontroller."
+          "id": "ECET2111-08.3",
+          "text": "Interface display devices to the microprocessor/microcontroller."
         },
         {
-          "id": "ECET2111-08.2",
-          "text": "Describe serial communication interfaces."
+          "id": "ECET2111-08.4",
+          "text": "Interface ADCs and DACs to the microprocessor/microcontroller."
+        },
+        {
+          "id": "ECET2111-08.1",
+          "text": "Understand techniques used in interfacing other external devices to the microprocessor/microcontroller."
+        },
+        {
+          "id": "ECET2111-08.5",
+          "text": "Understand the purpose and function of various sensors in digital applications."
         }
       ]
     }
