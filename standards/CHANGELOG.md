@@ -19,12 +19,14 @@ Deresse T. Dube (instructor), 2026-12-16: "Go ahead finish the syllabi i gave yo
   area 3 has no outcomes and is not listed), 25 outcomes ECET2110-01.1 to ECET2110-08.4, added to
   `outcome-ids.tsv`. Instructor, 2026-12-16: "just ECET 2110". ECET 2111 and ECET 2111L are
   unchanged and stay provisional.
-- IDSY 1130 (1.1.0 to 3.0.0): GPTC v2 syllabus applied to Industrial Safety, Grounding,
-  Switches/Receptacles/Cord Connectors, Wire Sizing and Overcurrent Protection: Bloom levels
-  added, IDSY1130-01.2 now "hand and power tools", description and prerequisites (None) from
-  the syllabus. Open question for the instructor: the syllabus's Raceway Installation section
-  lists three-phase, branch/feeder and transformer items and drops Branch and Feeder Circuits;
-  IDSY1130-03 and IDSY1130-04 keep the state standard outcomes until confirmed. No ids changed.
+- IDSY 1130 (1.1.0 to 3.0.0): now follows the GPTC v2 syllabus. Instructor confirmed the
+  Raceway Installation layout on 2026-12-16 ("yes").
+  - Bloom levels added; IDSY1130-01.2 now "hand and power tools"; description and
+    prerequisites (None) from the syllabus.
+  - IDSY1130-03 Raceway Installation: new outcomes IDSY1130-03.7 to IDSY1130-03.10 (three-phase
+    systems, branch/feeder circuits, transformer connections).
+  - Competency IDSY1130-04 Branch and Feeder Circuits removed, as in the syllabus.
+  - Retired (official state outcomes not in the GPTC syllabus): IDSY1130-03.1, IDSY1130-03.2, IDSY1130-03.3, IDSY1130-03.4, IDSY1130-03.5, IDSY1130-03.6, IDSY1130-04.1, IDSY1130-04.2, IDSY1130-04.3, IDSY1130-04.4, IDSY1130-04.5, IDSY1130-04.6.
 
 ## 2.0.0 (2026-12-15)
 

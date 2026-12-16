@@ -20,8 +20,7 @@
     "url": "https://athenstech.smartcatalogiq.com/en/2024-2025/syllabi/idsy/syllabi/idsy-1130",
     "retrieved": "2026-12-16",
     "corroborated_by": "TCSG state standard syllabus as published by Athens Technical College (2024-2025)",
-    "open_question": "In the GPTC v2 syllabus, Raceway Installation lists three-phase, branch/feeder and transformer items and the Branch and Feeder Circuits area is missing. Until the instructor confirms, IDSY1130-03 and IDSY1130-04 keep the state standard outcomes.",
-    "editorial_changes": "Bloom levels added from the GPTC syllabus (not for 03 and 04). Wording kept as before where the GPTC text differs only in the leading \"Perform\" or in phrasing of 07.1."
+    "editorial_changes": "Bloom levels added from the GPTC syllabus (the syllabus gives none for Raceway Installation). Raceway Installation and the removal of Branch and Feeder Circuits follow the GPTC v2 syllabus as confirmed by the instructor on 2026-12-16. Wording kept as before where the GPTC text differs only in the leading \"Perform\" or in phrasing of 07.1; periods added to the Raceway Installation items."
   },
   "note": "Competency areas and learning outcomes are the official TCSG state standards for this course.",
   "competencies": [
@@ -82,58 +81,20 @@
       "title": "Raceway Installation",
       "outcomes": [
         {
-          "id": "IDSY1130-03.1",
-          "text": "Discuss and identify various materials and devices used in raceway installations."
+          "id": "IDSY1130-03.7",
+          "text": "Three Phase System Branch Feeder and Transformer Circuits."
         },
         {
-          "id": "IDSY1130-03.2",
-          "text": "Calculate and size raceway using NEC tables."
+          "id": "IDSY1130-03.8",
+          "text": "Analyze Three-Phase Power Relationships."
         },
         {
-          "id": "IDSY1130-03.3",
-          "text": "Cut, ream, and bend EMT conduit for installation for all types of bends."
+          "id": "IDSY1130-03.9",
+          "text": "Evaluate Branch Feeder Circuit Performance."
         },
         {
-          "id": "IDSY1130-03.4",
-          "text": "Cut, ream, thread, and bend rigid and IMC conduit for installation."
-        },
-        {
-          "id": "IDSY1130-03.5",
-          "text": "Discuss the applications of industrial blueprints."
-        },
-        {
-          "id": "IDSY1130-03.6",
-          "text": "Interpret industrial blueprints."
-        }
-      ]
-    },
-    {
-      "id": "IDSY1130-04",
-      "title": "Branch and Feeder Circuits",
-      "outcomes": [
-        {
-          "id": "IDSY1130-04.1",
-          "text": "Discuss branch circuits and their applications."
-        },
-        {
-          "id": "IDSY1130-04.2",
-          "text": "Discuss Article 210 of the NEC."
-        },
-        {
-          "id": "IDSY1130-04.3",
-          "text": "Install branch circuits."
-        },
-        {
-          "id": "IDSY1130-04.4",
-          "text": "Discuss feeder circuits and their applications."
-        },
-        {
-          "id": "IDSY1130-04.5",
-          "text": "Discuss Articles 215 and 220 of the NEC."
-        },
-        {
-          "id": "IDSY1130-04.6",
-          "text": "Install feeder circuits."
+          "id": "IDSY1130-03.10",
+          "text": "Apply Transformer Connections in Three-Phase Distribution."
         }
       ]
     },
