@@ -48,18 +48,20 @@ Approved standards are not changed without a documented source and a changelog e
 
 Required by the tutor's loader: `course.code`, `course.title`, `competencies[].id/title`,
 `outcomes[].id/text`. The governance fields above are required by the CI check.
+Outcomes may also carry an optional `level` with the syllabus's Bloom level
+(for example `"level": "Cognitive Application"`).
 
 ## Status of each course
 
 **official**, from Georgia Piedmont Technical College syllabi supplied by the instructor:
-IDSY 1101, 1105.
+IDSY 1101, 1105, 1130; MCTX 2250; ECET 2110.
 
 **official**, from TCSG state standard syllabi published by Athens Technical College:
-IDSY 1110, 1120, 1130, 1190, 1210, 1220, 1230; IDFC 1011, 1012; ELTR 1020;
+IDSY 1110, 1120, 1190, 1210, 1220, 1230; IDFC 1011, 1012; ELTR 1020;
 ELCR 1005, 1030, 1040, 1060; AIRC 1005.
 
 **provisional** (competency areas from the official course description; outcomes are placeholders):
-MCTX 2250; AUMF 1110, 1150; IDFC 1013; ECET 1111, 1111L, 2111, 2111L.
+AUMF 1110, 1150; IDFC 1013; ECET 1111, 1111L, 2111, 2111L.
 
 ## Replacing provisional outcomes with official ones
 

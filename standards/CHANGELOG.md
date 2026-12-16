@@ -4,8 +4,47 @@ Every change to a file in `standards/` gets an entry here, newest first, and bum
 file's `version` and `last_updated`. Each entry names the courses, what changed, the source
 of the new content, and who approved it.
 
-Versions: MAJOR when an outcome is retired, MINOR when outcomes are added or reworded or a
+Each release has a number, and a file's `version` is the release in which it last changed.
+Releases: MAJOR when an outcome is retired, MINOR when outcomes are added or reworded or a
 course changes status, PATCH for typo fixes and metadata only.
+
+## 3.0.0 (2026-12-16)
+
+Source: Georgia Piedmont Technical College syllabi for ECET 2110 Digital II and
+IDSY 1130 Industrial Wiring (v2), provided by the instructor on 2026-12-15. Approved by:
+Deresse T. Dube (instructor), 2026-12-16: "Go ahead finish the syllabi i gave you".
+
+- ECET 2110 (new, 3.0.0): added as its own official course, Digital Systems II, 4 credits,
+  from the GPTC ECET 2110 syllabus. 7 competency areas (ids follow the syllabus's area numbers;
+  area 3 has no outcomes and is not listed), 25 outcomes ECET2110-01.1 to ECET2110-08.4, added to
+  `outcome-ids.tsv`. Instructor, 2026-12-16: "just ECET 2110". ECET 2111 and ECET 2111L are
+  unchanged and stay provisional.
+- IDSY 1130 (1.1.0 to 3.0.0): now follows the GPTC v2 syllabus. Instructor confirmed the
+  Raceway Installation layout on 2026-12-16 ("yes").
+  - Bloom levels added; IDSY1130-01.2 now "hand and power tools"; description and
+    prerequisites (None) from the syllabus.
+  - IDSY1130-03 Raceway Installation: new outcomes IDSY1130-03.7 to IDSY1130-03.10 (three-phase
+    systems, branch/feeder circuits, transformer connections).
+  - Competency IDSY1130-04 Branch and Feeder Circuits removed, as in the syllabus.
+  - Retired (official state outcomes not in the GPTC syllabus): IDSY1130-03.1, IDSY1130-03.2, IDSY1130-03.3, IDSY1130-03.4, IDSY1130-03.5, IDSY1130-03.6, IDSY1130-04.1, IDSY1130-04.2, IDSY1130-04.3, IDSY1130-04.4, IDSY1130-04.5, IDSY1130-04.6.
+
+## 2.0.0 (2026-12-15)
+
+Source: Georgia Piedmont Technical College course syllabus for MCTX 2250 Mechatronics Capstone,
+provided by the instructor on 2026-12-15. Approved by: Deresse T. Dube (instructor), standing
+instruction of 2026-12-13 to apply official syllabus wording when supplied.
+
+- MCTX 2250 (1.1.0 to 2.0.0): status `provisional` to `official`. The official syllabus has 14
+  competency areas and 57 outcomes that do not correspond to the 7 provisional areas, so no
+  provisional outcome had a match to keep its id.
+  - New competencies MCTX2250-08 to MCTX2250-21 with outcomes MCTX2250-08.1 to MCTX2250-21.2,
+    added to `outcome-ids.tsv`.
+  - Retired (provisional, never official): MCTX2250-01.1, MCTX2250-01.2, MCTX2250-01.3, MCTX2250-02.1, MCTX2250-02.2, MCTX2250-02.3, MCTX2250-03.1, MCTX2250-03.2, MCTX2250-03.3, MCTX2250-04.1, MCTX2250-04.2, MCTX2250-04.3, MCTX2250-05.1, MCTX2250-05.2, MCTX2250-05.3, MCTX2250-06.1, MCTX2250-06.2, MCTX2250-06.3, MCTX2250-07.1, MCTX2250-07.2, MCTX2250-07.3, MCTX2250-07.4.
+  - Added an optional `level` field on outcomes with the syllabus's Bloom level
+    (for example "Cognitive Knowledge").
+  - Prerequisites set to "None" per the syllabus. Description and credits (3) kept from the
+    GPTC catalog: the syllabus description is cut off and it lists 4 credits.
+  - Editorial changes are listed in the file's `source.editorial_changes`.
 
 ## 1.2.0 (2026-12-14)
 
