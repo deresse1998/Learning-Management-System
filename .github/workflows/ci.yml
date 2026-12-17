@@ -46,7 +46,10 @@ jobs:
           --health-timeout 5s
           --health-retries 10
     env:
-      DATABASE_URL: postgresql://lms:lms_ci_only@localhost:5432/lms_test
+      # Migration user (a superuser in this CI container) and the app's
+      # restricted login role, which the database tests create.
+      DATABASE_ADMIN_URL: postgresql://lms:lms_ci_only@localhost:5432/lms_test
+      DATABASE_URL: postgresql://lms_app_ci_login:ci_app_password@localhost:5432/lms_test
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -57,5 +60,7 @@ jobs:
       - run: npm run test:db
       - name: Check that the migrations match the schema exactly
         run: npx prisma migrate diff --from-config-datasource --to-schema prisma/schema.prisma --exit-code
-      - name: Demo seed runs on a migrated database
+      - name: App role script runs again safely
+        run: npm run db:app-role
+      - name: Demo seed runs as the restricted app role
         run: npm run db:seed

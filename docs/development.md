@@ -1,7 +1,7 @@
 # Installation and development guide
 
 How to run the LMS on your own computer and check that it works. (The full
-Installation Guide grows with each phase; this covers Phase 2 steps 1 and 2.)
+Installation Guide grows with each phase; this covers Phase 2 steps 1 to 3.)
 
 ## What you need once
 
@@ -17,17 +17,24 @@ is Docker Desktop (free for education and small use):
 docker compose up -d                  # starts PostgreSQL in the background
 cp .env.example .env.local            # database settings for your computer
 npm install                           # also prepares the database client
-npm run db:deploy                     # creates the tables
+npm run db:deploy                     # creates the tables and security rules
+npm run db:app-role                   # creates the app's restricted database login
 npm run db:seed                       # loads made-up demo organizations and users
 ```
 
-Without Docker, install PostgreSQL 16, create two databases (`lms_dev` and
+The app uses two database logins (ADR 0010): `DATABASE_ADMIN_URL` owns the
+tables and runs migrations; `DATABASE_URL` is the restricted login the app
+uses, which cannot get around the organization security rules.
+
+Without Docker, install PostgreSQL 16 (the database user needs permission to
+create roles, because the migrations create the restricted `lms_app` role), create two databases (`lms_dev` and
 `lms_test`), and put their addresses in `.env.local` as shown in `.env.example`.
 
 | Command | What it does |
 | --- | --- |
 | `npm run db:deploy` | Applies any new migrations to your database |
 | `npm run db:migrate` | For developers: after editing `prisma/schema.prisma`, creates a new migration |
+| `npm run db:app-role` | Creates or updates the app's restricted login (safe to run again) |
 | `npm run db:seed` | Loads the demo data (safe to run again) |
 | `npm run db:studio` | Opens a browser view of the database tables |
 
@@ -54,7 +61,7 @@ under `src/` appear in the browser right away. Press Ctrl+C to stop.
 | `npx playwright install chromium` | One time: downloads the test browser |
 | `npm run test:e2e` | Browser tests on a phone and a desktop screen, including WCAG 2.2 AA accessibility scans, against the production build (run `npm run build` first) |
 
-| `npm run test:db` | Database tests (tables, rules, cross-organization protection) against the `_test` database; needs PostgreSQL running |
+| `npm run test:db` | Database tests (tables, rules, Row-Level Security, cross-organization protection) against the `_test` database; needs PostgreSQL running |
 
 `npm run check` runs lint, type check and unit tests together.
 

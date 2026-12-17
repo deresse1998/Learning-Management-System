@@ -98,6 +98,27 @@ A user's place in one organization.
 | external_id | text, optional | Student or employee number; unique within the organization |
 | joined_at | timestamp, optional | When the invitation was accepted |
 
+## Who can see which rows (Row-Level Security)
+
+Row-Level Security is on and forced for every table (ADR 0010). The app's
+login role has no table rights of its own; it works through one of two roles.
+
+**Organization work** (`lms_app`, via `withOrganizationMember` or `withTenant`):
+
+| Table | Visible and changeable inside an organization |
+| --- | --- |
+| organizations | Only the current organization (read and update) |
+| organization_settings | Only the current organization's settings (read and update) |
+| departments, campuses, memberships | Only the current organization's rows (read, add, change, delete) |
+| users | Only members of the current organization (read only) |
+| user_profiles | Only members of the current organization (read and update) |
+
+With no organization set, nothing is visible.
+
+**Platform work** (`lms_platform`, via `withPlatform`, `src/core/` only): every
+row, through policies named `platform_access`. Used for sign-in look-ups,
+platform administration and the demo seed.
+
 ## Deleting
 
 Deleting an organization deletes its settings, departments, campuses and
