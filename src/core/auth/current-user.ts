@@ -1,4 +1,5 @@
 import "server-only";
+import { io } from "next/cache";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { getDb } from "@/core/db";
@@ -17,6 +18,9 @@ async function readToken(): Promise<string | undefined> {
 
 export async function getViewer(): Promise<Viewer | null> {
   const token = await readToken();
+  // Checking whether the session has expired reads the clock. io() tells
+  // Next.js to do that at request time, never while prerendering a page.
+  await io();
   return token ? findViewer(getDb(), token) : null;
 }
 
