@@ -14,6 +14,10 @@ const serverEnvSchema = z.object({
     .refine((value) => /^postgres(ql)?:\/\//.test(value), {
       message: "DATABASE_URL must start with postgresql://",
     }),
+  /** Folder where uploaded course files are kept. Back it up with the database. */
+  UPLOAD_DIR: z.string().trim().min(1).default("./uploads"),
+  /** Largest file one upload may be, in megabytes. */
+  MAX_UPLOAD_MB: z.coerce.number().int().positive().max(10_240).default(1024),
 });
 
 export type ServerEnv = z.infer<typeof serverEnvSchema>;

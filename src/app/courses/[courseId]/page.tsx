@@ -7,7 +7,12 @@ import { InstructorShell } from "@/components/app-shell";
 import { Button, Card, StatusBadge } from "@/components/ui";
 import { requireInstructor } from "@/core/auth/current-user";
 import { getDb } from "@/core/db";
+import { getCourseOutline } from "@/modules/content/service";
 import { getCourseForTeacher } from "@/modules/courses/service";
+import { listCourseFiles } from "@/modules/files/service";
+import { getStorageSettings } from "@/modules/files/settings";
+import { CourseContent } from "../_components/course-content";
+import { FilesPanel } from "../_components/files-panel";
 import { CourseForm } from "../course-form";
 
 export const metadata: Metadata = { title: "Course · Learning Management System" };
@@ -25,6 +30,11 @@ async function CourseDetail({ params }: { params: PageProps<"/courses/[courseId]
   const viewer = await requireInstructor();
   const course = await getCourseForTeacher(getDb(), viewer, courseId);
   if (!course) notFound();
+  const [outline, files] = await Promise.all([
+    getCourseOutline(getDb(), viewer, course.id),
+    listCourseFiles(getDb(), viewer, course.id),
+  ]);
+  const maxMb = Math.round(getStorageSettings().maxBytes / 1048576);
 
   return (
     <InstructorShell viewer={viewer} current="courses">
@@ -51,6 +61,11 @@ async function CourseDetail({ params }: { params: PageProps<"/courses/[courseId]
         <p className="text-muted-foreground">{statusExplanation(course.status)}</p>
       </Card>
 
+      <div className="grid gap-8 xl:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+        <CourseContent courseId={course.id} outline={outline} />
+        <FilesPanel courseId={course.id} files={files} maxMb={maxMb} />
+      </div>
+
       <section aria-labelledby="details" className="flex flex-col gap-4">
         <h2 id="details" className="text-xl font-semibold">
           Course details
@@ -61,13 +76,6 @@ async function CourseDetail({ params }: { params: PageProps<"/courses/[courseId]
           initial={{ code: course.code, title: course.title, term: course.term, description: course.description }}
           submitLabel="Save changes"
         />
-      </section>
-
-      <section aria-labelledby="content" className="flex flex-col gap-2">
-        <h2 id="content" className="text-xl font-semibold">
-          Modules, lessons and files
-        </h2>
-        <p className="text-muted-foreground">Adding modules, lessons and file uploads comes in build step 2.</p>
       </section>
     </InstructorShell>
   );
