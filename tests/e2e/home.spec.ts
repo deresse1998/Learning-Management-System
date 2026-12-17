@@ -1,19 +1,13 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
-test("home page shows the product and the four markets", async ({ page }) => {
+test("home page shows the product and a sign-in button", async ({ page }) => {
   await page.goto("/");
   await expect(
     page.getByRole("heading", { level: 1, name: "Learning Management System" }),
   ).toBeVisible();
-  for (const market of [
-    "Higher education",
-    "Technical education",
-    "Corporate learning",
-    "Workforce development",
-  ]) {
-    await expect(page.getByRole("heading", { level: 3, name: market })).toBeVisible();
-  }
+  await page.getByRole("link", { name: "Sign in" }).click();
+  await expect(page).toHaveURL(/\/login$/);
 });
 
 test("home page has no WCAG 2.2 AA accessibility violations", async ({ page }) => {

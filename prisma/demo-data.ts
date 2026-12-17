@@ -5,7 +5,8 @@
  * Safe to run again: it updates the same records instead of adding copies.
  */
 import type { PrismaClient } from "../src/generated/prisma/client";
-import { Market, MembershipStatus } from "../src/generated/prisma/enums";
+import { Market, MembershipRole, MembershipStatus } from "../src/generated/prisma/enums";
+import { hashPassword } from "../src/core/auth/password";
 
 interface DemoPerson {
   email: string;
@@ -13,6 +14,7 @@ interface DemoPerson {
   lastName: string;
   department: string;
   externalId: string;
+  role: MembershipRole;
 }
 
 interface DemoOrganization {
@@ -34,10 +36,10 @@ export const DEMO_ORGANIZATIONS: DemoOrganization[] = [
     campuses: ["Main Campus (demo)", "Training Center (demo)"],
     departments: ["Industrial Technology (demo)", "General Education (demo)"],
     people: [
-      { email: "admin@demo-college.example.edu", firstName: "Avery", lastName: "Admin", department: "Industrial Technology (demo)", externalId: "DTC-0001" },
-      { email: "instructor@demo-college.example.edu", firstName: "Jordan", lastName: "Instructor", department: "Industrial Technology (demo)", externalId: "DTC-0002" },
-      { email: "student1@demo-college.example.edu", firstName: "Sam", lastName: "Student", department: "Industrial Technology (demo)", externalId: "DTC-1001" },
-      { email: "student2@demo-college.example.edu", firstName: "Riley", lastName: "Learner", department: "General Education (demo)", externalId: "DTC-1002" },
+      { email: "admin@demo-college.example.edu", firstName: "Avery", lastName: "Admin", department: "Industrial Technology (demo)", externalId: "DTC-0001", role: MembershipRole.ADMIN },
+      { email: "instructor@demo-college.example.edu", firstName: "Jordan", lastName: "Instructor", department: "Industrial Technology (demo)", externalId: "DTC-0002", role: MembershipRole.INSTRUCTOR },
+      { email: "student1@demo-college.example.edu", firstName: "Sam", lastName: "Student", department: "Industrial Technology (demo)", externalId: "DTC-1001", role: MembershipRole.STUDENT },
+      { email: "student2@demo-college.example.edu", firstName: "Riley", lastName: "Learner", department: "General Education (demo)", externalId: "DTC-1002", role: MembershipRole.STUDENT },
     ],
   },
   {
@@ -48,13 +50,19 @@ export const DEMO_ORGANIZATIONS: DemoOrganization[] = [
     campuses: ["Plant 1 (demo)"],
     departments: ["Production (demo)", "Quality (demo)"],
     people: [
-      { email: "trainer@demo-company.example.com", firstName: "Casey", lastName: "Trainer", department: "Production (demo)", externalId: "DMC-0001" },
-      { email: "operator@demo-company.example.com", firstName: "Morgan", lastName: "Operator", department: "Production (demo)", externalId: "DMC-0101" },
+      { email: "trainer@demo-company.example.com", firstName: "Casey", lastName: "Trainer", department: "Production (demo)", externalId: "DMC-0001", role: MembershipRole.INSTRUCTOR },
+      { email: "operator@demo-company.example.com", firstName: "Morgan", lastName: "Operator", department: "Production (demo)", externalId: "DMC-0101", role: MembershipRole.STUDENT },
     ],
   },
 ];
 
-export async function seedDemoData(db: PrismaClient): Promise<void> {
+/**
+ * Loads the demo data. When a demo password is given (DEMO_PASSWORD in
+ * .env.local), every demo account gets it so you can sign in and try the
+ * app; without one, demo accounts cannot sign in.
+ */
+export async function seedDemoData(db: PrismaClient, options: { demoPassword?: string } = {}): Promise<void> {
+  const passwordHash = options.demoPassword ? await hashPassword(options.demoPassword) : undefined;
   for (const demo of DEMO_ORGANIZATIONS) {
     const org = await db.organization.upsert({
       where: { slug: demo.slug },
@@ -90,11 +98,13 @@ export async function seedDemoData(db: PrismaClient): Promise<void> {
     }
 
     for (const person of demo.people) {
+      const password = passwordHash ? { passwordHash, passwordSetAt: new Date() } : {};
       const user = await db.user.upsert({
         where: { email: person.email },
-        update: {},
+        update: password,
         create: {
           email: person.email,
+          ...password,
           profile: { create: { firstName: person.firstName, lastName: person.lastName } },
         },
       });
@@ -103,6 +113,7 @@ export async function seedDemoData(db: PrismaClient): Promise<void> {
         departmentId: departmentIds.get(person.department) ?? null,
         campusId: campusIds[0] ?? null,
         externalId: person.externalId,
+        role: person.role,
       };
       await db.membership.upsert({
         where: { organizationId_userId: { organizationId: org.id, userId: user.id } },

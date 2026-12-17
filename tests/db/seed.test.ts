@@ -1,5 +1,6 @@
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import { DEMO_ORGANIZATIONS, seedDemoData } from "../../prisma/demo-data";
+import { checkCredentials } from "@/core/auth/sessions";
 import { createTestDb, wipe } from "./helpers";
 
 const db = createTestDb();
@@ -27,5 +28,13 @@ describe("demo seed data", () => {
     const before = await db.membership.count();
     await seedDemoData(db);
     expect(await db.membership.count()).toBe(before);
+  });
+
+  it("lets demo accounts sign in only when a demo password is given", async () => {
+    await seedDemoData(db);
+    expect(await checkCredentials(db, "instructor@demo-college.example.edu", "demo-only-password")).toBeNull();
+    await seedDemoData(db, { demoPassword: "demo-only-password" });
+    const target = await checkCredentials(db, "instructor@demo-college.example.edu", "demo-only-password");
+    expect(target?.role).toBe("INSTRUCTOR");
   });
 });

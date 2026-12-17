@@ -11,8 +11,13 @@ async function main() {
   if (!url) throw new Error("DATABASE_URL is missing. See docs/development.md.");
   const db = createDbClient(url);
   try {
-    await seedDemoData(db);
-    console.log("Demo data loaded.");
+    const demoPassword = process.env.DEMO_PASSWORD?.trim() || undefined;
+    await seedDemoData(db, { demoPassword });
+    console.log(
+      demoPassword
+        ? "Demo data loaded. Demo accounts can sign in with DEMO_PASSWORD."
+        : "Demo data loaded. Set DEMO_PASSWORD in .env.local to let demo accounts sign in.",
+    );
   } finally {
     await db.$disconnect();
   }
