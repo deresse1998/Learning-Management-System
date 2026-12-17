@@ -72,8 +72,8 @@ its members (ADR 0008).
 | email | text | Unique, stored in lowercase |
 | email_verified_at | timestamp, optional | When the email was confirmed |
 | status | ACTIVE, DEACTIVATED | A deactivated user cannot log in anywhere |
-
-Login details (password hash, sessions) arrive in Phase 2 step 4.
+| password_hash | text, optional | scrypt hash of the password, never the password itself; empty = cannot sign in with a password |
+| password_set_at | timestamp, optional | When the password was last set |
 
 ## user_profiles
 
@@ -92,15 +92,54 @@ A user's place in one organization.
 | --- | --- | --- |
 | id, organization_id | uuid | See general rules |
 | user_id | uuid | The person; one membership per person per organization |
-| status | INVITED, ACTIVE, DEACTIVATED | Default INVITED |
+| status | INVITED, ACTIVE, DEACTIVATED | Default INVITED; only ACTIVE members can sign in |
+| role | ADMIN, INSTRUCTOR, STUDENT | Default STUDENT. Admins manage every course in the organization; instructors manage the courses they teach |
 | department_id | uuid, optional | Must be a department of the same organization |
 | campus_id | uuid, optional | Must be a campus of the same organization |
 | external_id | text, optional | Student or employee number; unique within the organization |
 | joined_at | timestamp, optional | When the invitation was accepted |
 
+## sessions
+
+One row per signed-in browser. Deleted at sign-out; ignored after it expires.
+
+| Column | Type | Rules and meaning |
+| --- | --- | --- |
+| id | uuid | Primary key |
+| token_hash | text | Unique SHA-256 hash of the random token in the browser cookie (the token itself is never stored) |
+| user_id | uuid | Who is signed in |
+| organization_id | uuid | The organization this session works in; the person must be an active member |
+| expires_at | timestamp | 14 days after sign-in |
+
+## courses
+
+| Column | Type | Rules and meaning |
+| --- | --- | --- |
+| id, organization_id | uuid | See general rules |
+| code | text | Short course code, for example IDSY 1101; cannot be blank |
+| title | text | Cannot be blank |
+| description | text | Shown to students; may be empty |
+| term | text | For example Spring 2027; may be empty |
+| status | DRAFT, PUBLISHED, ARCHIVED | Default DRAFT. Students see only published courses (from build step 3) |
+| created_by_id | uuid, optional | Who created it |
+| published_at | timestamp, optional | First time it was published |
+| archived_at | timestamp, optional | When it was archived; cleared on restore |
+
+## course_members
+
+Who teaches or takes a course.
+
+| Column | Type | Rules and meaning |
+| --- | --- | --- |
+| id, organization_id | uuid | See general rules |
+| course_id | uuid | A course of the same organization |
+| user_id | uuid | Must be a member of the same organization (the database refuses anyone else) |
+| role | INSTRUCTOR, STUDENT | The person's part in the course; one row per person per course |
+
 ## Deleting
 
-Deleting an organization deletes its settings, departments, campuses and
-memberships, and nothing that belongs to any other organization. Users are kept,
+Deleting an organization deletes its settings, departments, campuses,
+memberships, sessions and courses, and nothing that belongs to any other organization. Users are kept,
 because they may belong to other organizations. Deleting a department or campus
-that members still use is refused.
+that members still use is refused. Deleting a course deletes its course
+members. In the app, courses are archived, never deleted.

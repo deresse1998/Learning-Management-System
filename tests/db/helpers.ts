@@ -19,7 +19,7 @@ export type TestDb = ReturnType<typeof createTestDb>;
 
 export async function wipe(db: TestDb) {
   await db.$executeRawUnsafe(
-    'TRUNCATE "memberships", "user_profiles", "users", "campuses", "departments", "organization_settings", "organizations" CASCADE',
+    'TRUNCATE "sessions", "course_members", "courses", "memberships", "user_profiles", "users", "campuses", "departments", "organization_settings", "organizations" CASCADE',
   );
 }
 
@@ -29,4 +29,24 @@ export async function makeOrg(db: TestDb, label = "org") {
   return db.organization.create({
     data: { slug: `${label}-${counter}`, name: `Test ${label} ${counter}`, settings: { create: {} } },
   });
+}
+
+/** A person with a password and an active membership, for sign-in tests. */
+export async function makePerson(
+  db: TestDb,
+  orgId: string,
+  options: { role?: "ADMIN" | "INSTRUCTOR" | "STUDENT"; passwordHash?: string; firstName?: string } = {},
+) {
+  counter += 1;
+  const user = await db.user.create({
+    data: {
+      email: `person${counter}@example.edu`,
+      passwordHash: options.passwordHash,
+      profile: { create: { firstName: options.firstName ?? `First${counter}`, lastName: "Tester" } },
+    },
+  });
+  await db.membership.create({
+    data: { organizationId: orgId, userId: user.id, status: "ACTIVE", role: options.role ?? "INSTRUCTOR" },
+  });
+  return user;
 }

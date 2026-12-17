@@ -1,7 +1,7 @@
 # Installation and development guide
 
 How to run the LMS on your own computer and check that it works. (The full
-Installation Guide grows with each phase; this covers Phase 2 steps 1 and 2.)
+Installation Guide grows with each build step; this covers step 1: sign-in and courses.)
 
 ## What you need once
 
@@ -21,6 +21,25 @@ npm run db:deploy                     # creates the tables
 npm run db:seed                       # loads made-up demo organizations and users
 ```
 
+`npm run db:seed` gives the demo accounts the password in `DEMO_PASSWORD`
+(from `.env.local`), so you can try the app. Demo accounts:
+
+| Email | Role |
+| --- | --- |
+| instructor@demo-college.example.edu | Instructor |
+| admin@demo-college.example.edu | Admin (sees every course in the demo college) |
+| student1@demo-college.example.edu | Student |
+
+## Create your own account
+
+```bash
+npm run user:create -- --email you@college.edu --first Jane --last Doe --role instructor --organization "My College"
+```
+
+It asks for the password twice without showing it. `--organization` is needed
+the first time only, to name your college. `--role` can be `instructor`,
+`student` or `admin`. Running it again for the same email sets a new password.
+
 Without Docker, install PostgreSQL 16, create two databases (`lms_dev` and
 `lms_test`), and put their addresses in `.env.local` as shown in `.env.example`.
 
@@ -30,6 +49,7 @@ Without Docker, install PostgreSQL 16, create two databases (`lms_dev` and
 | `npm run db:migrate` | For developers: after editing `prisma/schema.prisma`, creates a new migration |
 | `npm run db:seed` | Loads the demo data (safe to run again) |
 | `npm run db:studio` | Opens a browser view of the database tables |
+| `npm run user:create` | Creates a person who can sign in, or resets their password |
 
 ## Run the app
 
@@ -52,8 +72,7 @@ under `src/` appear in the browser right away. Press Ctrl+C to stop.
 | `npm run test` | Unit tests (Vitest), files ending in `.test.ts` under `src/` |
 | `npm run build` | The production build succeeds |
 | `npx playwright install chromium` | One time: downloads the test browser |
-| `npm run test:e2e` | Browser tests on a phone and a desktop screen, including WCAG 2.2 AA accessibility scans, against the production build (run `npm run build` first) |
-
+| `npm run test:e2e` | Browser tests on a phone and a desktop screen, including WCAG 2.2 AA accessibility scans, against the production build (run `npm run build` first; they sign in with the demo accounts, so run `npm run db:seed` first) |
 | `npm run test:db` | Database tests (tables, rules, cross-organization protection) against the `_test` database; needs PostgreSQL running |
 
 `npm run check` runs lint, type check and unit tests together.
@@ -64,8 +83,10 @@ under `src/` appear in the browser right away. Press Ctrl+C to stop.
 prisma/         database schema, migrations and demo seed data
 src/app/        pages and API routes (Next.js App Router)
 src/app/api/v1/ REST API for mobile apps and integrations
-src/core/       platform-wide code: tenant context, permissions, audit log (coming)
-src/modules/    one folder per LMS module (coming phase by phase)
+src/core/       platform-wide code: database, settings, sign-in (src/core/auth)
+src/modules/    one folder per LMS module (courses so far)
+src/components/ shared screen pieces (menu, buttons, form fields)
+scripts/        command-line tools such as user:create
 src/lib/        small shared helpers
 tests/e2e/      Playwright browser tests
 docs/           architecture, decisions, guides
