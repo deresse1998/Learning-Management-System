@@ -19,7 +19,7 @@ export type TestDb = ReturnType<typeof createTestDb>;
 
 export async function wipe(db: TestDb) {
   await db.$executeRawUnsafe(
-    'TRUNCATE "sessions", "course_members", "courses", "memberships", "user_profiles", "users", "campuses", "departments", "organization_settings", "organizations" CASCADE',
+    'TRUNCATE "lesson_files", "lessons", "course_modules", "course_files", "sessions", "course_members", "courses", "memberships", "user_profiles", "users", "campuses", "departments", "organization_settings", "organizations" CASCADE',
   );
 }
 

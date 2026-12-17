@@ -15,6 +15,7 @@ and says so at the top.
 | [0007](0007-app-at-repository-root.md) | Next.js app at the repository root | Accepted 2026-12-13 |
 | [0008](0008-users-and-memberships.md) | Global users with per-organization memberships; Prisma 7 | Accepted 2026-12-13 |
 | [0011](0011-instructor-first-plan-and-simple-sign-in.md) | Instructor-first build plan; simple built-in sign-in | Accepted 2026-12-17 |
+| [0012](0012-course-files-on-local-disk.md) | Course files on the server's own disk, with a per-course file library | Proposed 2026-12-17 |
 
 Template for a new ADR: copy any file, then fill in Status, Context, Decision,
 Consequences.

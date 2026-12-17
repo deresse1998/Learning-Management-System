@@ -49,3 +49,6 @@ next-env.d.ts
 
 # generated database client (made by "prisma generate")
 /src/generated/
+
+# uploaded course files (UPLOAD_DIR)
+/uploads/

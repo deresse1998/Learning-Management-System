@@ -78,6 +78,10 @@ model Organization {
   sessions      Session[]
   courses       Course[]
   courseMembers CourseMember[]
+  courseModules CourseModule[]
+  lessons       Lesson[]
+  courseFiles   CourseFile[]
+  lessonFiles   LessonFile[]
 
   @@map("organizations")
 }
@@ -230,6 +234,10 @@ model Course {
 
   organization Organization   @relation(fields: [organizationId], references: [id], onDelete: Cascade)
   members      CourseMember[]
+  modules      CourseModule[]
+  lessons      Lesson[]
+  files        CourseFile[]
+  lessonFiles  LessonFile[]
 
   @@unique([organizationId, id])
   @@index([organizationId, status])
@@ -252,4 +260,93 @@ model CourseMember {
   @@unique([courseId, userId])
   @@index([organizationId, userId])
   @@map("course_members")
+}
+
+/// A unit of a course, such as "Module 2: Ohms law". Shown in position order.
+model CourseModule {
+  id             String   @id @default(uuid(7)) @db.Uuid
+  organizationId String   @map("organization_id") @db.Uuid
+  courseId       String   @map("course_id") @db.Uuid
+  title          String
+  position       Int /// 1, 2, 3 ... order within the course
+  isPublished    Boolean  @default(false) @map("is_published")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  course       Course       @relation(fields: [organizationId, courseId], references: [organizationId, id], onDelete: Cascade)
+  lessons      Lesson[]
+
+  @@unique([organizationId, id])
+  @@unique([courseId, id])
+  @@index([courseId, position])
+  @@map("course_modules")
+}
+
+/// A page students read, with attached files. Lessons with the same topic
+/// next to each other are shown under that topic heading.
+model Lesson {
+  id             String   @id @default(uuid(7)) @db.Uuid
+  organizationId String   @map("organization_id") @db.Uuid
+  courseId       String   @map("course_id") @db.Uuid
+  moduleId       String   @map("module_id") @db.Uuid
+  title          String
+  topic          String   @default("") /// optional topic heading; empty = none
+  body           String   @default("") /// what students read, plain text
+  position       Int /// order within the module
+  isPublished    Boolean  @default(false) @map("is_published")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  course       Course       @relation(fields: [organizationId, courseId], references: [organizationId, id], onDelete: Cascade)
+  module       CourseModule @relation(fields: [courseId, moduleId], references: [courseId, id], onDelete: Cascade)
+  files        LessonFile[]
+
+  @@unique([organizationId, id])
+  @@unique([courseId, id])
+  @@index([moduleId, position])
+  @@map("lessons")
+}
+
+/// A file uploaded to a course's file library. The file itself is stored on
+/// the server's disk (UPLOAD_DIR), never in the database.
+model CourseFile {
+  id             String   @id @default(uuid(7)) @db.Uuid
+  organizationId String   @map("organization_id") @db.Uuid
+  courseId       String   @map("course_id") @db.Uuid
+  originalName   String   @map("original_name") /// the name it had on the uploader's computer
+  storageKey     String   @unique @map("storage_key") /// path under UPLOAD_DIR; never shown to users
+  mimeType       String   @map("mime_type")
+  sizeBytes      BigInt   @map("size_bytes")
+  uploadedById   String?  @map("uploaded_by_id") @db.Uuid
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  course       Course       @relation(fields: [organizationId, courseId], references: [organizationId, id], onDelete: Cascade)
+  lessons      LessonFile[]
+
+  @@unique([organizationId, id])
+  @@unique([courseId, id])
+  @@index([courseId])
+  @@map("course_files")
+}
+
+/// Which files a lesson shows, in order.
+model LessonFile {
+  id             String @id @default(uuid(7)) @db.Uuid
+  organizationId String @map("organization_id") @db.Uuid
+  courseId       String @map("course_id") @db.Uuid /// the lesson and the file must both belong to this course
+  lessonId       String @map("lesson_id") @db.Uuid
+  fileId         String @map("file_id") @db.Uuid
+  position       Int
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  course       Course       @relation(fields: [organizationId, courseId], references: [organizationId, id], onDelete: Cascade)
+  lesson       Lesson       @relation(fields: [courseId, lessonId], references: [courseId, id], onDelete: Cascade)
+  file         CourseFile   @relation(fields: [courseId, fileId], references: [courseId, id], onDelete: NoAction)
+
+  @@unique([lessonId, fileId])
+  @@index([fileId])
+  @@map("lesson_files")
 }

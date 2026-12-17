@@ -84,7 +84,8 @@ prisma/         database schema, migrations and demo seed data
 src/app/        pages and API routes (Next.js App Router)
 src/app/api/v1/ REST API for mobile apps and integrations
 src/core/       platform-wide code: database, settings, sign-in (src/core/auth)
-src/modules/    one folder per LMS module (courses so far)
+src/modules/    one folder per LMS module (courses, content, files)
+uploads/        uploaded course files (not committed; see below)
 src/components/ shared screen pieces (menu, buttons, form fields)
 scripts/        command-line tools such as user:create
 src/lib/        small shared helpers
@@ -96,3 +97,18 @@ docs/           architecture, decisions, guides
 
 Copy `.env.example` to `.env.local`. `.env.local` is never committed. The
 passwords in `.env.example` are for a database on your own computer only.
+
+## Uploaded files
+
+Files that instructors upload are saved on the server's own disk, in the
+folder named by `UPLOAD_DIR` in `.env.local` (default `./uploads` inside the
+repository folder, which git ignores). Nothing is sent to any outside service.
+
+- `MAX_UPLOAD_MB` sets the largest file allowed (default 1024 MB = 1 GB).
+- Only these kinds of files are accepted: PDF, Word, PowerPoint, Excel, CSV,
+  text, pictures (PNG, JPG, GIF, WebP), video (MP4, WebM, MOV) and audio
+  (MP3, WAV, M4A).
+- Files open only for people signed in who teach the course (students get
+  access to published lessons in build step 3).
+- **Back up the uploads folder together with the database.** A database backup
+  alone does not contain the files.

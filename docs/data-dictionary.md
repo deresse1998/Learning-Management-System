@@ -136,10 +136,65 @@ Who teaches or takes a course.
 | user_id | uuid | Must be a member of the same organization (the database refuses anyone else) |
 | role | INSTRUCTOR, STUDENT | The person's part in the course; one row per person per course |
 
+## course_modules
+
+The weeks or units of a course, in order.
+
+| Column | Type | Rules and meaning |
+| --- | --- | --- |
+| id, organization_id | uuid | See general rules |
+| course_id | uuid | A course of the same organization |
+| title | text | Cannot be blank, for example "Module 1: Safety" |
+| position | integer | Order in the course; the instructor moves modules up and down |
+| is_published | true/false | Default false. Students see only published modules (from build step 3) |
+
+## lessons
+
+One page of teaching inside a module.
+
+| Column | Type | Rules and meaning |
+| --- | --- | --- |
+| id, organization_id | uuid | See general rules |
+| course_id | uuid | The lesson's course |
+| module_id | uuid | Must be a module of the same course (the database refuses any other) |
+| title | text | Cannot be blank |
+| topic | text | Optional heading; lessons next to each other with the same topic are grouped under it |
+| body | text | Plain text students read; may be empty |
+| position | integer | Order in the module |
+| is_published | true/false | Default false. Students see a lesson only when it, its module and the course are all published |
+
+## course_files
+
+The course file library: each uploaded file once, ready to use in any lesson of the course.
+
+| Column | Type | Rules and meaning |
+| --- | --- | --- |
+| id, organization_id | uuid | See general rules |
+| course_id | uuid | A course of the same organization |
+| original_name | text | The file name as uploaded, shown to people |
+| storage_key | text | Unique path of the file under the uploads folder (organization/course/random id); never shown |
+| mime_type | text | Decided from the file extension; only PDF, Word, PowerPoint, Excel, CSV, text, pictures, video and audio are accepted |
+| size_bytes | big integer | Size of the file; never negative |
+| uploaded_by_id | uuid, optional | Who uploaded it |
+
+## lesson_files
+
+Which course files a lesson shows, and in what order.
+
+| Column | Type | Rules and meaning |
+| --- | --- | --- |
+| id, organization_id | uuid | See general rules |
+| course_id | uuid | The lesson and the file must both belong to this course (the database refuses a file from another course) |
+| lesson_id | uuid | The lesson |
+| file_id | uuid | The file; one row per file per lesson |
+| position | integer | Order on the lesson page |
+
 ## Deleting
 
 Deleting an organization deletes its settings, departments, campuses,
 memberships, sessions and courses, and nothing that belongs to any other organization. Users are kept,
 because they may belong to other organizations. Deleting a department or campus
 that members still use is refused. Deleting a course deletes its course
-members. In the app, courses are archived, never deleted.
+members, modules, lessons and file records. In the app, only an empty module can be
+deleted, deleting a lesson keeps its files in the course file library, and a file
+that a lesson still uses cannot be deleted. In the app, courses are archived, never deleted.

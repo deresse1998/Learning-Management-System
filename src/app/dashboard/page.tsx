@@ -46,7 +46,7 @@ async function Dashboard() {
           <Card className="flex flex-col items-start gap-3">
             <h3 className="text-lg font-semibold">You have no courses yet</h3>
             <p className="text-muted-foreground">
-              Create your first course. You can add modules, lessons and files to it in the next build step.
+              Create your first course, then add modules, lessons and files to it.
             </p>
             <ButtonLink href="/courses/new">Create a course</ButtonLink>
           </Card>
